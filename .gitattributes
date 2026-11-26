@@ -1,0 +1,4 @@
+# 统一换行符，避免 Windows 检出后整个仓库出现 CRLF 差异
+* text=auto eol=lf
+*.xlsx binary
+*.png binary

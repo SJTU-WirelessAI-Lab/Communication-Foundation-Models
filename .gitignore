@@ -12,6 +12,12 @@ desktop.ini
 .idea/
 *.swp
 
+# 本地预览脚手架
+_test.html
+
+# 内部原表：属工作组征求意见稿文稿，不随仓库分发
+data/source.xlsx
+
 # Excel 临时锁文件
 ~$*.xlsx
 ~$*.docx

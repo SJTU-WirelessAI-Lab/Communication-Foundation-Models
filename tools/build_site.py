@@ -85,6 +85,7 @@ def main():
       "（可搜索、可筛选、含技术路线对比矩阵）")
     A(f"> 📦 **结构化数据**：[data/models.json]"
       f"(https://cdn.jsdelivr.net/gh/{REPO}@main/data/models.json)（jsDelivr CDN，返回 `application/json`，可直接 fetch）")
+    A(f"> ⚖️ **许可**：数据与文档 [CC BY 4.0](LICENSE)，站点代码 [MIT](LICENSE-CODE)——转载或再分发请保留署名")
     A("")
     A(f"当前索引 **{total}** 篇文献、时间跨度 **{meta['first_month']} – {meta['last_month']}**，"
       f"覆盖 **{meta['org_count']}** 家第一作者单位、**{meta['country_count']}** 个国家/地区。"
@@ -115,6 +116,7 @@ def main():
     A("- [表注（统计口径）](#表注统计口径)")
     A("- [收录说明](#收录说明)")
     A("- [引用](#引用)")
+    A("- [许可](#许可)")
     A("")
     A("---")
     A("")
@@ -204,7 +206,8 @@ def main():
     A("- **范围**：面向无线接入网（RAN）的人工智能大模型研究，含信道估计 / 预测 / 反馈、"
       "波束管理、定位、频谱感知、资源分配、接收机、语义与多模态融合等下游任务。")
     A("- **数据来源**：整理自 CCSA TC5 WG6《人工智能大模型应用于无线接入网的场景、用例、需求和可行性研究》"
-      "（征求意见稿）附表「通信基座模型汇总」，原始表格见 [`data/source.xlsx`](data/source.xlsx)。")
+      "（征求意见稿）附表「通信基座模型汇总」。原表属工作组内部文稿，不随仓库分发；"
+      "本站发布的是经结构化整理、字段归一后的 [`data/models.json`](data/models.json)。")
     A("- **核验方式**：每篇文献的发表时间、第一作者单位均给出依据与来源链接（见原表「文献总表」），"
       "以出版方记录、OpenAlex DOI 记录、机构邮箱等为准。")
     A("- **编号**：N1–N76 为原生无线大模型，P1–P64 为预训练大模型适配，编号沿用原报告，便于交叉对照。")
@@ -217,8 +220,8 @@ def main():
       "页面渲染在 [`assets/app.js`](assets/app.js)。")
     A("")
     A("```bash")
-    A("# 1. 由原始 Excel 重新生成结构化数据")
-    A("python tools/build_data.py            # 读 data/source.xlsx → data/models.json")
+    A("# 1.（可选）由原始 Excel 重新生成结构化数据，需自备原表")
+    A("python tools/build_data.py 源表.xlsx   # 源表 → data/models.json")
     A("")
     A("# 2. 由结构化数据重新生成前端数据与 README")
     A("python tools/build_site.py            # data/models.json → assets/data.js + README.md")
@@ -242,6 +245,30 @@ def main():
     A("  url    = {https://github.com/" + REPO + "}")
     A("}")
     A("```")
+    A("")
+    A("## 许可")
+    A("")
+    A("本仓库采用**数据与代码分离**的双许可：")
+    A("")
+    A("| 范围 | 文件 | 许可 |")
+    A("|---|---|---|")
+    A("| 数据与文档 | `data/models.json`、`assets/data.js`、`README.md` 及文内各表 | "
+      "[CC BY 4.0](LICENSE) |")
+    A("| 站点代码 | `index.html`、`assets/app.js`、`assets/style.css`、`tools/*.py` | "
+      "[MIT](LICENSE-CODE) |")
+    A("")
+    A("**CC BY 4.0** 允许复制、再分发、改编，并可用于商业目的，条件是**署名**"
+      "（给出作者、来源链接与许可链接）并**注明是否作出修改**。建议署名格式：")
+    A("")
+    A("> 数据来源：Jianhua Mo, SJTU Wireless AI Lab, *Communication Foundation Models: "
+      f"An Index of Native Wireless Foundation Models and Adapted Large Models* (2026), "
+      f"https://github.com/{REPO} ，许可 CC BY 4.0。")
+    A("")
+    A("**MIT** 允许在保留版权声明与许可声明的前提下自由使用、修改与再分发站点代码。")
+    A("")
+    A("> 说明：条目中的论文题目、作者、出版信息等事实性内容，其权利仍归各原文作者与出版方；"
+      "本许可仅覆盖本仓库自行整理的数据结构、字段取值与文字说明。原表（工作组征求意见稿）"
+      "不在授权范围内，亦不在本仓库中分发。")
     A("")
     A("---")
     A("")

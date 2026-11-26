@@ -6,6 +6,7 @@
 
 > 🌐 **在线浏览**：[sjtu-wirelessai-lab.github.io/Communication-Foundation-Models](https://sjtu-wirelessai-lab.github.io/Communication-Foundation-Models/)（可搜索、可筛选、含技术路线对比矩阵）
 > 📦 **结构化数据**：[data/models.json](https://cdn.jsdelivr.net/gh/SJTU-WirelessAI-Lab/Communication-Foundation-Models@main/data/models.json)（jsDelivr CDN，返回 `application/json`，可直接 fetch）
+> ⚖️ **许可**：数据与文档 [CC BY 4.0](LICENSE)，站点代码 [MIT](LICENSE-CODE)——转载或再分发请保留署名
 
 当前索引 **140** 篇文献、时间跨度 **2024-01 – 2026-11**，覆盖 **65** 家第一作者单位、**16** 个国家/地区。其中原生无线大模型 **76** 篇（N1–N76）、预训练大模型适配 **64** 篇（P1–P64）。
 
@@ -28,6 +29,7 @@
 - [表注（统计口径）](#表注统计口径)
 - [收录说明](#收录说明)
 - [引用](#引用)
+- [许可](#许可)
 
 ---
 
@@ -382,7 +384,7 @@
 ## 收录说明
 
 - **范围**：面向无线接入网（RAN）的人工智能大模型研究，含信道估计 / 预测 / 反馈、波束管理、定位、频谱感知、资源分配、接收机、语义与多模态融合等下游任务。
-- **数据来源**：整理自 CCSA TC5 WG6《人工智能大模型应用于无线接入网的场景、用例、需求和可行性研究》（征求意见稿）附表「通信基座模型汇总」，原始表格见 [`data/source.xlsx`](data/source.xlsx)。
+- **数据来源**：整理自 CCSA TC5 WG6《人工智能大模型应用于无线接入网的场景、用例、需求和可行性研究》（征求意见稿）附表「通信基座模型汇总」。原表属工作组内部文稿，不随仓库分发；本站发布的是经结构化整理、字段归一后的 [`data/models.json`](data/models.json)。
 - **核验方式**：每篇文献的发表时间、第一作者单位均给出依据与来源链接（见原表「文献总表」），以出版方记录、OpenAlex DOI 记录、机构邮箱等为准。
 - **编号**：N1–N76 为原生无线大模型，P1–P64 为预训练大模型适配，编号沿用原报告，便于交叉对照。
 - **单位**：参数量统一换算为 **M（百万）**，原表以 B 注明的条目已按 1 B = 1000 M 换算（如 2.4 B → 2400 M），表中不再重复标注单位；「—」表示原表未注明或不适用。
@@ -392,8 +394,8 @@
 仓库为静态站点：数据源在 [`data/models.json`](data/models.json)，页面渲染在 [`assets/app.js`](assets/app.js)。
 
 ```bash
-# 1. 由原始 Excel 重新生成结构化数据
-python tools/build_data.py            # 读 data/source.xlsx → data/models.json
+# 1.（可选）由原始 Excel 重新生成结构化数据，需自备原表
+python tools/build_data.py 源表.xlsx   # 源表 → data/models.json
 
 # 2. 由结构化数据重新生成前端数据与 README
 python tools/build_site.py            # data/models.json → assets/data.js + README.md
@@ -416,6 +418,23 @@ python tools/build_site.py            # data/models.json → assets/data.js + RE
   url    = {https://github.com/SJTU-WirelessAI-Lab/Communication-Foundation-Models}
 }
 ```
+
+## 许可
+
+本仓库采用**数据与代码分离**的双许可：
+
+| 范围 | 文件 | 许可 |
+|---|---|---|
+| 数据与文档 | `data/models.json`、`assets/data.js`、`README.md` 及文内各表 | [CC BY 4.0](LICENSE) |
+| 站点代码 | `index.html`、`assets/app.js`、`assets/style.css`、`tools/*.py` | [MIT](LICENSE-CODE) |
+
+**CC BY 4.0** 允许复制、再分发、改编，并可用于商业目的，条件是**署名**（给出作者、来源链接与许可链接）并**注明是否作出修改**。建议署名格式：
+
+> 数据来源：Jianhua Mo, SJTU Wireless AI Lab, *Communication Foundation Models: An Index of Native Wireless Foundation Models and Adapted Large Models* (2026), https://github.com/SJTU-WirelessAI-Lab/Communication-Foundation-Models ，许可 CC BY 4.0。
+
+**MIT** 允许在保留版权声明与许可声明的前提下自由使用、修改与再分发站点代码。
+
+> 说明：条目中的论文题目、作者、出版信息等事实性内容，其权利仍归各原文作者与出版方；本许可仅覆盖本仓库自行整理的数据结构、字段取值与文字说明。原表（工作组征求意见稿）不在授权范围内，亦不在本仓库中分发。
 
 ---
 

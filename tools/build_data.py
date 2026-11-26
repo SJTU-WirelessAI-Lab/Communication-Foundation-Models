@@ -2,8 +2,12 @@
 """从「通信基座模型汇总.xlsx」生成 data/models.json。
 
 用法：
+    python tools/build_data.py <xlsx 路径>           # 读指定文件（常见做法）
     python tools/build_data.py                      # 读 data/source.xlsx
-    python tools/build_data.py <xlsx 路径>           # 读指定文件
+
+注意：原始 Excel 属工作组内部文稿，**不随仓库分发**（data/source.xlsx 已在
+.gitignore 中）；仓库对外发布的是它生成的结构化结果 data/models.json。
+维护者本地如需重跑本脚本，请把原表放到 data/source.xlsx，或用参数指定路径。
 
 产物 data/models.json 是本站的唯一数据源，后续 tools/build_site.py
 由它生成 assets/data.js 与 README.md。
@@ -18,7 +22,7 @@ from pathlib import Path
 import openpyxl
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_XLSX = ROOT / "data" / "source.xlsx"
+DEFAULT_XLSX = ROOT / "data" / "source.xlsx"  # 内部原表，不纳入版本控制
 OUT = ROOT / "data" / "models.json"
 
 # ---------------------------------------------------------------- 机构简称
@@ -271,6 +275,14 @@ def fmt_date(v):
 
 def main():
     xlsx = Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT_XLSX
+    if not xlsx.exists():
+        sys.exit(
+            f"找不到源表：{xlsx}\n"
+            "原始 Excel 属工作组内部文稿，不随仓库分发，因此克隆下来的仓库里没有这个文件。\n"
+            "仓库已包含它生成的结果 data/models.json，可直接运行 tools/build_site.py；\n"
+            "若要重新解析，请把原表放到 data/source.xlsx，或执行：\n"
+            "    python tools/build_data.py <xlsx 路径>"
+        )
     wb = openpyxl.load_workbook(xlsx, data_only=True)
 
     # ---- 文献总表：编号 -> 元数据

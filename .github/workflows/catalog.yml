@@ -19,17 +19,24 @@ jobs:
         with:
           node-version: 22
 
-      - name: Install deps
-        run: pip install openpyxl
+      - name: Guard: internal workbook must not be tracked
+        run: |
+          if git ls-files --error-unmatch data/source.xlsx >/dev/null 2>&1; then
+            echo "::error::data/source.xlsx 是工作组内部文稿，不得进入仓库"
+            exit 1
+          fi
+          if git ls-files | grep -qiE '\.(xlsx|xls)$'; then
+            echo "::error::仓库中不应包含 Excel 原表"
+            git ls-files | grep -iE '\.(xlsx|xls)$'
+            exit 1
+          fi
+          echo "OK: no workbook tracked"
 
       - name: Check JS syntax
         run: node --check assets/app.js
-
-      - name: Rebuild data from source.xlsx
-        run: python tools/build_data.py
 
       - name: Rebuild site data and README
         run: python tools/build_site.py
 
       - name: Ensure generated files are committed
-        run: git diff --exit-code -- data/models.json assets/data.js README.md
+        run: git diff --exit-code -- assets/data.js README.md

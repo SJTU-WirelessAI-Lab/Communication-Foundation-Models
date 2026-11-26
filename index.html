@@ -247,9 +247,9 @@
       </div>
       <div class="panel">
         <h3><span class="ico">&#9679;</span>数据与复现</h3>
-        <p>本站为静态站点，数据源为 <code>data/models.json</code>，渲染逻辑在 <code>assets/app.js</code>，原始表格在 <code>data/source.xlsx</code>。</p>
+        <p>本站为静态站点，数据源为 <code>data/models.json</code>，渲染逻辑在 <code>assets/app.js</code>。原始 Excel 属工作组内部文稿，不随仓库分发，对外发布的是字段归一后的结构化数据。</p>
         <ul>
-          <li><code>python tools/build_data.py</code>：Excel → <code>data/models.json</code></li>
+          <li><code>python tools/build_data.py 源表.xlsx</code>：Excel → <code>data/models.json</code>（需自备原表）</li>
           <li><code>python tools/build_site.py</code>：JSON → <code>assets/data.js</code> + <code>README.md</code></li>
         </ul>
         <p>仓库：<a href="https://github.com/SJTU-WirelessAI-Lab/Communication-Foundation-Models" target="_blank" rel="noopener">SJTU-WirelessAI-Lab/Communication-Foundation-Models</a></p>
@@ -258,6 +258,7 @@
         <h3><span class="ico">&#9679;</span>引用与致谢</h3>
         <p>数据整理自 CCSA TC5 WG6《人工智能大模型应用于无线接入网的场景、用例、需求和可行性研究》（征求意见稿）附表「通信基座模型汇总」，各条目的时间与单位依据见原表「文献总表」。</p>
         <p>若发现遗漏或错标，欢迎提交 Issue 或 Pull Request。</p>
+        <p>数据与文档以 <a href="LICENSE" target="_blank" rel="noopener">CC BY 4.0</a> 授权，可自由复制、改编与再分发，署名并注明修改即可；站点代码以 <a href="LICENSE-CODE" target="_blank" rel="noopener">MIT</a> 授权。</p>
         <p><a href="https://github.com/SJTU-WirelessAI-Lab/Communication-Foundation-Models/issues" target="_blank" rel="noopener">提交 Issue &#8599;</a></p>
       </div>
     </div>
@@ -270,7 +271,7 @@
     <p>&copy; <span id="year-now">2026</span> 通信基座模型索引 · 由 SJTU-WirelessAI-Lab 维护</p>
     <div class="links">
       <a href="data/models.json" target="_blank" rel="noopener">数据(JSON)</a>
-      <a href="data/source.xlsx" target="_blank" rel="noopener">原始表格(XLSX)</a>
+      <a href="LICENSE" target="_blank" rel="noopener">许可(CC BY 4.0)</a>
       <a href="https://github.com/SJTU-WirelessAI-Lab/Communication-Foundation-Models" target="_blank" rel="noopener">GitHub</a>
     </div>
   </div>
