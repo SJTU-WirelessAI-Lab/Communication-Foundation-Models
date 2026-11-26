@@ -19,7 +19,7 @@ jobs:
         with:
           node-version: 22
 
-      - name: Guard: internal workbook must not be tracked
+      - name: Guard internal workbook out of the repo
         run: |
           if git ls-files --error-unmatch data/source.xlsx >/dev/null 2>&1; then
             echo "::error::data/source.xlsx 是工作组内部文稿，不得进入仓库"
