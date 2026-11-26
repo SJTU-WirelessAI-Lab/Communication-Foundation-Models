@@ -13,7 +13,6 @@
     sort: 'date-desc',
     tags: [],
     hetOnly: false,
-    peOnly: false
   };
 
   // ---------------------------------------------------------------- 工具
@@ -73,7 +72,6 @@
   function matches(m) {
     if (state.kind && m.kind !== state.kind) return false;
     if (state.hetOnly && !(m.kind === 'native' && m.hetero === 'yes')) return false;
-    if (state.peOnly && !(m.kind === 'native' && m.pe_prior === 'yes')) return false;
     if (state.tags.length) {
       if (m.kind !== 'native') return false;
       var tags = m.input_tags || [];
@@ -135,8 +133,6 @@
     if (isN) {
       mods.push('<span class="mod ' + (m.hetero === 'yes' ? 'full' : 'none') + '">异构CSI ' +
         (m.hetero === 'yes' ? '✓' : (m.hetero === 'no' ? '×' : '—')) + '</span>');
-      mods.push('<span class="mod ' + (m.pe_prior === 'yes' ? 'full' : 'none') + '">帧结构PE ' +
-        (m.pe_prior === 'yes' ? '✓' : (m.pe_prior === 'no' ? '×' : '—')) + '</span>');
     } else {
       mods.push('<span class="mod full">' + esc(dash(m.category)) + '</span>');
       if (m.base_family) mods.push('<span class="mod part">' + esc(m.base_family) + '</span>');
@@ -212,7 +208,7 @@
 
     var head = '<thead><tr>' +
       '<th class="name l">模型</th><th class="wrap l">输入表征</th>' +
-      '<th class="wrap l">注意力骨架</th><th class="wrap">帧结构 PE</th>' +
+      '<th class="wrap l">注意力骨架</th>' +
       '<th>异构 CSI</th><th>参数量 (M)</th></tr></thead>';
 
     var body = rows.map(function (m) {
@@ -223,8 +219,6 @@
           '<span class="yr">' + esc(m.month) + '</span></td>' +
         '<td class="l wrap">' + esc(dash(m.input)) + '</td>' +
         '<td class="l wrap">' + esc(dash(m.attn_family)) + '<span class="sub">' + esc(dash(m.attn)) + '</span></td>' +
-        '<td class="' + CELL[m.pe_prior] + '">' + mark(m.pe_prior, m.pe) +
-          '<span class="sub">' + esc(m.pe_prior === 'yes' ? '使用帧结构先验' : (m.pe_prior === 'no' ? '未使用' : '未标注')) + '</span></td>' +
         '<td class="' + CELL[m.hetero] + '">' + mark(m.hetero, m.hetero_raw) + '</td>' +
         '<td class="p">' + esc(dash(m.params_M_text)) + '</td>' +
       '</tr>';
@@ -320,14 +314,12 @@
     });
     $('sort').addEventListener('change', function () { state.sort = this.value; renderGrid(); });
     $('het-only').addEventListener('change', function () { state.hetOnly = this.checked; renderGrid(); });
-    $('pe-only').addEventListener('change', function () { state.peOnly = this.checked; renderGrid(); });
     $('reset').addEventListener('click', function () {
-      state = { q: '', kind: '', sort: 'date-desc', tags: [], hetOnly: false, peOnly: false };
+      state = { q: '', kind: '', sort: 'date-desc', tags: [], hetOnly: false };
       $('search').value = '';
       $('kind').value = '';
       $('sort').value = 'date-desc';
       $('het-only').checked = false;
-      $('pe-only').checked = false;
       $('chips-row').classList.remove('is-off');
       renderChips();
       renderGrid();

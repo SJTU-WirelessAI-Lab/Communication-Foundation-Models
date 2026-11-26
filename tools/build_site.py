@@ -15,7 +15,6 @@ OUT_MD = ROOT / "README.md"
 
 REPO = "SJTU-WirelessAI-Lab/Communication-Foundation-Models"
 
-PE_LABEL = {"yes": "✓", "no": "×", "na": "—"}
 HET_LABEL = {"yes": "✓", "no": "×", "na": "—"}
 
 
@@ -64,7 +63,6 @@ def main():
     cat_c = Counter(m["category"] for m in adapted)
     org_c = Counter(m["org"] for m in models)
     ctry_c = Counter(m["country_label"] for m in models)
-    pe_yes = sum(1 for m in native if m["pe_prior"] == "yes")
     het_yes = sum(1 for m in native if m["hetero"] == "yes")
     p_nat = sorted(m["params_M"] for m in native if m["params_M"])
     p_adp = sorted(m["params_M"] for m in adapted if m["params_M"])
@@ -140,9 +138,8 @@ def main():
     A("")
     A(table(["骨架类型", "条目数", "占比"], [[k, v, pct(v, len(native))] for k, v in attn_c.most_common()]))
     A("")
-    A(f"原生模型中，**{pe_yes}/{len(native)}** 条（{pct(pe_yes, len(native))}）在位置编码中引入"
-      "无线帧结构先验（时隙 / 子载波 / 天线排列），"
-      f"**{het_yes}/{len(native)}** 条（{pct(het_yes, len(native))}）声明可处理异构 CSI（不同天线数、带宽或子载波数）。")
+    A(f"原生模型中，**{het_yes}/{len(native)}** 条（{pct(het_yes, len(native))}）"
+      "声明可处理异构 CSI（不同天线数、带宽或子载波数）。")
     A("")
     A("**适配模型 · 预训练基座系列**")
     A("")
@@ -167,10 +164,10 @@ def main():
     for m in sorted(native, key=lambda x: x["date"], reverse=True):
         rows.append([
             m["code"], f"**{m['name']}**", m["date"], m["org"],
-            m["input"], PE_LABEL[m["pe_prior"]], HET_LABEL[m["hetero"]],
+            m["input"], HET_LABEL[m["hetero"]],
             m["params_M_text"], m["tasks"],
         ])
-    A(table(["编号", "模型", "发表时间", "第一作者单位", "输入表征", "帧结构PE", "异构CSI", "参数量(M)", "下游任务"], rows))
+    A(table(["编号", "模型", "发表时间", "第一作者单位", "输入表征", "异构CSI", "参数量(M)", "下游任务"], rows))
     A("")
     A("---")
     A("")
@@ -277,7 +274,7 @@ def main():
 
     OUT_MD.write_text("\n".join(md) + "\n", encoding="utf-8")
     print(f"wrote {OUT_MD} ({OUT_MD.stat().st_size / 1024:.0f} KB), {OUT_JS} ({OUT_JS.stat().st_size / 1024:.0f} KB)")
-    print(f"params counted native={len(p_nat)} adapted={len(p_adp)}  pe_yes={pe_yes} het_yes={het_yes}")
+    print(f"params counted native={len(p_nat)} adapted={len(p_adp)}  het_yes={het_yes}")
 
 
 if __name__ == "__main__":
