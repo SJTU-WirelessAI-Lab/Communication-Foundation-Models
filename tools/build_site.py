@@ -202,12 +202,11 @@ def main():
     A("")
     A("- **范围**：面向无线接入网（RAN）的人工智能大模型研究，含信道估计 / 预测 / 反馈、"
       "波束管理、定位、频谱感知、资源分配、接收机、语义与多模态融合等下游任务。")
-    A("- **数据来源**：整理自 CCSA TC5 WG6《人工智能大模型应用于无线接入网的场景、用例、需求和可行性研究》"
-      "（征求意见稿）附表「通信基座模型汇总」。原表属工作组内部文稿，不随仓库分发；"
-      "本站发布的是经结构化整理、字段归一后的 [`data/models.json`](data/models.json)。")
-    A("- **核验方式**：每篇文献的发表时间、第一作者单位均给出依据与来源链接（见原表「文献总表」），"
+    A("- **数据来源**：条目信息取自各论文原文与出版方记录，字段经统一归一后以 "
+      "[`data/models.json`](data/models.json) 发布，可直接引用或二次加工。")
+    A("- **核验方式**：每篇文献的发表时间、第一作者单位均给出依据与来源链接，"
       "以出版方记录、OpenAlex DOI 记录、机构邮箱等为准。")
-    A("- **编号**：N1–N76 为原生无线大模型，P1–P64 为预训练大模型适配，编号沿用原报告，便于交叉对照。")
+    A("- **编号**：N1–N76 为原生无线大模型，P1–P64 为预训练大模型适配，编号沿用原始编号体系，便于交叉对照。")
     A("- **单位**：参数量统一换算为 **M（百万）**，原表以 B 注明的条目已按 1 B = 1000 M 换算"
       "（如 2.4 B → 2400 M），表中不再重复标注单位；「—」表示原表未注明或不适用。")
     A("")
@@ -237,8 +236,8 @@ def main():
     A("            Wireless Foundation Models and Adapted Large Models},")
     A("  author = {Mo, Jianhua and {SJTU Wireless AI Lab}},")
     A("  year   = {2026},")
-    A("  note   = {Compiled from CCSA TC5 WG6 study on AI large models")
-    A("            for wireless access networks},")
+    A("  note   = {An index of native wireless foundation models")
+    A("            and adapted large models for wireless access networks},")
     A("  url    = {https://github.com/" + REPO + "}")
     A("}")
     A("```")
@@ -264,13 +263,12 @@ def main():
     A("**MIT** 允许在保留版权声明与许可声明的前提下自由使用、修改与再分发站点代码。")
     A("")
     A("> 说明：条目中的论文题目、作者、出版信息等事实性内容，其权利仍归各原文作者与出版方；"
-      "本许可仅覆盖本仓库自行整理的数据结构、字段取值与文字说明。原表（工作组征求意见稿）"
-      "不在授权范围内，亦不在本仓库中分发。")
+      "本许可仅覆盖本仓库自行整理的数据结构、字段取值与文字说明；"
+      "原始汇总表不在授权范围内，亦不在本仓库中分发。")
     A("")
     A("---")
     A("")
-    A(f"© 2026 SJTU-WirelessAI-Lab · 数据截至 {meta['last_month']} · "
-      "整理自 CCSA TC5 WG6 研究报告（征求意见稿）")
+    A(f"© 2026 SJTU-WirelessAI-Lab · 数据截至 {meta['last_month']}")
 
     OUT_MD.write_text("\n".join(md) + "\n", encoding="utf-8")
     print(f"wrote {OUT_MD} ({OUT_MD.stat().st_size / 1024:.0f} KB), {OUT_JS} ({OUT_JS.stat().st_size / 1024:.0f} KB)")
