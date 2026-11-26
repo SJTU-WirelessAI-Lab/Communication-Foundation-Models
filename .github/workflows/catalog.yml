@@ -1,0 +1,35 @@
+name: Catalog checks
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install deps
+        run: pip install openpyxl
+
+      - name: Check JS syntax
+        run: node --check assets/app.js
+
+      - name: Rebuild data from source.xlsx
+        run: python tools/build_data.py
+
+      - name: Rebuild site data and README
+        run: python tools/build_site.py
+
+      - name: Ensure generated files are committed
+        run: git diff --exit-code -- data/models.json assets/data.js README.md

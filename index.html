@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>通信基座模型索引 | Communication Foundation Models</title>
+<meta name="description" content="面向无线接入网的通信基座模型索引：汇编 2024–2026 年 140 篇文献，涵盖原生无线大模型与预训练大模型适配，统一给出输入表征、注意力架构、位置编码、训练数据、参数量与下游任务。">
+<link rel="stylesheet" href="assets/style.css?v=20261127">
+</head>
+<body>
+
+<!-- ================= header ================= -->
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <span class="brand-mark">FM</span>
+      <span class="brand-text">
+        <b>通信基座模型</b>
+        <span>Communication Foundation Models</span>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="#models">模型清单</a>
+      <a href="#matrix">技术路线</a>
+      <a href="#stats">规模与增长</a>
+      <a href="#abbr">技术缩写</a>
+      <a href="#about">关于</a>
+      <a href="https://github.com/SJTU-WirelessAI-Lab/Communication-Foundation-Models" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= hero ================= -->
+<div class="hero" id="top">
+  <div class="wrap">
+    <h1>无线接入网的<br><span class="grad">通信基座模型全景索引</span></h1>
+    <p class="lede">
+      系统汇编 <strong>2024 年以来</strong>公开发表的<strong>原生无线大模型</strong>与<strong>预训练大模型适配</strong>工作，
+      统一给出<strong>发表时间、第一作者单位、输入表征、注意力架构、位置编码、训练数据与规模、参数量、下游任务</strong>，
+      每条记录附<strong>论文出处与链接</strong>。数据整理自 CCSA TC5 WG6《人工智能大模型应用于无线接入网的场景、用例、需求和可行性研究》征求意见稿附表。
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#models">浏览模型 &#8595;</a>
+      <a class="btn" href="#matrix">查看技术路线矩阵</a>
+      <a class="btn" href="data/models.json" target="_blank" rel="noopener">下载数据(models.json)</a>
+    </div>
+
+    <div class="stats" id="stats-hero"></div>
+  </div>
+</div>
+
+<!-- ================= models ================= -->
+<section id="models">
+  <div class="wrap">
+    <div class="section-head">
+      <h2><span class="idx">01</span>模型清单</h2>
+      <p>点击卡片标题直达论文（DOI）页面；「训练数据与出处」展开可见完整单位、训练数据量与出版信息。搜索支持模型名、编号、单位、输入、任务与数据集关键词。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="toolbar-row">
+        <label class="search-box">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+          <input id="search" type="search" placeholder="搜索模型、编号（如 N76 / P62）、单位、关键词…" autocomplete="off">
+        </label>
+        <label class="field">类别
+          <select id="kind">
+            <option value="">全部</option>
+            <option value="native">原生无线大模型</option>
+            <option value="adapted">预训练大模型适配</option>
+          </select>
+        </label>
+        <label class="field">排序
+          <select id="sort">
+            <option value="date-desc">时间（新→旧）</option>
+            <option value="date-asc">时间（旧→新）</option>
+            <option value="param-desc">参数量（大→小）</option>
+            <option value="param-asc">参数量（小→大）</option>
+            <option value="name">名称（A→Z）</option>
+          </select>
+        </label>
+        <button class="btn" id="reset" type="button" style="padding:9px 14px">重置</button>
+      </div>
+      <div class="toolbar-row" id="chips-row">
+        <span class="filter-label">输入表征</span>
+        <div class="chips" id="chips"></div>
+        <span class="chips-hint">（仅作用于原生无线大模型）</span>
+      </div>
+      <div class="toolbar-row">
+        <label class="switch">
+          <input id="het-only" type="checkbox">
+          <span class="track"></span>
+          仅看支持异构 CSI 的原生模型
+        </label>
+        <label class="switch">
+          <input id="pe-only" type="checkbox">
+          <span class="track"></span>
+          仅看含帧结构先验 PE 的模型
+        </label>
+      </div>
+    </div>
+
+    <div class="result-line" id="result-line"></div>
+    <div id="grid-host"></div>
+  </div>
+</section>
+
+<!-- ================= matrix ================= -->
+<section id="matrix" style="background:var(--bg-alt);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+  <div class="wrap">
+    <div class="section-head">
+      <h2><span class="idx">02</span>技术路线对比矩阵</h2>
+      <p>横向对照两条路线。原生模型按<strong>输入表征 / 注意力骨架 / 位置编码 / 异构 CSI</strong>四维比较；
+        适配模型按<strong>基座系列 / 规模 / 下游任务</strong>比较。<strong>&#10003;</strong> 是、<strong>&#215;</strong> 否、<strong>&#8212;</strong> 原表未标注；
+        底色同步区分：<strong>浅青绿</strong>为是、<strong>浅灰</strong>为否或未标注。将鼠标悬停在单元格上可看原始表述。</p>
+    </div>
+
+    <div class="mx-legend">
+      <div class="legend-row">
+        <span class="legend-label">标记</span>
+        <span><b class="mark y" style="width:20px;height:20px;font-size:11px">&#10003;</b> 是 / 具备</span>
+        <span><b class="mark n" style="width:20px;height:20px;font-size:11px">&#215;</b> 否</span>
+        <span><b class="mark n" style="width:20px;height:20px;font-size:11px">&#8212;</b> 未标注</span>
+      </div>
+      <div class="legend-row">
+        <span class="legend-label">输入表征</span>
+        <span class="csi-key csi-full">CSI（空 / 时 / 频域信道）</span>
+        <span class="csi-key csi-rf">IQ / 频谱</span>
+        <span class="csi-key csi-part">CIR / 多径</span>
+        <span class="csi-key csi-none">视觉 / 多模态 / 其他</span>
+      </div>
+    </div>
+
+    <div class="mx-group">
+      <div class="mx-head">
+        <h3>原生无线大模型 / 技术路线 <span class="cnt" id="mx-native-count"></span></h3>
+        <p>以无线数据为输入与训练语料、自行构建骨干的专用基座。名称左侧色条对应输入表征类别。</p>
+      </div>
+      <div class="matrix-wrap">
+        <div class="matrix-scroll">
+          <table class="matrix" id="matrix-native"></table>
+        </div>
+      </div>
+    </div>
+
+    <div class="mx-group">
+      <div class="mx-head">
+        <h3>预训练大模型适配 / 技术路线 <span class="cnt" id="mx-adapted-count"></span></h3>
+        <p>复用语言 / 视觉 / 多模态基座或智能体，通过提示、LoRA、部分解冻与架构迁移适配无线任务。</p>
+      </div>
+      <div class="matrix-wrap">
+        <div class="matrix-scroll">
+          <table class="matrix" id="matrix-adapted"></table>
+        </div>
+      </div>
+    </div>
+
+    <p class="mx-note">矩阵取值直接来自附表字段，不做二次推断；完整表述见各卡片。</p>
+  </div>
+</section>
+
+<!-- ================= stats ================= -->
+<section id="stats">
+  <div class="wrap">
+    <div class="section-head">
+      <h2><span class="idx">03</span>规模与增长</h2>
+      <p>基于可公开核验的参数量（原生 54 条、适配 30 条）与文献发表月份统计。</p>
+    </div>
+
+    <div class="findings">
+      <div class="finding warn">
+        <div class="fnum" id="f-pe">1<small>/ 76</small></div>
+        <h4>帧结构先验在位置编码中几乎缺位</h4>
+        <p>仅有 AirFM-DDA（N20）在位置编码中显式引入时隙 / 天线等帧结构先验；56 条明确使用与帧结构无关的通用位置编码，其余未标注。</p>
+      </div>
+      <div class="finding alt">
+        <div class="fnum" id="f-het">30<small>/ 76</small></div>
+        <h4>异构 CSI 已成共识性要求</h4>
+        <p>30 条原生模型声明可处理不同天线数、带宽或子载波数的输入，占 39%；19 条明确不支持，27 条未标注。</p>
+      </div>
+      <div class="finding">
+        <div class="fnum">41.0<small>M vs 202.2 M</small></div>
+        <h4>两条路线的规模相差 4.9 倍</h4>
+        <p>原生模型参数量中位数 41.0 M；适配模型为 202.2 M，因其继承百 M 至 B 级语言 / 视觉基座。</p>
+      </div>
+    </div>
+
+    <div class="fig-grid">
+      <figure class="fig">
+        <img src="assets/fig-params-cdf.png" alt="原生无线大模型与预训练大模型适配的参数量累积分布">
+        <figcaption><b>图 1　参数量累积分布。</b>每个模型取其公开发布的最大规模；B 按 1 B = 1000 M 换算；标注「—」或仅说明闭源 / 不适用的记录未计入（原生 54 条、适配 30 条）。</figcaption>
+      </figure>
+      <figure class="fig">
+        <img src="assets/fig-cumulative.png" alt="两类模型按发表月份累计的数量曲线">
+        <figcaption><b>图 2　提出时间累计数量。</b>纵轴为截至该时点已提出的模型累计数（按文献发表年月计）；同月多条在同一点累加。原生类累计数量于 2026-06 反超适配类。</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= abbreviations ================= -->
+<section id="abbr" style="background:var(--bg-alt);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+  <div class="wrap">
+    <div class="section-head">
+      <h2><span class="idx">04</span>技术缩写</h2>
+      <p>正文与表中出现的缩写及其英文全称、中文释义。</p>
+    </div>
+    <div class="abbr-tools">
+      <label class="search-box">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+        <input id="abbr-search" type="search" placeholder="筛选缩写或释义…" autocomplete="off">
+      </label>
+      <span class="abbr-count" id="abbr-count"></span>
+    </div>
+    <div class="matrix-wrap">
+      <div class="matrix-scroll" style="max-height:560px;overflow-y:auto">
+        <table class="abbr" id="abbr-table"></table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= about ================= -->
+<section id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <h2><span class="idx">05</span>关于本索引</h2>
+      <p>收录范围、统计口径与维护方式。</p>
+    </div>
+    <div class="about-grid">
+      <div class="panel">
+        <h3><span class="ico">&#9679;</span>收录范围</h3>
+        <p>面向<strong>无线接入网（RAN）中的人工智能大模型</strong>研究，覆盖信道估计 / 预测 / 反馈、波束管理与预编码、定位与感知、频谱与干扰识别、资源分配、接收机与译码、语义与多模态融合等下游任务。</p>
+        <ul>
+          <li>时间跨度 2024-01 – 2026-11，共 140 篇：原生无线大模型 76 篇（N1–N76）、预训练大模型适配 64 篇（P1–P64）</li>
+          <li>第一作者单位 65 家，覆盖 16 个国家 / 地区</li>
+          <li>编号沿用原报告，便于与征求意见稿表格交叉对照</li>
+          <li>「—」表示原表未注明或不适用，不做补全或推断</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3><span class="ico">&#9679;</span>字段口径</h3>
+        <p><strong>发表时间</strong>：正式发表取在线发表或出版时间，会议取会议时间，预印本取 arXiv 首版时间。</p>
+        <p><strong>含帧结构先验的 PE</strong>：位置编码是否利用时隙、子载波、天线排列等无线帧结构；「&#215;」后括号内为实际采用的位置编码。</p>
+        <p><strong>异构 CSI</strong>：能否处理不同天线数、带宽或子载波数的 CSI 输入。</p>
+        <p><strong>参数量</strong>：原生模型默认单位为 M，以 B 计的条目单独标注；适配模型区分基座、总量与可训练量。斜线分隔同项工作中的不同规模。</p>
+      </div>
+      <div class="panel">
+        <h3><span class="ico">&#9679;</span>数据与复现</h3>
+        <p>本站为静态站点，数据源为 <code>data/models.json</code>，渲染逻辑在 <code>assets/app.js</code>，原始表格在 <code>data/source.xlsx</code>。</p>
+        <ul>
+          <li><code>python tools/build_data.py</code>：Excel → <code>data/models.json</code></li>
+          <li><code>python tools/build_site.py</code>：JSON → <code>assets/data.js</code> + <code>README.md</code></li>
+        </ul>
+        <p>仓库：<a href="https://github.com/SJTU-WirelessAI-Lab/Communication-Foundation-Models" target="_blank" rel="noopener">SJTU-WirelessAI-Lab/Communication-Foundation-Models</a></p>
+      </div>
+      <div class="panel">
+        <h3><span class="ico">&#9679;</span>引用与致谢</h3>
+        <p>数据整理自 CCSA TC5 WG6《人工智能大模型应用于无线接入网的场景、用例、需求和可行性研究》（征求意见稿）附表「通信基座模型汇总」，各条目的时间与单位依据见原表「文献总表」。</p>
+        <p>若发现遗漏或错标，欢迎提交 Issue 或 Pull Request。</p>
+        <p><a href="https://github.com/SJTU-WirelessAI-Lab/Communication-Foundation-Models/issues" target="_blank" rel="noopener">提交 Issue &#8599;</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= footer ================= -->
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; <span id="year-now">2026</span> 通信基座模型索引 · 由 SJTU-WirelessAI-Lab 维护</p>
+    <div class="links">
+      <a href="data/models.json" target="_blank" rel="noopener">数据(JSON)</a>
+      <a href="data/source.xlsx" target="_blank" rel="noopener">原始表格(XLSX)</a>
+      <a href="https://github.com/SJTU-WirelessAI-Lab/Communication-Foundation-Models" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/data.js?v=20261127"></script>
+<script src="assets/app.js?v=20261127"></script>
+</body>
+</html>
