@@ -166,7 +166,7 @@ def main():
         rows.append([
             m["code"], f"**{m['name']}**", m["date"], m["org"],
             m["input"], PE_LABEL[m["pe_prior"]], HET_LABEL[m["hetero"]],
-            m["params_raw"], m["tasks"],
+            m["params_M_text"], m["tasks"],
         ])
     A(table(["编号", "模型", "发表时间", "第一作者单位", "输入表征", "帧结构PE", "异构CSI", "参数量(M)", "下游任务"], rows))
     A("")
@@ -180,9 +180,9 @@ def main():
     for m in sorted(adapted, key=lambda x: x["date"], reverse=True):
         rows.append([
             m["code"], f"**{m['name']}**", m["date"], m["org"],
-            m["category"], m["backbone"], m["params_raw"], m["tasks"],
+            m["category"], m["backbone"], m["params_M_text"], m["tasks"],
         ])
-    A(table(["编号", "模型", "发表时间", "第一作者单位", "类别", "预训练基座", "参数量", "下游任务"], rows))
+    A(table(["编号", "模型", "发表时间", "第一作者单位", "类别", "预训练基座", "参数量(M)", "下游任务"], rows))
     A("")
     A("---")
     A("")
@@ -208,8 +208,8 @@ def main():
     A("- **核验方式**：每篇文献的发表时间、第一作者单位均给出依据与来源链接（见原表「文献总表」），"
       "以出版方记录、OpenAlex DOI 记录、机构邮箱等为准。")
     A("- **编号**：N1–N76 为原生无线大模型，P1–P64 为预训练大模型适配，编号沿用原报告，便于交叉对照。")
-    A("- **单位**：K＝千，M＝百万，B＝十亿；参数量默认单位为 M，以 B 计的条目单独标注。"
-      "「—」表示原表未注明或不适用。")
+    A("- **单位**：参数量统一换算为 **M（百万）**，原表以 B 注明的条目已按 1 B = 1000 M 换算"
+      "（如 2.4 B → 2400 M），表中不再重复标注单位；「—」表示原表未注明或不适用。")
     A("")
     A("## 贡献方式")
     A("")

@@ -133,6 +133,35 @@ def tidy(s: str) -> str:
 # ---------------------------------------------------------------- 参数量
 UNIT = {"K": 1e-3, "M": 1.0, "B": 1e3}
 
+def to_M(text: str) -> str:
+    """把「参数量」格子里的单位统一成 M（百万）：B×1000、K÷1000、M 去掉后缀。
+
+    只替换「数字 + 单位」且单位后不是字母数字的位置（避免 5G / 3GPP 一类误伤），
+    单位本身由列标题给出，故 M 后缀一并去掉。
+    """
+    s = tidy(text)
+    if not s or s == "—":
+        return s
+
+    def fmt(v: float) -> str:
+        v = round(v, 4)
+        return str(int(v)) if abs(v - int(v)) < 1e-9 else ("%g" % v)
+
+    def rep(m):
+        num, unit = m.group(1), m.group(2)
+        try:
+            val = float(num)
+        except ValueError:
+            return m.group(0)
+        if unit == "B":
+            return fmt(val * 1000)
+        if unit == "K":
+            return fmt(val / 1000)
+        return fmt(val)  # 已是 M
+
+    return re.sub(r"(\d+(?:\.\d+)?)\s*([KMB])(?![A-Za-z0-9])", rep, s)
+
+
 # 原表这些格子里的数字不是「模型参数量」（分别是注意力块维度、样本数），不参与统计
 NOT_PARAMS = {"P15", "P42"}
 
@@ -291,6 +320,7 @@ def main():
             "params_raw": p_raw,
             "params_M": pmax,
             "params_min_M": pmin,
+            "params_M_text": to_M(p_raw),
             "tasks": tidy(r.get("下游任务")),
             "hetero": {"✓": "yes", "×": "no"}.get(het, "na"),
             "hetero_raw": het,
@@ -328,6 +358,7 @@ def main():
             "params_raw": p_raw,
             "params_M": pmax,
             "params_min_M": pmin,
+            "params_M_text": to_M(p_raw),
             "tasks": tidy(r.get("下游任务")),
             "title": ref.get("title", ""),
             "authors": ref.get("authors", ""),
@@ -351,6 +382,16 @@ def main():
         v = tidy(r.get("说明"))
         if k and k != "项目":
             notes.append({"item": k, "desc": v})
+
+    # 本站统一以 M 为单位呈现参数量，同步修订该条说明，避免与表格列冲突
+    for n in notes:
+        if n["item"] == "参数量":
+            n["desc"] = ("原生无线大模型统一以 M（百万）为单位，原表以 B 计值的条目已按 "
+                         "1 B = 1000 M 换算；斜线分隔同项工作中的不同模型规模。"
+                         "预训练大模型适配区分基座、总参数量和可训练参数量。")
+        elif n["item"] == "数量单位与符号":
+            n["desc"] = ("参数量统一以 M（百万）为单位；样本量仍沿用 K＝千、M＝百万、B＝十亿。"
+                         "「—」表示原表未注明或不适用。")
 
     native = [m for m in models if m["kind"] == "native"]
     adapted = [m for m in models if m["kind"] == "adapted"]

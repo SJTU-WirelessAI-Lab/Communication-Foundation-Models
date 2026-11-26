@@ -65,7 +65,7 @@
   function haystack(m) {
     return [
       m.name, m.code, m.org, m.affiliation, m.input, m.attn, m.pe, m.dataset,
-      m.data_size, m.params_raw, m.tasks, m.backbone, m.category, m.base_family,
+      m.data_size, m.params_raw, m.params_M_text, m.tasks, m.backbone, m.category, m.base_family,
       m.title, m.authors, m.venue, m.country_label, (m.input_tags || []).join(' ')
     ].join(' ').toLowerCase();
   }
@@ -122,12 +122,12 @@
       rows.push(kv('输入', m.input));
       rows.push(kv('注意力', m.attn));
       rows.push(kv('位置编码', m.pe));
-      rows.push(kv('参数量', m.params_raw, true));
+      rows.push(kv('参数量(M)', m.params_M_text, true));
       rows.push(kv('任务', m.tasks));
     } else {
       rows.push(kv('类别', m.category));
       rows.push(kv('基座', m.backbone));
-      rows.push(kv('参数量', m.params_raw, true));
+      rows.push(kv('参数量(M)', m.params_M_text, true));
       rows.push(kv('任务', m.tasks));
     }
 
@@ -226,7 +226,7 @@
         '<td class="' + CELL[m.pe_prior] + '">' + mark(m.pe_prior, m.pe) +
           '<span class="sub">' + esc(m.pe_prior === 'yes' ? '使用帧结构先验' : (m.pe_prior === 'no' ? '未使用' : '未标注')) + '</span></td>' +
         '<td class="' + CELL[m.hetero] + '">' + mark(m.hetero, m.hetero_raw) + '</td>' +
-        '<td class="p">' + esc(dash(m.params_raw)) + '</td>' +
+        '<td class="p">' + esc(dash(m.params_M_text)) + '</td>' +
       '</tr>';
     }).join('');
 
@@ -241,7 +241,7 @@
     var head = '<thead><tr>' +
       '<th class="name l">模型</th><th class="l">类别</th>' +
       '<th class="l">基座系列</th><th class="wrap l">预训练基座</th>' +
-      '<th>参数量</th><th class="wrap l">下游任务</th></tr></thead>';
+      '<th>参数量 (M)</th><th class="wrap l">下游任务</th></tr></thead>';
 
     var body = rows.map(function (m) {
       return '<tr>' +
@@ -252,7 +252,7 @@
         '<td class="l">' + esc(dash(m.category)) + '</td>' +
         '<td class="l">' + esc(dash(m.base_family)) + '</td>' +
         '<td class="l wrap">' + esc(dash(m.backbone)) + '</td>' +
-        '<td class="p">' + esc(dash(m.params_raw)) + '</td>' +
+        '<td class="p">' + esc(dash(m.params_M_text)) + '</td>' +
         '<td class="l wrap">' + esc(dash(m.tasks)) + '</td>' +
       '</tr>';
     }).join('');
