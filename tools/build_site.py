@@ -6,6 +6,7 @@
 import json
 import re
 from collections import Counter
+from statistics import median
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -73,12 +74,25 @@ def main():
     cat_c = Counter(m["category"] for m in adapted)
     org_c = Counter(m["org"] for m in models)
     ctry_c = Counter(m["country_label"] for m in models)
-    het_yes = sum(1 for m in nat_curated if m["hetero"] == "yes")
-    p_nat = sorted(m["params_M"] for m in nat_curated if m["params_M"])
-    p_adp = sorted(m["params_M"] for m in adapted if m["params_M"] and not m.get("supplement"))
+    het_yes = sum(1 for m in native if m["hetero"] == "yes")
+    het_no = sum(1 for m in native if m["hetero"] == "no")
+    het_na = len(native) - het_yes - het_no
+    # 参数量口径：只算公开可核验的，补录条目一并计入（与 tools/plot_figs.py 图 1 同源）
+    p_nat = sorted(m["params_M"] for m in native if m["params_M"])
+    p_adp = sorted(m["params_M"] for m in adapted if m["params_M"])
+    MED_NATIVE, MED_ADAPTED = round(median(p_nat), 1), round(median(p_adp), 1)
+    MED_RATIO = median(p_adp) / median(p_nat)  # 与图 1 的倍数标注同源
 
-    # 中位数与 assets/fig-params-cdf.png 保持一致（原报告口径，四舍五入后 41.0 / 202.2）
-    MED_NATIVE, MED_ADAPTED = 41.0, 202.2
+    # 累计曲线反超月份（与图 2 的判定一致：按月累计、跳过 2025-06 之前的早期交叉）
+    c_nat = Counter(m["month"] for m in native)
+    c_adp = Counter(m["month"] for m in adapted)
+    acc_n = acc_a = 0
+    CROSS = ""
+    for mo in sorted(set(c_nat) | set(c_adp)):
+        acc_n += c_nat[mo]
+        acc_a += c_adp[mo]
+        if not CROSS and acc_n > acc_a and mo > "2025-06":
+            CROSS = mo
 
     md = []
     A = md.append
@@ -104,12 +118,12 @@ def main():
     # 图
     A(f"**规模分布**：在公开参数量可比的条目中（原生 {len(p_nat)} 条、适配 {len(p_adp)} 条），"
       f"原生模型中位数 **{MED_NATIVE} M**、适配模型中位数 **{MED_ADAPTED} M**，二者相差约 "
-      f"**{MED_ADAPTED / MED_NATIVE:.1f} 倍**——前者以轻量专用模型为主，"
+      f"**{MED_RATIO:.1f} 倍**——前者以轻量专用模型为主，"
       "后者继承了语言/视觉基座的百 M 至 B 级规模。")
     A("")
     A("![参数量累积分布](assets/fig-params-cdf.png)")
     A("")
-    A("**增长趋势**：原生类累计数量于 **2026-06** 反超适配类，此后持续领先，"
+    A(f"**增长趋势**：原生类累计数量于 **{CROSS}** 反超适配类，此后持续领先，"
       "说明「以无线数据从头预训练」的路线在 2026 年成为主流。")
     A("")
     A("![提出时间累计数量](assets/fig-cumulative.png)")
@@ -149,8 +163,9 @@ def main():
     A("")
     A(table(["骨架类型", "条目数", "占比"], [[k, v, pct(v, len(native))] for k, v in attn_c.most_common()]))
     A("")
-    A(f"在**已核**的 {len(nat_curated)} 条原生模型中，**{het_yes}** 条（{pct(het_yes, len(nat_curated))}）"
-      "声明可处理异构 CSI（不同天线数、带宽或子载波数）；补录条目未计入该项统计。")
+    A(f"在 {len(native)} 条原生模型中，**{het_yes}** 条（{pct(het_yes, len(native))}）"
+      f"声明可处理异构 CSI（不同天线数、带宽或子载波数）；{het_no} 条明确不支持，"
+      f"其余 {het_na} 条未标注。")
     A("")
     A("**适配模型 · 预训练基座系列**")
     A("")
