@@ -581,3 +581,6 @@ table.abbr td:last-child { color: var(--text-2); }
   font-size: 10px; line-height: 1.6; border-radius: 3px;
   color: #854F0B; background: #FAEEDA; border: 0.5px solid #FAC775;
 }
+.badge-sup.ok {
+  color: #0F6B4F; background: #E6F6EE; border-color: #A8DCC4;
+}

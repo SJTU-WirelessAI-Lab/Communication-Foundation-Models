@@ -148,6 +148,8 @@
     var more = [];
     if (m.dataset) more.push('<p><span class="lbl">训练数据：</span>' + esc(m.dataset) + '</p>');
     if (m.data_size) more.push('<p><span class="lbl">数据规模：</span>' + esc(m.data_size) + '</p>');
+    if (m.params_note) more.push('<p><span class="lbl">参数构成：</span>' + esc(m.params_note) + '</p>');
+    if (m.verified_note) more.push('<p><span class="lbl">核对依据：</span>' + esc(m.verified_note) + '</p>');
     if (m.title) more.push('<p><span class="lbl">论文：</span>' + esc(m.title) + '</p>');
     if (m.authors) more.push('<p><span class="lbl">作者：</span>' + esc(m.authors) + '</p>');
     if (m.venue) more.push('<p><span class="lbl">出处：</span>' + esc(m.venue) + '</p>');
@@ -165,7 +167,9 @@
         '<div class="badges">' +
           '<span class="badge-year">' + esc(m.month || m.date) + '</span>' +
           '<span class="badge-code">' + esc(m.code) + '</span>' +
-          (m.supplement ? '<span class="badge-sup">补录·待核</span>' : '') +
+          (m.supplement
+            ? (m.verified ? '<span class="badge-sup ok">补录·已核</span>' : '<span class="badge-sup">补录·待核</span>')
+            : '') +
         '</div>' +
       '</div>' +
       '<div class="kv">' + rows.join('') + '</div>' +

@@ -61,6 +61,7 @@ def main():
     adapted = [m for m in models if m["kind"] == "adapted"]
     total = len(models)
     n_sup = sum(1 for m in models if m.get("supplement"))
+    n_ver = sum(1 for m in models if m.get("verified"))
     nat_curated = [m for m in native if not m.get("supplement")]
     nat_by_code = sorted(native, key=by_code)
     adp_by_code = sorted(adapted, key=by_code)
@@ -73,8 +74,8 @@ def main():
     org_c = Counter(m["org"] for m in models)
     ctry_c = Counter(m["country_label"] for m in models)
     het_yes = sum(1 for m in nat_curated if m["hetero"] == "yes")
-    p_nat = sorted(m["params_M"] for m in native if m["params_M"])
-    p_adp = sorted(m["params_M"] for m in adapted if m["params_M"])
+    p_nat = sorted(m["params_M"] for m in nat_curated if m["params_M"])
+    p_adp = sorted(m["params_M"] for m in adapted if m["params_M"] and not m.get("supplement"))
 
     # 中位数与 assets/fig-params-cdf.png 保持一致（原报告口径，四舍五入后 41.0 / 202.2）
     MED_NATIVE, MED_ADAPTED = 41.0, 202.2
@@ -97,7 +98,7 @@ def main():
     A(f"当前索引 **{total}** 篇文献、时间跨度 **{meta['first_month']} – {meta['last_month']}**，"
       f"覆盖 **{meta['org_count']}** 家第一作者单位、**{meta['country_count']}** 个国家/地区。"
       f"其中原生无线大模型 **{len(native)}** 篇（N01–N{len(native):02d}）、预训练大模型适配 **{len(adapted)}** 篇（P01–P{len(adapted):02d}）。"
-      f"另有 **{n_sup}** 条由维护者的 Zotero 群组库补录（卡片与矩阵标「补录·待核」）。")
+      f"另有 **{n_sup}** 条由维护者的 Zotero 群组库补录（卡片与矩阵标「补录·待核」，已核对全文者标「补录·已核」）。")
     A("")
 
     # 图
@@ -179,6 +180,9 @@ def main():
         ])
     A(table(["编号", "模型", "发表时间", "第一作者单位", "输入表征", "异构CSI", "参数量(M)", "下游任务"], rows))
     A("")
+    for m in sorted(native, key=by_code):
+        if m.get("params_note"):
+            A(f"> 注：{m['name']}（{m['code']}）的参数量为{m['params_note']}。")
     A("---")
     A("")
     A(f"## 预训练大模型适配（{len(adapted)}）")
@@ -228,7 +232,8 @@ def main():
     A(f"- **补录条目**：其中 {n_sup} 条于 2026-11-27 由维护者的 "
       "Zotero 群组库补入。题录信息（标题、作者、出处、时间、链接）可直接核验；输入表征、注意力骨架、"
       "下游任务为依据摘要的初判；参数量与训练数据多未公开，以「—」表示，不参与规模统计与图表。"
-      "卡片与矩阵中标「补录·待核」，核校后去掉标记即转为正式条目。")
+      f"卡片与矩阵中标「补录·待核」；其中 {n_ver} 条已对照论文全文逐项核校，标「补录·已核」，"
+      "其参数量、下游任务与训练数据以原文表格与实验章节为准。")
     A("- **单位**：参数量统一换算为 **M（百万）**，原表以 B 注明的条目已按 1 B = 1000 M 换算"
       "（如 2.4 B → 2400 M），表中不再重复标注单位；「—」表示原表未注明或不适用。")
     A("")
