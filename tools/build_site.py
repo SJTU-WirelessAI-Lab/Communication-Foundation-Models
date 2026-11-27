@@ -47,7 +47,7 @@ def pct(n, total):
 
 
 def by_code(m):
-    """按编号数值排序：N01 < N02 < … < N105（字符串序会把 N100 排到 N99 前）。"""
+    """按编号数值排序：N001 < N002 < … < N103（字符串序会把 N101 排到 N099 前）。"""
     return int(re.sub(r"\D", "", m["code"]))
 
 
@@ -97,7 +97,7 @@ def main():
     A("")
     A(f"当前索引 **{total}** 篇文献、时间跨度 **{meta['first_month']} – {meta['last_month']}**，"
       f"覆盖 **{meta['org_count']}** 家第一作者单位、**{meta['country_count']}** 个国家/地区。"
-      f"其中原生无线大模型 **{len(native)}** 篇（N01–N{len(native):02d}）、预训练大模型适配 **{len(adapted)}** 篇（P01–P{len(adapted):02d}）。"
+      f"其中原生无线大模型 **{len(native)}** 篇（N001–N{len(native):03d}）、预训练大模型适配 **{len(adapted)}** 篇（P001–P{len(adapted):03d}）。"
       f"另有 **{n_sup}** 条由维护者的 Zotero 群组库补录，均已对照论文全文核校（卡片与矩阵标「补录·已核」）。")
     A("")
 
@@ -132,9 +132,9 @@ def main():
     A("## 模型总览")
     A("")
     A(table(["类别", "条目数", "编号区间", "时间跨度", "代表路线"], [
-        ["原生无线大模型", len(native), f"N01–N{len(native):02d}",
+        ["原生无线大模型", len(native), f"N001–N{len(native):03d}",
          f"{nat_by_code[0]['month']} – {nat_by_code[-1]['month']}", "以无线数据（CSI / IQ / 多径）从头预训练专用基座"],
-        ["预训练大模型适配", len(adapted), f"P01–P{len(adapted):02d}",
+        ["预训练大模型适配", len(adapted), f"P001–P{len(adapted):03d}",
          f"{adp_by_code[0]['month']} – {adp_by_code[-1]['month']}", "复用语言 / 视觉 / 多模态基座，做轻量微调或提示适配"],
         ["**合计**", f"**{total}**", "—", f"{meta['first_month']} – {meta['last_month']}", "—"],
     ]))
@@ -225,8 +225,8 @@ def main():
       "只保留正式发表的一条，优先级为期刊 > 会议 > arXiv；"
       "同一模型的两篇不同论文（如 IEEE Network 短文与 JSAC 长文）按独立条目分别保留，"
       "参数量与下游任务分别按各自原文核对；技术路线不同的续作（如 WiFo-2、CSI-CLIP++）同样保留。")
-    A(f"- **编号**：N01–N{len(native):02d} 为原生无线大模型，P01–P{len(adapted):02d} 为预训练大模型适配，"
-      "两组各自独立编号。编号按**发表时间从旧到新**编排，最早的一条为 01，两位补零（N01、P01…，满 100 起三位）；"
+    A(f"- **编号**：N001–N{len(native):03d} 为原生无线大模型，P001–P{len(adapted):03d} 为预训练大模型适配，"
+      "两组各自独立编号。编号按**发表时间从旧到新**编排，最早的一条为 001，统一三位补零（N001、P001…）；"
       "时间只精确到月或年时按该月/该年首日排序，同一排序值沿用原表次序。"
       "原始编号保留在数据文件的 `orig_code` 字段，便于与既有表格、报告 PDF 交叉对照。")
     A(f"- **补录条目**：其中 {n_sup} 条由维护者的 Zotero 群组库补入，题录信息（标题、作者、出处、时间、链接）可直接核验；"

@@ -1,10 +1,10 @@
 # -*- coding: utf-8 -*-
-"""把 N / P 编号改为「按发表时间从旧到新」并两位补零（N01、N02…）。
+"""把 N / P 编号改为「按发表时间从旧到新」并三位补零（N001、N002…）。
 
 编号规则
 --------
 * 原生（native）与适配（adapted）各自独立编号，前缀分别为 N / P；
-* 组内按发表时间升序，最早的一条为 01；
+* 组内按发表时间升序，最早的一条为 001；
 * 时间只精确到月或年时，视为该月/该年首日参与排序；
 * 同一排序值时沿用原表次序：旧编号是「从新到旧」，故原编号大者发表更早、排在前；
 * 原编号写入 orig_code，便于与原始表格、报告 PDF 交叉对照。
@@ -49,7 +49,7 @@ def assign(models):
                                   -code_num(m.get("orig_code") or m.get("code"))))
         for i, m in enumerate(group, 1):
             old = m.get("orig_code") or m.get("code")
-            new = "%s%02d" % (prefix, i)
+            new = "%s%03d" % (prefix, i)
             m["orig_code"] = old
             m["code"] = new
             mapping.append((old, new, m.get("name", "")))

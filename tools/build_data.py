@@ -384,7 +384,7 @@ def main():
 
     models.sort(key=lambda m: (m["date"], m["code"]))
 
-    # 统一编号：按发表时间从旧到新、两位补零（N01、P01…），原编号存入 orig_code。
+    # 统一编号：按发表时间从旧到新、三位补零（N001、P001…），原编号存入 orig_code。
     # 注意 parse_params 的 NOT_PARAMS 判断发生在上面的循环里，用的仍是原表编号，语义不变。
     from renumber import assign, reorder_fields
     assign(models)
@@ -411,7 +411,7 @@ def main():
                          "1 B = 1000 M 换算；斜线分隔同项工作中的不同模型规模。"
                          "预训练大模型适配区分基座、总参数量和可训练参数量。")
         elif n["item"] == "原文编号":
-            n["desc"] = ("N01 起为原生无线大模型，P01 起为预训练大模型适配，两组各自独立编号，"
+            n["desc"] = ("N001 起为原生无线大模型，P001 起为预训练大模型适配，两组各自独立编号，"
                          "按发表时间从旧到新编排，最早的一条为 01；原始编号见 orig_code 字段。")
         elif n["item"] == "排序":
             n["desc"] = ("表格按发表时间从旧到新排列，与编号顺序一致；网页默认从新到旧。"
