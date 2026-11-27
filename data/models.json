@@ -7,8 +7,8 @@
   "adapted": 87,
   "first_month": "2024-01",
   "last_month": "2026-11",
-  "org_count": 66,
-  "country_count": 16,
+  "org_count": 76,
+  "country_count": 17,
   "supplement_count": 51
  },
  "models": [
@@ -2225,10 +2225,10 @@
    "kind": "native",
    "date": "2026-02-04",
    "month": "2026-02",
-   "affiliation": "ADT Research",
+   "affiliation": "ADT Research (ADT Inc.), United States",
    "org": "ADT Research",
-   "country": "—",
-   "country_label": "未标注",
+   "country": "US",
+   "country_label": "美国",
    "input": "时频域WiFi CSI幅度",
    "input_tags": [
     "CSI"
@@ -4315,10 +4315,10 @@
    "kind": "native",
    "date": "2026-10-16",
    "month": "2026-10",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "College of Information Science and Electronic Engineering, Zhejiang University, Hangzhou, China",
+   "org": "浙江大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "CSI",
    "input_tags": [
     "CSI"
@@ -4345,7 +4345,7 @@
    "zotero": "25KCMYYL",
    "params_note": "默认配置 6.38 M；对比的 15 个 ResMLP 基线合计 32.1 M",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N89",
@@ -4354,10 +4354,10 @@
    "kind": "native",
    "date": "2026-09-06",
    "month": "2026-09",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "National Mobile Communications Research Laboratory, Southeast University, Nanjing, China",
+   "org": "东南大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "接收信号与信道矩阵",
    "input_tags": [
     "其他"
@@ -4384,7 +4384,7 @@
    "zotero": "2CKWK95I",
    "params_note": "GFM 2.19 M；不含 MPNN 2.03 M、不含图 Transformer 0.11 M",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N84",
@@ -4393,10 +4393,10 @@
    "kind": "native",
    "date": "2026-08-10",
    "month": "2026-08",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "Institute of Digital Future, Khalifa University, Abu Dhabi, UAE",
+   "org": "哈利法大学",
+   "country": "AE",
+   "country_label": "阿联酋",
    "input": "CSI",
    "input_tags": [
     "CSI"
@@ -4422,7 +4422,7 @@
    "supplement": true,
    "zotero": "4UE39F4I",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N33",
@@ -4431,10 +4431,10 @@
    "kind": "native",
    "date": "2026",
    "month": "2026",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "School of Information Science and Engineering, Southeast University, Nanjing, China",
+   "org": "东南大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "—",
    "input_tags": [
     "其他"
@@ -4461,7 +4461,7 @@
    "zotero": "5N5QY73J",
    "params_note": "基础模型 44.19 M，另有多时融合模块 10.25 M；规模档 14.78–52.60 M",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N94",
@@ -4470,10 +4470,10 @@
    "kind": "native",
    "date": "2026-10-14",
    "month": "2026-10",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "School of Electrical, Computer and Energy Engineering, Arizona State University, Tempe, AZ, USA",
+   "org": "亚利桑那州立大学",
+   "country": "US",
+   "country_label": "美国",
    "input": "—",
    "input_tags": [
     "其他"
@@ -4500,7 +4500,7 @@
    "zotero": "7A6WMQF9",
    "params_note": "编码器 8.46 M ＋ 解码器 1.12 M",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N103",
@@ -4509,10 +4509,10 @@
    "kind": "native",
    "date": "2026-11-19",
    "month": "2026-11",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "State Key Laboratory of Photonics and Communications, School of Electronics, Peking University, Beijing, China",
+   "org": "北京大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "CSI",
    "input_tags": [
     "CSI"
@@ -4539,7 +4539,7 @@
    "zotero": "88GQ7DY7",
    "params_note": "Large 变体 15.999 M；五档变体 0.263–15.999 M",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N82",
@@ -4548,10 +4548,10 @@
    "kind": "native",
    "date": "2026-08-05",
    "month": "2026-08",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "Carnegie Mellon University, Pittsburgh, PA, USA",
+   "org": "卡内基梅隆大学",
+   "country": "US",
+   "country_label": "美国",
    "input": "多径参数（路径增益、时延、角度）",
    "input_tags": [
     "其他"
@@ -4578,7 +4578,7 @@
    "zotero": "8KKU9F3Y",
    "params_note": "含环境 RAG 的完整模型 35.5 M；不加 RAG 为 35.26 M",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N59",
@@ -4587,10 +4587,10 @@
    "kind": "native",
    "date": "2026-05-22",
    "month": "2026-05",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "School of Electrical, Computer and Energy Engineering, Arizona State University, Tempe, AZ, USA",
+   "org": "亚利桑那州立大学",
+   "country": "US",
+   "country_label": "美国",
    "input": "—",
    "input_tags": [
     "其他"
@@ -4616,7 +4616,7 @@
    "supplement": true,
    "zotero": "B5M6CIWC",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N86",
@@ -4625,10 +4625,10 @@
    "kind": "native",
    "date": "2026-08-18",
    "month": "2026-08",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "School of Integrated Technology, Yonsei University, Seoul, South Korea",
+   "org": "延世大学",
+   "country": "KR",
+   "country_label": "韩国",
    "input": "CSI、IQ/频谱",
    "input_tags": [
     "CSI",
@@ -4656,7 +4656,7 @@
    "zotero": "DWHETMBI",
    "params_note": "环境编码器约 9.2 M；下游微调模型约 1.8 M",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N07",
@@ -4665,10 +4665,10 @@
    "kind": "native",
    "date": "2025-03-19",
    "month": "2025-03",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "State Key Laboratory of Photonics and Communications, School of Electronics, Peking University, Beijing, China",
+   "org": "北京大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "CSI",
    "input_tags": [
     "CSI"
@@ -4695,7 +4695,7 @@
    "zotero": "G8IVJUNZ",
    "params_note": "WiFo-Large 86.1 M；同系列 Tiny 0.3 / Little 1.4 / Small 5.5 / Base 21.6 M",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N52",
@@ -4704,10 +4704,10 @@
    "kind": "native",
    "date": "2026-04-19",
    "month": "2026-04",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "The Hong Kong University of Science and Technology (Guangzhou), Guangzhou, China",
+   "org": "香港科技大学（广州）",
+   "country": "CN",
+   "country_label": "中国",
    "input": "—",
    "input_tags": [
     "其他"
@@ -4733,7 +4733,7 @@
    "supplement": true,
    "zotero": "HW3D2T9V",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对",
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位",
    "params_note": "FARM-base 63.93 M（表 6）；另设 FARM-large"
   },
   {
@@ -4743,10 +4743,10 @@
    "kind": "native",
    "date": "2026-05-19",
    "month": "2026-05",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "Center for Pervasive Communications and Computing, University of California, Irvine, CA, USA",
+   "org": "加州大学欧文分校",
+   "country": "US",
+   "country_label": "美国",
    "input": "CSI",
    "input_tags": [
     "CSI"
@@ -4772,7 +4772,7 @@
    "supplement": true,
    "zotero": "I2BGJM4B",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对",
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位",
    "params_note": "编码器 1,594,658 参数（表 III/IV）"
   },
   {
@@ -4782,10 +4782,10 @@
    "kind": "native",
    "date": "2026-10-16",
    "month": "2026-10",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "Department of Electronic Engineering, Beijing National Research Center for Information Science and Technology, Tsinghua University, Beijing, China",
+   "org": "清华大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "角度-时延域 CSI",
    "input_tags": [
     "CSI"
@@ -4811,7 +4811,7 @@
    "supplement": true,
    "zotero": "K8E8DEPW",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对",
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对；该预印本首页未列单位，单位据同组已发表论文的作者标注核定",
    "params_note": "分布式部署：UE 侧 0.77 M ＋ BS 侧 0.33 M（表 VI，随任务略变）"
   },
   {
@@ -4821,10 +4821,10 @@
    "kind": "native",
    "date": "2026-05-15",
    "month": "2026-05",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "Department of Electrical and Electronic Engineering, The University of Hong Kong, Hong Kong, China",
+   "org": "香港大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "CSI",
    "input_tags": [
     "CSI"
@@ -4850,7 +4850,7 @@
    "supplement": true,
    "zotero": "KPSKQMQX",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N45",
@@ -4859,10 +4859,10 @@
    "kind": "native",
    "date": "2026-02-16",
    "month": "2026-02",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "Research Institute for Digital Future, Khalifa University, Abu Dhabi, UAE",
+   "org": "哈利法大学",
+   "country": "AE",
+   "country_label": "阿联酋",
    "input": "频谱图（IQ 转时频图）",
    "input_tags": [
     "IQ/频谱",
@@ -4890,7 +4890,7 @@
    "zotero": "MEKCRHDW",
    "params_note": "RF-GPT-7B（Qwen2.5-VL 微调），另有 3B 版本",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N91",
@@ -4899,10 +4899,10 @@
    "kind": "native",
    "date": "2026-10-06",
    "month": "2026-10",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "Interdisciplinary Centre for Security, Reliability and Trust (SnT), University of Luxembourg, Luxembourg",
+   "org": "卢森堡大学",
+   "country": "LU",
+   "country_label": "卢森堡",
    "input": "波束与信道观测序列",
    "input_tags": [
     "其他"
@@ -4928,7 +4928,7 @@
    "supplement": true,
    "zotero": "MNJ6RUJA",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N98",
@@ -4937,10 +4937,10 @@
    "kind": "native",
    "date": "2026-11-01",
    "month": "2026-11",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "State Key Laboratory of Photonics and Communications, School of Electronics, Peking University, Beijing, China",
+   "org": "北京大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "CSI、视觉+CSI",
    "input_tags": [
     "CSI",
@@ -4968,7 +4968,7 @@
    "zotero": "MNTP5QEY",
    "params_note": "统一基座；新任务适配仅需新增约 1–2 M 参数",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N81",
@@ -4977,10 +4977,10 @@
    "kind": "native",
    "date": "2026-08-03",
    "month": "2026-08",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "The Hong Kong University of Science and Technology, Hong Kong, China",
+   "org": "香港科技大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "视觉+CSI",
    "input_tags": [
     "视觉/多模态"
@@ -5006,7 +5006,7 @@
    "supplement": true,
    "zotero": "NPR7HKDS",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N02",
@@ -5015,10 +5015,10 @@
    "kind": "native",
    "date": "2024-06-09",
    "month": "2024-06",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "Nokia Bell Labs, Shanghai, China; also with Shanghai Jiao Tong University, Shanghai, China",
+   "org": "诺基亚贝尔实验室",
+   "country": "CN",
+   "country_label": "中国",
    "input": "CSI、视觉+CSI",
    "input_tags": [
     "CSI",
@@ -5046,7 +5046,7 @@
    "zotero": "P75QRZDY",
    "params_note": "ViT 主干 42.6 M；下游 MLP 适配头约 0.5 M",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N32",
@@ -5055,10 +5055,10 @@
    "kind": "native",
    "date": "2026",
    "month": "2026",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "College of Electronic and Information Engineering, Nanjing University of Aeronautics and Astronautics, Nanjing, China",
+   "org": "南京航空航天大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "视觉+CSI",
    "input_tags": [
     "视觉/多模态"
@@ -5085,7 +5085,7 @@
    "zotero": "QFPQL4WA",
    "params_note": "17 M 可训练 ＋ 109 M 冻结（仅微调最后两层 Transformer）",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N10",
@@ -5094,10 +5094,10 @@
    "kind": "native",
    "date": "2025-05-15",
    "month": "2025-05",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "Department of Electrical Engineering, Chalmers University of Technology, Gothenburg, Sweden",
+   "org": "查尔姆斯理工大学",
+   "country": "SE",
+   "country_label": "瑞典",
    "input": "CSI（CFR）",
    "input_tags": [
     "CSI"
@@ -5124,7 +5124,7 @@
    "zotero": "RQHQ3DER",
    "params_note": "LWLM 编码器 5.27 M；定位解码器 0.07 M",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N53",
@@ -5133,10 +5133,10 @@
    "kind": "native",
    "date": "2026-04-20",
    "month": "2026-04",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "State Key Laboratory of Photonics and Communications, School of Electronics, Peking University, Beijing, China",
+   "org": "北京大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "视觉+CSI",
    "input_tags": [
     "视觉/多模态"
@@ -5163,7 +5163,7 @@
    "zotero": "SVRFLHL3",
    "params_note": "总参数 27.72 M，按模态激活 13.05–17.23 M（表 XI）",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N09",
@@ -5172,10 +5172,10 @@
    "kind": "native",
    "date": "2025-05-14",
    "month": "2025-05",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "Center for Pervasive Communications and Computing, University of California, Irvine, CA, USA",
+   "org": "加州大学欧文分校",
+   "country": "US",
+   "country_label": "美国",
    "input": "CSI（MISO-OFDM）",
    "input_tags": [
     "CSI"
@@ -5201,7 +5201,7 @@
    "supplement": true,
    "zotero": "VICXSMTT",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N83",
@@ -5210,10 +5210,10 @@
    "kind": "native",
    "date": "2026-08-08",
    "month": "2026-08",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "State Key Laboratory of Photonics and Communications, School of Electronics, Peking University, Beijing, China",
+   "org": "北京大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "CSI、视觉+CSI",
    "input_tags": [
     "CSI",
@@ -5240,7 +5240,7 @@
    "supplement": true,
    "zotero": "WXWFNCYD",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N102",
@@ -5249,10 +5249,10 @@
    "kind": "native",
    "date": "2026-11-14",
    "month": "2026-11",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "State Key Laboratory of Photonics and Communications, School of Electronics, Peking University, Beijing, China",
+   "org": "北京大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "CSI",
    "input_tags": [
     "CSI"
@@ -5279,7 +5279,7 @@
    "zotero": "XGBLUK6J",
    "params_note": "共享循环结构 26.40 M；非循环堆叠为 87.85 M（表 V）",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N31",
@@ -5288,10 +5288,10 @@
    "kind": "native",
    "date": "2026",
    "month": "2026",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "State Key Laboratory of Photonics and Communications, School of Electronics, Peking University, Beijing, China",
+   "org": "北京大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "视觉+CSI",
    "input_tags": [
     "视觉/多模态"
@@ -5317,7 +5317,7 @@
    "supplement": true,
    "zotero": "93JFZTVG",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P63",
@@ -5326,10 +5326,10 @@
    "kind": "adapted",
    "date": "2026-03-17",
    "month": "2026-03",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "School of Information Science and Engineering, Southeast University, Nanjing, China",
+   "org": "东南大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "视觉+CSI",
    "input_tags": [
     "视觉/多模态"
@@ -5358,7 +5358,7 @@
    "backbone": "—",
    "category": "多模态模型",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P05",
@@ -5367,10 +5367,10 @@
    "kind": "adapted",
    "date": "2024-09-21",
    "month": "2024-09",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "Nokia Bell Labs, Shanghai, China",
+   "org": "诺基亚贝尔实验室",
+   "country": "CN",
+   "country_label": "中国",
    "input": "文本提示",
    "input_tags": [
     "其他"
@@ -5400,7 +5400,7 @@
    "category": "大模型智能体",
    "params_note": "LLaMA2-13B 与 70B 两版；持续训练阶段可训练参数约 3.5 B",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P09",
@@ -5409,10 +5409,10 @@
    "kind": "adapted",
    "date": "2025",
    "month": "2025",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "School of Electronic Engineering and Computer Science, Queen Mary University of London, London, UK",
+   "org": "伦敦玛丽女王大学",
+   "country": "UK",
+   "country_label": "英国",
    "input": "视觉+CSI",
    "input_tags": [
     "视觉/多模态"
@@ -5441,7 +5441,7 @@
    "backbone": "—",
    "category": "语言模型",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P02",
@@ -5450,10 +5450,10 @@
    "kind": "adapted",
    "date": "2024-06-01",
    "month": "2024-06",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "Department of Electronic and Computer Engineering, The Hong Kong University of Science and Technology, Hong Kong, China",
+   "org": "香港科技大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "视觉+CSI",
    "input_tags": [
     "视觉/多模态"
@@ -5482,7 +5482,7 @@
    "backbone": "—",
    "category": "多模态模型",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P01",
@@ -5491,10 +5491,10 @@
    "kind": "adapted",
    "date": "2024-05-01",
    "month": "2024-05",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "School of Computer Science and Engineering, Nanyang Technological University, Singapore",
+   "org": "南洋理工大学",
+   "country": "SG",
+   "country_label": "新加坡",
    "input": "文本提示",
    "input_tags": [
     "其他"
@@ -5523,7 +5523,7 @@
    "backbone": "—",
    "category": "语言模型",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P08",
@@ -5532,10 +5532,10 @@
    "kind": "adapted",
    "date": "2025",
    "month": "2025",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "Department of Electronic Engineering, Tsinghua University, Beijing, China",
+   "org": "清华大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "IQ/频谱",
    "input_tags": [
     "IQ/频谱"
@@ -5564,7 +5564,7 @@
    "backbone": "GPT-2 系列",
    "category": "语言模型",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P25",
@@ -5573,10 +5573,10 @@
    "kind": "adapted",
    "date": "2025-08-01",
    "month": "2025-08",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "Cooperative Medianet Innovation Center, Shanghai Jiao Tong University, Shanghai, China; also with Nokia Bell Labs, Shanghai, China",
+   "org": "上海交通大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "视觉+CSI",
    "input_tags": [
     "视觉/多模态"
@@ -5606,7 +5606,7 @@
    "category": "多模态模型",
    "params_note": "电信域重训的 LLaMA2-7B ＋ 8.4 M LoRA；EPNN 7.5 M、CFENN 7.1 M",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P67",
@@ -5615,10 +5615,10 @@
    "kind": "adapted",
    "date": "2026-04-10",
    "month": "2026-04",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "School of Electronic Information Engineering, Beihang University, Beijing, China",
+   "org": "北京航空航天大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "视觉+CSI",
    "input_tags": [
     "视觉/多模态"
@@ -5648,7 +5648,7 @@
    "category": "多模态模型",
    "params_note": "DeepSeek-R1-7B 为主干，配 ViLT 视觉编码器",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P17",
@@ -5657,10 +5657,10 @@
    "kind": "adapted",
    "date": "2025-05-11",
    "month": "2025-05",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "School of Electronic Information and Communications, Huazhong University of Science and Technology, Wuhan, China",
+   "org": "华中科技大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "文本提示",
    "input_tags": [
     "其他"
@@ -5689,7 +5689,7 @@
    "backbone": "—",
    "category": "大模型智能体",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P62",
@@ -5698,10 +5698,10 @@
    "kind": "adapted",
    "date": "2026-03-11",
    "month": "2026-03",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "Joint SDU-NTU Centre for Artificial Intelligence Research (C-FAIR), Shandong University, Jinan, China",
+   "org": "山东大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "视觉+CSI",
    "input_tags": [
     "视觉/多模态"
@@ -5730,7 +5730,7 @@
    "backbone": "—",
    "category": "多模态模型",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P69",
@@ -5739,10 +5739,10 @@
    "kind": "adapted",
    "date": "2026-04-11",
    "month": "2026-04",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "School of Electronic Engineering and Computer Science, Queen Mary University of London, London, UK",
+   "org": "伦敦玛丽女王大学",
+   "country": "UK",
+   "country_label": "英国",
    "input": "CSI",
    "input_tags": [
     "CSI"
@@ -5771,7 +5771,7 @@
    "backbone": "—",
    "category": "语言模型",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P55",
@@ -5780,10 +5780,10 @@
    "kind": "adapted",
    "date": "2026",
    "month": "2026",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "Hunan University of Technology and Business, Changsha, China",
+   "org": "湖南工商大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "文本提示",
    "input_tags": [
     "其他"
@@ -5813,7 +5813,7 @@
    "category": "大模型智能体",
    "params_note": "地面端 7B 级 SLM，UAV 端 TinyLlama-1.1B（1.1 B）",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P18",
@@ -5822,10 +5822,10 @@
    "kind": "adapted",
    "date": "2025-06-06",
    "month": "2025-06",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "State Key Laboratory of Networking and Switching Technology, Beijing University of Posts and Telecommunications, Beijing, China",
+   "org": "北京邮电大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "视觉+CSI",
    "input_tags": [
     "视觉/多模态"
@@ -5855,7 +5855,7 @@
    "category": "多模态模型",
    "params_note": "DeepSeek Janus-Pro-1B（1 B），图像编码器 LoRA 微调",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P07",
@@ -5864,10 +5864,10 @@
    "kind": "adapted",
    "date": "2025",
    "month": "2025",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "College of Electronic Science and Technology, National University of Defense Technology, Changsha, China",
+   "org": "国防科技大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "视觉+CSI",
    "input_tags": [
     "视觉/多模态"
@@ -5897,7 +5897,7 @@
    "category": "多模态模型",
    "params_note": "全模型 67.77 M，LoRA 可训练参数 0.89 M（表 V）",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P06",
@@ -5906,10 +5906,10 @@
    "kind": "adapted",
    "date": "2025",
    "month": "2025",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "National Mobile Communications Research Laboratory, Southeast University, Nanjing, China",
+   "org": "东南大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "视觉+CSI",
    "input_tags": [
     "视觉/多模态"
@@ -5938,7 +5938,7 @@
    "backbone": "—",
    "category": "语言模型",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P64",
@@ -5947,10 +5947,10 @@
    "kind": "adapted",
    "date": "2026-03-19",
    "month": "2026-03",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "State Key Laboratory of ISN, School of Telecommunications Engineering, Xidian University, Xi'an, China",
+   "org": "西安电子科技大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "用户意图文本 + 射线跟踪信道",
    "input_tags": [
     "其他"
@@ -5979,7 +5979,7 @@
    "backbone": "—",
    "category": "大模型智能体",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P14",
@@ -5988,10 +5988,10 @@
    "kind": "adapted",
    "date": "2025-04-01",
    "month": "2025-04",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "School of Electrical Engineering and Computer Science, KTH Royal Institute of Technology, Stockholm, Sweden",
+   "org": "瑞典皇家理工学院",
+   "country": "SE",
+   "country_label": "瑞典",
    "input": "文本提示",
    "input_tags": [
     "其他"
@@ -6020,7 +6020,7 @@
    "backbone": "—",
    "category": "语言模型",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P68",
@@ -6029,10 +6029,10 @@
    "kind": "adapted",
    "date": "2026-04-11",
    "month": "2026-04",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "School of Electronic Engineering and Computer Science, Queen Mary University of London, London, UK",
+   "org": "伦敦玛丽女王大学",
+   "country": "UK",
+   "country_label": "英国",
    "input": "CSI",
    "input_tags": [
     "CSI"
@@ -6062,7 +6062,7 @@
    "category": "语言模型",
    "params_note": "GPT-2 骨干冻结 + LoRA，可训练参数 4.9–9.8 万；全量重训需 600 万以上",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P12",
@@ -6071,10 +6071,10 @@
    "kind": "adapted",
    "date": "2025-03-01",
    "month": "2025-03",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "School of Information and Electronics, Beijing Institute of Technology, Beijing, China",
+   "org": "北京理工大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "CSI",
    "input_tags": [
     "CSI"
@@ -6104,7 +6104,7 @@
    "category": "语言模型",
    "params_note": "Swin Transformer 总参数 32.6 M，冻结后微调 3.62 M",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P65",
@@ -6113,10 +6113,10 @@
    "kind": "adapted",
    "date": "2026-03-24",
    "month": "2026-03",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "Tsinghua University, Beijing, China",
+   "org": "清华大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "视觉+CSI",
    "input_tags": [
     "视觉/多模态"
@@ -6146,7 +6146,7 @@
    "category": "多模态模型",
    "params_note": "Qwen3-4B-Instruct 为语言主干，前置 EMind 信号编码器",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P54",
@@ -6155,10 +6155,10 @@
    "kind": "adapted",
    "date": "2026",
    "month": "2026",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "State Key Laboratory of Advanced Rail Autonomous Operation, School of Electronic and Information Engineering, Beijing Jiaotong University, Beijing, China",
+   "org": "北京交通大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "文本提示",
    "input_tags": [
     "其他"
@@ -6187,7 +6187,7 @@
    "backbone": "—",
    "category": "大模型智能体",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P04",
@@ -6196,10 +6196,10 @@
    "kind": "adapted",
    "date": "2024-08-06",
    "month": "2024-08",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "Graduate School of Information, Yonsei University, Seoul, South Korea",
+   "org": "延世大学",
+   "country": "KR",
+   "country_label": "韩国",
    "input": "文本提示",
    "input_tags": [
     "其他"
@@ -6228,7 +6228,7 @@
    "backbone": "—",
    "category": "语言模型",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P15",
@@ -6237,10 +6237,10 @@
    "kind": "adapted",
    "date": "2025-05-04",
    "month": "2025-05",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "National Mobile Communications Research Laboratory, Southeast University, Nanjing, China",
+   "org": "东南大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "文本提示",
    "input_tags": [
     "其他"
@@ -6269,7 +6269,7 @@
    "backbone": "—",
    "category": "语言模型",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P22",
@@ -6278,10 +6278,10 @@
    "kind": "adapted",
    "date": "2025-07-01",
    "month": "2025-07",
-   "affiliation": "",
-   "org": "未标注",
-   "country": "—",
-   "country_label": "未标注",
+   "affiliation": "School of Electronic Science and Engineering, Nanjing University, Nanjing, China",
+   "org": "南京大学",
+   "country": "CN",
+   "country_label": "中国",
    "input": "OTFS 时延-多普勒域 CSI",
    "input_tags": [
     "CSI"
@@ -6310,7 +6310,7 @@
    "backbone": "—",
    "category": "语言模型",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N28",
@@ -6665,11 +6665,11 @@
   },
   {
    "item": "第一作者单位",
-   "desc": "按作者署名顺序取第一位。多单位以斜线分隔。各条目的单位依据和来源见“文献总表”，其中标明了由同期论文、会议报告或机构邮箱佐证的记录。"
+   "desc": "按作者署名顺序取第一位；第一作者有多重单位时取排在首位的一个，其余记入数据文件的 affiliation 字段。补录条目的单位取自论文首页作者块与单位脚注，并用机构邮箱域名复核。"
   },
   {
    "item": "原文编号",
-   "desc": "N01–N105 对应原生无线大模型，P01–P88 对应预训练大模型适配。两组各自独立编号，按发表时间从旧到新编排，最早的一条为 01；原始编号见数据文件的 orig_code 字段，便于与既有表格、报告 PDF 对照。"
+   "desc": "N01–N103 对应原生无线大模型，P01–P87 对应预训练大模型适配。两组各自独立编号，按发表时间从旧到新编排，最早的一条为 01；原始编号见数据文件的 orig_code 字段，便于与既有表格、报告 PDF 对照。"
   },
   {
    "item": "含帧结构先验的 PE",
@@ -6693,7 +6693,7 @@
   },
   {
    "item": "补录条目",
-   "desc": "N77–N105、P65–P88 共 53 条由维护者的 Zotero 群组库补入（2026-11-27）：题录信息（标题、作者、出处、时间、DOI/arXiv 链接）取自文献数据库，可直接核验；输入表征、注意力骨架、下游任务为依据摘要的初判；参数量与训练数据多未公开，一律以「—」表示，不参与规模统计与结论推导。这些条目在卡片与矩阵中标注「补录·待核」，核校后去掉标记即转为正式条目。"
+   "desc": "51 条于 2026-11-27 由维护者的 Zotero 群组库补入：题录信息（标题、作者、出处、时间、DOI/arXiv 链接）取自文献数据库，可直接核验；输入表征、注意力骨架、参数量、下游任务、训练数据与第一作者单位均已对照论文全文逐项核校。原文确实未披露的项以「—」表示，不做推算，也不参与规模统计与结论推导。这些条目在卡片与矩阵中标「补录·已核」。"
   }
  ]
 }
