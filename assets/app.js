@@ -12,8 +12,7 @@
     kind: '',
     sort: 'date-desc',
     tags: [],
-    hetOnly: false,
-    exclSup: false
+    hetOnly: false
   };
 
   // ---------------------------------------------------------------- 工具
@@ -72,7 +71,6 @@
 
   function matches(m) {
     if (state.kind && m.kind !== state.kind) return false;
-    if (state.exclSup && m.supplement) return false;
     if (state.hetOnly && !(m.kind === 'native' && m.hetero === 'yes')) return false;
     if (state.tags.length) {
       if (m.kind !== 'native') return false;
@@ -149,7 +147,6 @@
     if (m.dataset) more.push('<p><span class="lbl">训练数据：</span>' + esc(m.dataset) + '</p>');
     if (m.data_size) more.push('<p><span class="lbl">数据规模：</span>' + esc(m.data_size) + '</p>');
     if (m.params_note) more.push('<p><span class="lbl">参数构成：</span>' + esc(m.params_note) + '</p>');
-    if (m.verified_note) more.push('<p><span class="lbl">核对依据：</span>' + esc(m.verified_note) + '</p>');
     if (m.title) more.push('<p><span class="lbl">论文：</span>' + esc(m.title) + '</p>');
     if (m.authors) more.push('<p><span class="lbl">作者：</span>' + esc(m.authors) + '</p>');
     if (m.venue) more.push('<p><span class="lbl">出处：</span>' + esc(m.venue) + '</p>');
@@ -324,14 +321,12 @@
       renderGrid();
     });
     $('sort').addEventListener('change', function () { state.sort = this.value; renderGrid(); });
-    $('excl-sup').addEventListener('change', function () { state.exclSup = this.checked; renderGrid(); });
     $('het-only').addEventListener('change', function () { state.hetOnly = this.checked; renderGrid(); });
     $('reset').addEventListener('click', function () {
-      state = { q: '', kind: '', sort: 'date-desc', tags: [], hetOnly: false, exclSup: false };
+      state = { q: '', kind: '', sort: 'date-desc', tags: [], hetOnly: false };
       $('search').value = '';
       $('kind').value = '';
       $('sort').value = 'date-desc';
-      $('excl-sup').checked = false;
       $('het-only').checked = false;
       $('chips-row').classList.remove('is-off');
       renderChips();
