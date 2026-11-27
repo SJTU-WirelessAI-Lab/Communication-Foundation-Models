@@ -2,14 +2,14 @@
  "meta": {
   "title": "通信基座模型索引",
   "subtitle": "Wireless Foundation Models",
-  "total": 189,
-  "native": 102,
+  "total": 190,
+  "native": 103,
   "adapted": 87,
   "first_month": "2024-01",
   "last_month": "2026-11",
   "org_count": 66,
   "country_count": 16,
-  "supplement_count": 50
+  "supplement_count": 51
  },
  "models": [
   {
@@ -562,12 +562,12 @@
    "pe": "×",
    "pe_prior": "no",
    "dataset": "Traciverse、Sensiverse、DeepMIMO",
-   "data_size": "—",
+   "data_size": "Traciverse 约 300 GB",
    "params_raw": "79.6",
    "params_M": 79.6,
    "params_min_M": 79.6,
    "params_M_text": "79.6",
-   "tasks": "信道估计／预测、活动识别、场景重建、目标跟踪",
+   "tasks": "信道估计、信道预测、人体活动识别、环境重建",
    "hetero": "yes",
    "hetero_raw": "✓",
    "title": "WirelessGPT: A Generative Pre-Trained Multi-Task Learning Framework for Wireless Communication",
@@ -1743,7 +1743,7 @@
    "url": "https://doi.org/10.1109/jsac.2025.3642841"
   },
   {
-   "code": "N28",
+   "code": "N29",
    "orig_code": "N70",
    "name": "Prompt-Enabled LAM",
    "kind": "native",
@@ -1858,7 +1858,7 @@
    "url": "https://doi.org/10.23919/jcin.2025.11357496"
   },
   {
-   "code": "N29",
+   "code": "N30",
    "orig_code": "N41",
    "name": "WMFM",
    "kind": "native",
@@ -1893,7 +1893,7 @@
    "url": "https://arxiv.org/abs/2512.23897"
   },
   {
-   "code": "N33",
+   "code": "N34",
    "orig_code": "N39",
    "name": "WiFo-MUD",
    "kind": "native",
@@ -1927,7 +1927,7 @@
    "url": "https://arxiv.org/abs/2601.00612"
   },
   {
-   "code": "N34",
+   "code": "N35",
    "orig_code": "N38",
    "name": "CSI-MAE",
    "kind": "native",
@@ -1961,7 +1961,7 @@
    "url": "https://arxiv.org/abs/2601.03789"
   },
   {
-   "code": "N35",
+   "code": "N36",
    "orig_code": "N35",
    "name": "WiFo-E",
    "kind": "native",
@@ -2022,7 +2022,7 @@
    "url": "https://doi.org/10.1109/jsac.2026.3654883"
   },
   {
-   "code": "N36",
+   "code": "N37",
    "orig_code": "N59",
    "name": "ICWLM",
    "kind": "native",
@@ -2083,7 +2083,7 @@
    "url": "https://doi.org/10.3390/s26020691"
   },
   {
-   "code": "N37",
+   "code": "N38",
    "orig_code": "N32",
    "name": "HeterCSI",
    "kind": "native",
@@ -2117,7 +2117,7 @@
    "url": "https://arxiv.org/abs/2601.18200"
   },
   {
-   "code": "N39",
+   "code": "N40",
    "orig_code": "N33",
    "name": "RF-MatID",
    "kind": "native",
@@ -2151,7 +2151,7 @@
    "url": "https://arxiv.org/abs/2601.20377"
   },
   {
-   "code": "N38",
+   "code": "N39",
    "orig_code": "N34",
    "name": "WirelessJEPA",
    "kind": "native",
@@ -2185,7 +2185,7 @@
    "url": "https://arxiv.org/abs/2601.20190"
   },
   {
-   "code": "N40",
+   "code": "N41",
    "orig_code": "N30",
    "name": "MMFM4WCS",
    "kind": "native",
@@ -2219,7 +2219,7 @@
    "url": "https://arxiv.org/abs/2602.04016"
   },
   {
-   "code": "N41",
+   "code": "N42",
    "orig_code": "N29",
    "name": "AM-FM",
    "kind": "native",
@@ -2253,7 +2253,7 @@
    "url": "https://arxiv.org/abs/2602.11200"
   },
   {
-   "code": "N42",
+   "code": "N43",
    "orig_code": "N62",
    "name": "IQFM",
    "kind": "native",
@@ -2287,7 +2287,7 @@
    "url": "https://doi.org/10.1109/ojcoms.2026.3661435"
   },
   {
-   "code": "N43",
+   "code": "N44",
    "orig_code": "N50",
    "name": "Tiny-WiFo",
    "kind": "native",
@@ -2429,7 +2429,7 @@
    "url": "https://doi.org/10.1109/twc.2026.3666846"
   },
   {
-   "code": "N45",
+   "code": "N46",
    "orig_code": "N25",
    "name": "WWM",
    "kind": "native",
@@ -2464,7 +2464,7 @@
    "url": "https://arxiv.org/abs/2603.25216"
   },
   {
-   "code": "N47",
+   "code": "N48",
    "orig_code": "N23",
    "name": "WiMamba",
    "kind": "native",
@@ -2498,7 +2498,7 @@
    "url": "https://arxiv.org/abs/2603.26367"
   },
   {
-   "code": "N46",
+   "code": "N47",
    "orig_code": "N24",
    "name": "MCM",
    "kind": "native",
@@ -2532,7 +2532,7 @@
    "url": "https://doi.org/10.1109/mcom.001.2500406"
   },
   {
-   "code": "N48",
+   "code": "N49",
    "orig_code": "N22",
    "name": "JEPA-MSAC",
    "kind": "native",
@@ -2593,7 +2593,7 @@
    "url": "https://doi.org/10.23919/eucap68105.2026.11612343"
   },
   {
-   "code": "N49",
+   "code": "N50",
    "orig_code": "N21",
    "name": "GFM",
    "kind": "native",
@@ -2627,7 +2627,7 @@
    "url": "https://arxiv.org/abs/2604.07390"
   },
   {
-   "code": "N50",
+   "code": "N51",
    "orig_code": "N56",
    "name": "WiFo-CF",
    "kind": "native",
@@ -2742,7 +2742,7 @@
    "url": "https://arxiv.org/abs/2604.27945"
   },
   {
-   "code": "N53",
+   "code": "N54",
    "orig_code": "N19",
    "name": "3D-RoPE",
    "kind": "native",
@@ -2776,7 +2776,7 @@
    "url": "https://arxiv.org/abs/2605.00968"
   },
   {
-   "code": "N54",
+   "code": "N55",
    "orig_code": "N17",
    "name": "Foundation Model（规模研究）",
    "kind": "native",
@@ -2864,7 +2864,7 @@
    "url": "https://doi.org/10.1109/tmlcn.2026.3693982"
   },
   {
-   "code": "N57",
+   "code": "N58",
    "orig_code": "N51",
    "name": "CSI-4CAST",
    "kind": "native",
@@ -2898,7 +2898,7 @@
    "url": "https://doi.org/10.1109/tmlcn.2026.3694830"
   },
   {
-   "code": "N59",
+   "code": "N60",
    "orig_code": "N16",
    "name": "ComHymba",
    "kind": "native",
@@ -2932,7 +2932,7 @@
    "url": "https://arxiv.org/abs/2605.23468"
   },
   {
-   "code": "N63",
+   "code": "N64",
    "orig_code": "N26",
    "name": "LWM-Temporal",
    "kind": "native",
@@ -2966,7 +2966,7 @@
    "url": "https://doi.org/10.1109/icc59461.2026.11586824"
   },
   {
-   "code": "N62",
+   "code": "N63",
    "orig_code": "N28",
    "name": "FM-RME",
    "kind": "native",
@@ -3000,7 +3000,7 @@
    "url": "https://doi.org/10.1109/icc59461.2026.11586874"
   },
   {
-   "code": "N61",
+   "code": "N62",
    "orig_code": "N37",
    "name": "LWM-Spectro",
    "kind": "native",
@@ -3034,7 +3034,7 @@
    "url": "https://doi.org/10.1109/icc59461.2026.11587404"
   },
   {
-   "code": "N60",
+   "code": "N61",
    "orig_code": "N49",
    "name": "Multimodal-WFMs",
    "kind": "native",
@@ -3096,7 +3096,7 @@
    "url": "https://doi.org/10.1109/icc59461.2026.11586791"
   },
   {
-   "code": "N64",
+   "code": "N65",
    "orig_code": "N15",
    "name": "SpikeWFM",
    "kind": "native",
@@ -3130,7 +3130,7 @@
    "url": "https://arxiv.org/abs/2606.00120"
   },
   {
-   "code": "N66",
+   "code": "N67",
    "orig_code": "N14",
    "name": "RA-LWLM",
    "kind": "native",
@@ -3164,7 +3164,7 @@
    "url": "https://arxiv.org/abs/2606.01899"
   },
   {
-   "code": "N65",
+   "code": "N66",
    "orig_code": "N40",
    "name": "PFM",
    "kind": "native",
@@ -3225,7 +3225,7 @@
    "url": "https://doi.org/10.1109/isit62367.2026.11654159"
   },
   {
-   "code": "N67",
+   "code": "N68",
    "orig_code": "N13",
    "name": "LatentWave",
    "kind": "native",
@@ -3260,7 +3260,7 @@
    "url": "https://arxiv.org/abs/2606.06373"
   },
   {
-   "code": "N68",
+   "code": "N69",
    "orig_code": "N8",
    "name": "HS-PINNnet",
    "kind": "native",
@@ -3294,7 +3294,7 @@
    "url": "https://arxiv.org/abs/2606.23730"
   },
   {
-   "code": "N69",
+   "code": "N70",
    "orig_code": "N10",
    "name": "CSI-CLIP++",
    "kind": "native",
@@ -3329,7 +3329,7 @@
    "url": "https://arxiv.org/abs/2606.25714"
   },
   {
-   "code": "N70",
+   "code": "N71",
    "orig_code": "N48",
    "name": "WiCo-MG",
    "kind": "native",
@@ -3363,7 +3363,7 @@
    "url": "https://doi.org/10.1038/s44459-026-00046-x"
   },
   {
-   "code": "N71",
+   "code": "N72",
    "orig_code": "N9",
    "name": "Foundation Models（早退机制）",
    "kind": "native",
@@ -3397,7 +3397,7 @@
    "url": "https://doi.org/10.1109/lcomm.2026.3710677"
   },
   {
-   "code": "N72",
+   "code": "N73",
    "orig_code": "N54",
    "name": "MUSE-FM",
    "kind": "native",
@@ -3431,7 +3431,7 @@
    "url": "https://doi.org/10.1109/twc.2026.3708709"
   },
   {
-   "code": "N73",
+   "code": "N74",
    "orig_code": "N6",
    "name": "FM-Receiver",
    "kind": "native",
@@ -3465,7 +3465,7 @@
    "url": "https://arxiv.org/abs/2607.12555"
   },
   {
-   "code": "N74",
+   "code": "N75",
    "orig_code": "N5",
    "name": "M3F-UAV",
    "kind": "native",
@@ -3500,7 +3500,7 @@
    "url": "https://arxiv.org/abs/2607.13678"
   },
   {
-   "code": "N75",
+   "code": "N76",
    "orig_code": "N4",
    "name": "WFM",
    "kind": "native",
@@ -3534,7 +3534,7 @@
    "url": "https://arxiv.org/abs/2607.16877"
   },
   {
-   "code": "N76",
+   "code": "N77",
    "orig_code": "N7",
    "name": "LMM-EMM",
    "kind": "native",
@@ -3568,7 +3568,7 @@
    "url": "https://doi.org/10.1109/twc.2026.3712362"
   },
   {
-   "code": "N77",
+   "code": "N78",
    "orig_code": "N2",
    "name": "JEPA-CFM",
    "kind": "native",
@@ -3602,7 +3602,7 @@
    "url": "https://arxiv.org/abs/2607.20202"
   },
   {
-   "code": "N78",
+   "code": "N79",
    "orig_code": "N1",
    "name": "FM（跨频段CSI重建）",
    "kind": "native",
@@ -3636,7 +3636,7 @@
    "url": "https://arxiv.org/abs/2607.22204"
   },
   {
-   "code": "N79",
+   "code": "N80",
    "orig_code": "N36",
    "name": "WiFo-M²",
    "kind": "native",
@@ -3725,7 +3725,7 @@
    "url": "https://doi.org/10.1109/tmlcn.2026.3717538"
   },
   {
-   "code": "N84",
+   "code": "N85",
    "orig_code": "N43",
    "name": "WiFo-2",
    "kind": "native",
@@ -3759,7 +3759,7 @@
    "url": "https://doi.org/10.1093/nsr/nwag500"
   },
   {
-   "code": "N86",
+   "code": "N87",
    "orig_code": "N42",
    "name": "LASCO",
    "kind": "native",
@@ -3793,7 +3793,7 @@
    "url": "https://doi.org/10.1109/twc.2026.3726599"
   },
   {
-   "code": "N87",
+   "code": "N88",
    "orig_code": "N3",
    "name": "WMFM-OOD",
    "kind": "native",
@@ -3909,7 +3909,7 @@
    "url": "https://arxiv.org/abs/2609.15865"
   },
   {
-   "code": "N89",
+   "code": "N90",
    "orig_code": "N27",
    "name": "TokenCom",
    "kind": "native",
@@ -4051,7 +4051,7 @@
    "url": "https://doi.org/10.1109/tmc.2026.3740321"
   },
   {
-   "code": "N91",
+   "code": "N92",
    "orig_code": "N11",
    "name": "CMLP",
    "kind": "native",
@@ -4085,7 +4085,7 @@
    "url": "https://doi.org/10.1016/j.eng.2026.09.010"
   },
   {
-   "code": "N92",
+   "code": "N93",
    "orig_code": "N31",
    "name": "FPM",
    "kind": "native",
@@ -4146,7 +4146,7 @@
    "url": "https://doi.org/10.1109/tvt.2026.3744359"
   },
   {
-   "code": "N96",
+   "code": "N97",
    "orig_code": "N55",
    "name": "ReQuestNet",
    "kind": "native",
@@ -4207,7 +4207,7 @@
    "url": "https://doi.org/10.1109/tmlcn.2026.3748056"
   },
   {
-   "code": "N98",
+   "code": "N99",
    "orig_code": "N20",
    "name": "AirFM-DDA",
    "kind": "native",
@@ -4241,7 +4241,7 @@
    "url": "https://doi.org/10.1109/tnse.2026.3751509"
   },
   {
-   "code": "N99",
+   "code": "N100",
    "orig_code": "N12",
    "name": "ConsisFormer",
    "kind": "native",
@@ -4275,7 +4275,7 @@
    "url": "https://doi.org/10.1109/jstsp.2026.3753091"
   },
   {
-   "code": "N100",
+   "code": "N101",
    "orig_code": "N18",
    "name": "AWF",
    "kind": "native",
@@ -4309,7 +4309,7 @@
    "url": "https://doi.org/10.1109/jstsp.2026.3753083"
   },
   {
-   "code": "N95",
+   "code": "N96",
    "orig_code": "N77",
    "name": "AWM",
    "kind": "native",
@@ -4345,7 +4345,7 @@
    "zotero": "25KCMYYL"
   },
   {
-   "code": "N88",
+   "code": "N89",
    "orig_code": "N78",
    "name": "A Graph Foundation Model for Large…",
    "kind": "native",
@@ -4381,7 +4381,7 @@
    "zotero": "2CKWK95I"
   },
   {
-   "code": "N83",
+   "code": "N84",
    "orig_code": "N80",
    "name": "A JEPA-Based Field-Layer World Mod…",
    "kind": "native",
@@ -4417,7 +4417,7 @@
    "zotero": "4UE39F4I"
   },
   {
-   "code": "N32",
+   "code": "N33",
    "orig_code": "N81",
    "name": "Digital Twin-Based Channel Generat…",
    "kind": "native",
@@ -4453,7 +4453,7 @@
    "zotero": "5N5QY73J"
   },
   {
-   "code": "N93",
+   "code": "N94",
    "orig_code": "N82",
    "name": "LWM-TF",
    "kind": "native",
@@ -4489,7 +4489,7 @@
    "zotero": "7A6WMQF9"
   },
   {
-   "code": "N102",
+   "code": "N103",
    "orig_code": "N83",
    "name": "WiFo-D",
    "kind": "native",
@@ -4525,7 +4525,7 @@
    "zotero": "88GQ7DY7"
   },
   {
-   "code": "N81",
+   "code": "N82",
    "orig_code": "N84",
    "name": "MultiPathFormer",
    "kind": "native",
@@ -4561,7 +4561,7 @@
    "zotero": "8KKU9F3Y"
   },
   {
-   "code": "N58",
+   "code": "N59",
    "orig_code": "N85",
    "name": "LWM-CDE",
    "kind": "native",
@@ -4597,7 +4597,7 @@
    "zotero": "B5M6CIWC"
   },
   {
-   "code": "N85",
+   "code": "N86",
    "orig_code": "N87",
    "name": "Channel2World",
    "kind": "native",
@@ -4670,7 +4670,7 @@
    "zotero": "G8IVJUNZ"
   },
   {
-   "code": "N51",
+   "code": "N52",
    "orig_code": "N89",
    "name": "FARM",
    "kind": "native",
@@ -4706,7 +4706,7 @@
    "zotero": "HW3D2T9V"
   },
   {
-   "code": "N56",
+   "code": "N57",
    "orig_code": "N90",
    "name": "PilotWiMAE",
    "kind": "native",
@@ -4742,7 +4742,7 @@
    "zotero": "I2BGJM4B"
   },
   {
-   "code": "N94",
+   "code": "N95",
    "orig_code": "N91",
    "name": "LWMa",
    "kind": "native",
@@ -4778,7 +4778,7 @@
    "zotero": "K8E8DEPW"
   },
   {
-   "code": "N55",
+   "code": "N56",
    "orig_code": "N92",
    "name": "SiFo",
    "kind": "native",
@@ -4814,7 +4814,7 @@
    "zotero": "KPSKQMQX"
   },
   {
-   "code": "N44",
+   "code": "N45",
    "orig_code": "N93",
    "name": "RF-GPT",
    "kind": "native",
@@ -4851,7 +4851,7 @@
    "zotero": "MEKCRHDW"
   },
   {
-   "code": "N90",
+   "code": "N91",
    "orig_code": "N94",
    "name": "WM4ISAC",
    "kind": "native",
@@ -4887,7 +4887,7 @@
    "zotero": "MNJ6RUJA"
   },
   {
-   "code": "N97",
+   "code": "N98",
    "orig_code": "N95",
    "name": "WiPo",
    "kind": "native",
@@ -4924,7 +4924,7 @@
    "zotero": "MNTP5QEY"
   },
   {
-   "code": "N80",
+   "code": "N81",
    "orig_code": "N96",
    "name": "Point2Radio",
    "kind": "native",
@@ -4997,7 +4997,7 @@
    "zotero": "P75QRZDY"
   },
   {
-   "code": "N31",
+   "code": "N32",
    "orig_code": "N98",
    "name": "Explainable Cross-Modal Foundation…",
    "kind": "native",
@@ -5069,7 +5069,7 @@
    "zotero": "RQHQ3DER"
   },
   {
-   "code": "N52",
+   "code": "N53",
    "orig_code": "N100",
    "name": "WiFo-MiSAC",
    "kind": "native",
@@ -5141,7 +5141,7 @@
    "zotero": "VICXSMTT"
   },
   {
-   "code": "N82",
+   "code": "N83",
    "orig_code": "N103",
    "name": "WiFo-INR",
    "kind": "native",
@@ -5178,7 +5178,7 @@
    "zotero": "WXWFNCYD"
   },
   {
-   "code": "N101",
+   "code": "N102",
    "orig_code": "N104",
    "name": "WiFo-R",
    "kind": "native",
@@ -5214,7 +5214,7 @@
    "zotero": "XGBLUK6J"
   },
   {
-   "code": "N30",
+   "code": "N31",
    "orig_code": "N105",
    "name": "SoM",
    "kind": "native",
@@ -6184,6 +6184,42 @@
    "base_family": "—",
    "backbone": "—",
    "category": "语言模型"
+  },
+  {
+   "code": "N28",
+   "orig_code": "N79",
+   "name": "WirelessGPT",
+   "kind": "native",
+   "date": "2025-12-04",
+   "month": "2025-12",
+   "affiliation": "Pengcheng Laboratory, Shenzhen, China",
+   "org": "鹏城实验室",
+   "country": "CN",
+   "country_label": "中国",
+   "input": "空时频域CSI",
+   "input_tags": [
+    "CSI"
+   ],
+   "attn": "多尺度 patch 嵌入＋三轴注意力编码器",
+   "attn_family": "全局 Transformer 注意力",
+   "pe": "—",
+   "pe_prior": "na",
+   "dataset": "Traciverse、Sensiverse、DeepMIMO",
+   "data_size": "Traciverse 约 300 GB",
+   "params_raw": "—",
+   "params_M": null,
+   "params_min_M": null,
+   "params_M_text": "—",
+   "tasks": "信道估计、信道预测、人体活动识别、环境重建、目标跟踪",
+   "hetero": "na",
+   "hetero_raw": "—",
+   "title": "WirelessGPT: A Generative Foundation Model for Multi-Task Integrated Sensing and Communication",
+   "authors": "Tingting Yang, Ping Zhang, Mengfan Zheng, Yuxuan Shi, Liwen Jing, Jianbo Huang, Nan Li",
+   "first_author": "Tingting Yang",
+   "venue": "IEEE Journal on Selected Areas in Communications. 2026. vol. 44. no. 1. pp. 2259-2273. DOI: 10.1109/jsac.2025.3640156.",
+   "url": "https://doi.org/10.1109/JSAC.2025.3640156",
+   "supplement": true,
+   "zotero": "36U4AJ59"
   }
  ],
  "abbreviations": [
