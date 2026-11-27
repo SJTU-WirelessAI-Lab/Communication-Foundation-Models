@@ -226,7 +226,7 @@
           '<span class="code">' + esc(m.code) + '</span>' +
           '<a href="' + esc(m.url) + '" target="_blank" rel="noopener">' + esc(m.name) + '</a>' +
           '<span class="yr">' + esc(m.month) + '</span>' +
-          (m.supplement ? '<span class="sup-mark">补录</span>' : '') + '</td>' +
+          '</td>' +
         '<td class="l wrap">' + esc(dash(m.input)) + '</td>' +
         '<td class="l wrap">' + esc(dash(m.attn_family)) + '<span class="sub">' + esc(dash(m.attn)) + '</span></td>' +
         '<td class="' + CELL[m.hetero] + '">' + mark(m.hetero, m.hetero_raw) + '</td>' +
@@ -253,7 +253,7 @@
           '<span class="code">' + esc(m.code) + '</span>' +
           '<a href="' + esc(m.url) + '" target="_blank" rel="noopener">' + esc(m.name) + '</a>' +
           '<span class="yr">' + esc(m.month) + '</span>' +
-          (m.supplement ? '<span class="sup-mark">补录</span>' : '') + '</td>' +
+          '</td>' +
         '<td class="l">' + esc(dash(m.category)) + '</td>' +
         '<td class="l">' + esc(dash(m.base_family)) + '</td>' +
         '<td class="l wrap">' + esc(dash(m.backbone)) + '</td>' +
