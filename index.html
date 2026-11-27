@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>通信基座模型索引 | Communication Foundation Models</title>
-<meta name="description" content="面向无线接入网的通信基座模型索引：汇编 2024–2026 年 140 篇文献，涵盖原生无线大模型与预训练大模型适配，统一给出输入表征、注意力架构、位置编码、训练数据、参数量与下游任务。">
+<meta name="description" content="面向无线接入网的通信基座模型索引：汇编 2024–2026 年 193 篇文献，涵盖原生无线大模型与预训练大模型适配，统一给出输入表征、注意力架构、位置编码、训练数据、参数量与下游任务。">
 <link rel="stylesheet" href="assets/style.css?v=20261127">
 </head>
 <body>
@@ -88,6 +88,11 @@
       </div>
       <div class="toolbar-row">
         <label class="switch">
+          <input id="excl-sup" type="checkbox">
+          <span class="track"></span>
+          排除补录条目
+        </label>
+        <label class="switch">
           <input id="het-only" type="checkbox">
           <span class="track"></span>
           仅看支持异构 CSI 的原生模型
@@ -159,7 +164,7 @@
   <div class="wrap">
     <div class="section-head">
       <h2><span class="idx">03</span>规模与增长</h2>
-      <p>基于可公开核验的参数量（原生 54 条、适配 30 条）与文献发表月份统计。</p>
+      <p>基于可公开核验的参数量（原生 54 条、适配 30 条）与文献发表月份统计；<strong>补录条目未计入</strong>，图表沿用原报告口径。</p>
     </div>
 
     <div class="findings">
@@ -227,7 +232,8 @@
         <h3><span class="ico">&#9679;</span>收录范围</h3>
         <p>面向<strong>无线接入网（RAN）中的人工智能大模型</strong>研究，覆盖信道估计 / 预测 / 反馈、波束管理与预编码、定位与感知、频谱与干扰识别、资源分配、接收机与译码、语义与多模态融合等下游任务。</p>
         <ul>
-          <li>时间跨度 2024-01 – 2026-11，共 140 篇：原生无线大模型 76 篇（N1–N76）、预训练大模型适配 64 篇（P1–P64）</li>
+          <li>时间跨度 2024-01 – 2026-11，共 193 篇：原生无线大模型 105 篇（N1–N105）、预训练大模型适配 88 篇（P1–P88）</li>
+          <li>其中 N77–N105、P65–P88 共 53 条为后期由 Zotero 群组库补录，题录信息完整，技术字段为摘要初判，卡片上标「补录·待核」</li>
           <li>第一作者单位 65 家，覆盖 16 个国家 / 地区</li>
           <li>编号沿用原始编号体系，便于与既有表格交叉对照</li>
           <li>「—」表示原表未注明或不适用，不做补全或推断</li>

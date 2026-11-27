@@ -568,3 +568,16 @@ table.abbr td:last-child { color: var(--text-2); }
   .fig-grid { grid-template-columns: 1fr; }
   .kv-row { grid-template-columns: 52px 1fr; }
 }
+
+/* ---------- 补录（Zotero 补入、字段待核） ---------- */
+.badge-sup {
+  font-family: var(--sans); font-size: 10.5px; line-height: 1.5;
+  padding: 1px 6px; border-radius: 4px;
+  color: #854F0B; background: #FAEEDA; border: 0.5px solid #FAC775;
+  white-space: nowrap;
+}
+.sup-mark {
+  display: inline-block; margin-left: 6px; padding: 0 4px;
+  font-size: 10px; line-height: 1.6; border-radius: 3px;
+  color: #854F0B; background: #FAEEDA; border: 0.5px solid #FAC775;
+}

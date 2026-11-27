@@ -13,6 +13,7 @@
     sort: 'date-desc',
     tags: [],
     hetOnly: false,
+    exclSup: false
   };
 
   // ---------------------------------------------------------------- 工具
@@ -71,6 +72,7 @@
 
   function matches(m) {
     if (state.kind && m.kind !== state.kind) return false;
+    if (state.exclSup && m.supplement) return false;
     if (state.hetOnly && !(m.kind === 'native' && m.hetero === 'yes')) return false;
     if (state.tags.length) {
       if (m.kind !== 'native') return false;
@@ -158,6 +160,7 @@
         '<div class="badges">' +
           '<span class="badge-year">' + esc(m.month || m.date) + '</span>' +
           '<span class="badge-code">' + esc(m.code) + '</span>' +
+          (m.supplement ? '<span class="badge-sup">补录·待核</span>' : '') +
         '</div>' +
       '</div>' +
       '<div class="kv">' + rows.join('') + '</div>' +
@@ -216,7 +219,8 @@
         '<td class="name csi-bar ' + inputBar(m.input_tags) + '">' +
           '<span class="code">' + esc(m.code) + '</span>' +
           '<a href="' + esc(m.url) + '" target="_blank" rel="noopener">' + esc(m.name) + '</a>' +
-          '<span class="yr">' + esc(m.month) + '</span></td>' +
+          '<span class="yr">' + esc(m.month) + '</span>' +
+          (m.supplement ? '<span class="sup-mark">补录</span>' : '') + '</td>' +
         '<td class="l wrap">' + esc(dash(m.input)) + '</td>' +
         '<td class="l wrap">' + esc(dash(m.attn_family)) + '<span class="sub">' + esc(dash(m.attn)) + '</span></td>' +
         '<td class="' + CELL[m.hetero] + '">' + mark(m.hetero, m.hetero_raw) + '</td>' +
@@ -242,7 +246,8 @@
         '<td class="name">' +
           '<span class="code">' + esc(m.code) + '</span>' +
           '<a href="' + esc(m.url) + '" target="_blank" rel="noopener">' + esc(m.name) + '</a>' +
-          '<span class="yr">' + esc(m.month) + '</span></td>' +
+          '<span class="yr">' + esc(m.month) + '</span>' +
+          (m.supplement ? '<span class="sup-mark">补录</span>' : '') + '</td>' +
         '<td class="l">' + esc(dash(m.category)) + '</td>' +
         '<td class="l">' + esc(dash(m.base_family)) + '</td>' +
         '<td class="l wrap">' + esc(dash(m.backbone)) + '</td>' +
@@ -313,12 +318,14 @@
       renderGrid();
     });
     $('sort').addEventListener('change', function () { state.sort = this.value; renderGrid(); });
+    $('excl-sup').addEventListener('change', function () { state.exclSup = this.checked; renderGrid(); });
     $('het-only').addEventListener('change', function () { state.hetOnly = this.checked; renderGrid(); });
     $('reset').addEventListener('click', function () {
-      state = { q: '', kind: '', sort: 'date-desc', tags: [], hetOnly: false };
+      state = { q: '', kind: '', sort: 'date-desc', tags: [], hetOnly: false, exclSup: false };
       $('search').value = '';
       $('kind').value = '';
       $('sort').value = 'date-desc';
+      $('excl-sup').checked = false;
       $('het-only').checked = false;
       $('chips-row').classList.remove('is-off');
       renderChips();

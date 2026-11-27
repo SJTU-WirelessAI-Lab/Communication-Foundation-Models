@@ -55,6 +55,8 @@ def main():
     native = [m for m in models if m["kind"] == "native"]
     adapted = [m for m in models if m["kind"] == "adapted"]
     total = len(models)
+    n_sup = sum(1 for m in models if m.get("supplement"))
+    nat_curated = [m for m in native if not m.get("supplement")]
 
     # ---------- 分项统计 ----------
     tag_c = Counter(t for m in native for t in m["input_tags"])
@@ -63,7 +65,7 @@ def main():
     cat_c = Counter(m["category"] for m in adapted)
     org_c = Counter(m["org"] for m in models)
     ctry_c = Counter(m["country_label"] for m in models)
-    het_yes = sum(1 for m in native if m["hetero"] == "yes")
+    het_yes = sum(1 for m in nat_curated if m["hetero"] == "yes")
     p_nat = sorted(m["params_M"] for m in native if m["params_M"])
     p_adp = sorted(m["params_M"] for m in adapted if m["params_M"])
 
@@ -87,7 +89,8 @@ def main():
     A("")
     A(f"当前索引 **{total}** 篇文献、时间跨度 **{meta['first_month']} – {meta['last_month']}**，"
       f"覆盖 **{meta['org_count']}** 家第一作者单位、**{meta['country_count']}** 个国家/地区。"
-      f"其中原生无线大模型 **{len(native)}** 篇（N1–N76）、预训练大模型适配 **{len(adapted)}** 篇（P1–P64）。")
+      f"其中原生无线大模型 **{len(native)}** 篇（N1–N{len(native)}）、预训练大模型适配 **{len(adapted)}** 篇（P1–P{len(adapted)}）。"
+      f"其中 **{n_sup}** 条由维护者的 Zotero 群组库补录（卡片与矩阵标「补录·待核」）。")
     A("")
 
     # 图
@@ -121,9 +124,9 @@ def main():
     A("## 模型总览")
     A("")
     A(table(["类别", "条目数", "编号区间", "时间跨度", "代表路线"], [
-        ["原生无线大模型", len(native), "N1–N76",
+        ["原生无线大模型", len(native), f"N1–N{len(native)}",
          f"{native[0]['month']} – {native[-1]['month']}", "以无线数据（CSI / IQ / 多径）从头预训练专用基座"],
-        ["预训练大模型适配", len(adapted), "P1–P64",
+        ["预训练大模型适配", len(adapted), f"P1–P{len(adapted)}",
          f"{adapted[0]['month']} – {adapted[-1]['month']}", "复用语言 / 视觉 / 多模态基座，做轻量微调或提示适配"],
         ["**合计**", f"**{total}**", "—", f"{meta['first_month']} – {meta['last_month']}", "—"],
     ]))
@@ -138,8 +141,8 @@ def main():
     A("")
     A(table(["骨架类型", "条目数", "占比"], [[k, v, pct(v, len(native))] for k, v in attn_c.most_common()]))
     A("")
-    A(f"原生模型中，**{het_yes}/{len(native)}** 条（{pct(het_yes, len(native))}）"
-      "声明可处理异构 CSI（不同天线数、带宽或子载波数）。")
+    A(f"在**已核**的 {len(nat_curated)} 条原生模型中，**{het_yes}** 条（{pct(het_yes, len(nat_curated))}）"
+      "声明可处理异构 CSI（不同天线数、带宽或子载波数）；补录条目未计入该项统计。")
     A("")
     A("**适配模型 · 预训练基座系列**")
     A("")
@@ -206,7 +209,12 @@ def main():
       "[`data/models.json`](data/models.json) 发布，可直接引用或二次加工。")
     A("- **核验方式**：每篇文献的发表时间、第一作者单位均给出依据与来源链接，"
       "以出版方记录、OpenAlex DOI 记录、机构邮箱等为准。")
-    A("- **编号**：N1–N76 为原生无线大模型，P1–P64 为预训练大模型适配，编号沿用原始编号体系，便于交叉对照。")
+    A(f"- **编号**：N1–N{len(native)} 为原生无线大模型，P1–P{len(adapted)} 为预训练大模型适配。"
+      "N1–N76 与 P1–P64 沿用原始编号体系，便于交叉对照；N77 起、P65 起为 2026-11-27 从 Zotero 群组库补录的条目。")
+    A(f"- **补录条目**：N77–N{len(native)}、P65–P{len(adapted)} 共 {n_sup} 条于 2026-11-27 由维护者的 "
+      "Zotero 群组库补入。题录信息（标题、作者、出处、时间、链接）可直接核验；输入表征、注意力骨架、"
+      "下游任务为依据摘要的初判；参数量与训练数据多未公开，以「—」表示，不参与规模统计与图表。"
+      "卡片与矩阵中标「补录·待核」，核校后去掉标记即转为正式条目。")
     A("- **单位**：参数量统一换算为 **M（百万）**，原表以 B 注明的条目已按 1 B = 1000 M 换算"
       "（如 2.4 B → 2400 M），表中不再重复标注单位；「—」表示原表未注明或不适用。")
     A("")
