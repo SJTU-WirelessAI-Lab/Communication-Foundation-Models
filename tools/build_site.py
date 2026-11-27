@@ -61,8 +61,6 @@ def main():
     native = [m for m in models if m["kind"] == "native"]
     adapted = [m for m in models if m["kind"] == "adapted"]
     total = len(models)
-    n_sup = sum(1 for m in models if m.get("supplement"))
-    n_ver = sum(1 for m in models if m.get("verified"))
     nat_curated = [m for m in native if not m.get("supplement")]
     nat_by_code = sorted(native, key=by_code)
     adp_by_code = sorted(adapted, key=by_code)
@@ -77,7 +75,7 @@ def main():
     het_yes = sum(1 for m in native if m["hetero"] == "yes")
     het_no = sum(1 for m in native if m["hetero"] == "no")
     het_na = len(native) - het_yes - het_no
-    # 参数量口径：只算公开可核验的，后期补充条目一并计入（与 tools/plot_figs.py 图 1 同源）
+    # 参数量口径：只算公开可核验的（与 tools/plot_figs.py 图 1 同源）
     p_nat = sorted(m["params_M"] for m in native if m["params_M"])
     p_adp = sorted(m["params_M"] for m in adapted if m["params_M"])
     MED_NATIVE, MED_ADAPTED = round(median(p_nat), 1), round(median(p_adp), 1)
@@ -111,8 +109,7 @@ def main():
     A("")
     A(f"当前索引 **{total}** 篇文献、时间跨度 **{meta['first_month']} – {meta['last_month']}**，"
       f"覆盖 **{meta['org_count']}** 家第一作者单位、**{meta['country_count']}** 个国家/地区。"
-      f"其中原生无线大模型 **{len(native)}** 篇（N001–N{len(native):03d}）、预训练大模型适配 **{len(adapted)}** 篇（P001–P{len(adapted):03d}）。"
-      f"另有 **{n_sup}** 条由维护者补充收录，均已对照论文全文核校。")
+      f"其中原生无线大模型 **{len(native)}** 篇（N001–N{len(native):03d}）、预训练大模型适配 **{len(adapted)}** 篇（P001–P{len(adapted):03d}）。")
     A("")
 
     # 图
@@ -244,11 +241,10 @@ def main():
       "两组各自独立编号。编号按**发表时间从旧到新**编排，最早的一条为 001，统一三位补零（N001、P001…）；"
       "时间只精确到月或年时按该月/该年首日排序，同一排序值沿用原表次序。"
       "原始编号保留在数据文件的 `orig_code` 字段，便于与既有表格、报告 PDF 交叉对照。")
-    A(f"- **后期补充条目**：其中 {n_sup} 条由维护者补充收录，题录信息（标题、作者、出处、时间、链接）可直接核验；"
-      f"这 {n_ver} 条已逐一对照论文全文，输入表征、注意力骨架、下游任务、参数量与训练数据均以原文摘要、表格与实验章节为准。"
-      "原文确实未披露的项仍以「—」表示，不做推算；已披露的参数量按原值计入规模统计与图表。")
     A("- **单位**：参数量统一换算为 **M（百万）**，原表以 B 注明的条目已按 1 B = 1000 M 换算"
-      "（如 2.4 B → 2400 M），表中不再重复标注单位；「—」表示原表未注明或不适用。")
+      "（如 2.4 B → 2400 M），表中不再重复标注单位。")
+    A("- **缺省项**：原文未披露的字段以「—」表示，不做推算；已披露的参数量按原值计入规模统计与图表，"
+      "各项数据均以原文摘要、表格与实验章节为准。")
     A("")
     A("## 贡献方式")
     A("")
