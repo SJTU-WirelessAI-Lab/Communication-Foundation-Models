@@ -167,9 +167,6 @@
         '<div class="badges">' +
           '<span class="badge-year">' + esc(m.month || m.date) + '</span>' +
           '<span class="badge-code">' + esc(m.code) + '</span>' +
-          (m.supplement
-            ? (m.verified ? '<span class="badge-sup ok">补录·已核</span>' : '<span class="badge-sup">补录·待核</span>')
-            : '') +
         '</div>' +
       '</div>' +
       '<div class="kv">' + rows.join('') + '</div>' +
