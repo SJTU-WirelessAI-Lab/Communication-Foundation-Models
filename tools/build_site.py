@@ -46,6 +46,11 @@ def pct(n, total):
     return f"{n / total * 100:.0f}%" if total else "0%"
 
 
+def by_code(m):
+    """按编号数值排序：N01 < N02 < … < N105（字符串序会把 N100 排到 N99 前）。"""
+    return int(re.sub(r"\D", "", m["code"]))
+
+
 def main():
     data = json.loads(SRC.read_text(encoding="utf-8"))
     write_js(data)
@@ -57,6 +62,8 @@ def main():
     total = len(models)
     n_sup = sum(1 for m in models if m.get("supplement"))
     nat_curated = [m for m in native if not m.get("supplement")]
+    nat_by_code = sorted(native, key=by_code)
+    adp_by_code = sorted(adapted, key=by_code)
 
     # ---------- 分项统计 ----------
     tag_c = Counter(t for m in native for t in m["input_tags"])
@@ -89,8 +96,8 @@ def main():
     A("")
     A(f"当前索引 **{total}** 篇文献、时间跨度 **{meta['first_month']} – {meta['last_month']}**，"
       f"覆盖 **{meta['org_count']}** 家第一作者单位、**{meta['country_count']}** 个国家/地区。"
-      f"其中原生无线大模型 **{len(native)}** 篇（N1–N{len(native)}）、预训练大模型适配 **{len(adapted)}** 篇（P1–P{len(adapted)}）。"
-      f"其中 **{n_sup}** 条由维护者的 Zotero 群组库补录（卡片与矩阵标「补录·待核」）。")
+      f"其中原生无线大模型 **{len(native)}** 篇（N01–N{len(native):02d}）、预训练大模型适配 **{len(adapted)}** 篇（P01–P{len(adapted):02d}）。"
+      f"另有 **{n_sup}** 条由维护者的 Zotero 群组库补录（卡片与矩阵标「补录·待核」）。")
     A("")
 
     # 图
@@ -111,8 +118,8 @@ def main():
     A("## 目录")
     A("")
     A("- [模型总览](#模型总览)")
-    A("- [原生无线大模型](#原生无线大模型76)")
-    A("- [预训练大模型适配](#预训练大模型适配64)")
+    A(f"- [原生无线大模型](#原生无线大模型{len(native)})")
+    A(f"- [预训练大模型适配](#预训练大模型适配{len(adapted)})")
     A("- [技术缩写](#技术缩写)")
     A("- [表注（统计口径）](#表注统计口径)")
     A("- [收录说明](#收录说明)")
@@ -124,10 +131,10 @@ def main():
     A("## 模型总览")
     A("")
     A(table(["类别", "条目数", "编号区间", "时间跨度", "代表路线"], [
-        ["原生无线大模型", len(native), f"N1–N{len(native)}",
-         f"{native[0]['month']} – {native[-1]['month']}", "以无线数据（CSI / IQ / 多径）从头预训练专用基座"],
-        ["预训练大模型适配", len(adapted), f"P1–P{len(adapted)}",
-         f"{adapted[0]['month']} – {adapted[-1]['month']}", "复用语言 / 视觉 / 多模态基座，做轻量微调或提示适配"],
+        ["原生无线大模型", len(native), f"N01–N{len(native):02d}",
+         f"{nat_by_code[0]['month']} – {nat_by_code[-1]['month']}", "以无线数据（CSI / IQ / 多径）从头预训练专用基座"],
+        ["预训练大模型适配", len(adapted), f"P01–P{len(adapted):02d}",
+         f"{adp_by_code[0]['month']} – {adp_by_code[-1]['month']}", "复用语言 / 视觉 / 多模态基座，做轻量微调或提示适配"],
         ["**合计**", f"**{total}**", "—", f"{meta['first_month']} – {meta['last_month']}", "—"],
     ]))
     A("")
@@ -161,10 +168,10 @@ def main():
     A(f"## 原生无线大模型（{len(native)}）")
     A("")
     A("以无线数据（CSI / IQ / 多径等）为输入、在无线数据上预训练或从零训练的专用基座。"
-      "按发表时间从新到旧排列。")
+      "按发表时间从旧到新排列，与编号顺序一致。")
     A("")
     rows = []
-    for m in sorted(native, key=lambda x: x["date"], reverse=True):
+    for m in sorted(native, key=by_code):
         rows.append([
             m["code"], f"**{m['name']}**", m["date"], m["org"],
             m["input"], HET_LABEL[m["hetero"]],
@@ -176,10 +183,11 @@ def main():
     A("")
     A(f"## 预训练大模型适配（{len(adapted)}）")
     A("")
-    A("复用语言 / 视觉 / 视觉语言 / 多模态基座或智能体，通过提示、LoRA、部分解冻、架构迁移等方式适配无线任务。")
+    A("复用语言 / 视觉 / 视觉语言 / 多模态基座或智能体，通过提示、LoRA、部分解冻、架构迁移等方式适配无线任务。"
+      "按发表时间从旧到新排列，与编号顺序一致。")
     A("")
     rows = []
-    for m in sorted(adapted, key=lambda x: x["date"], reverse=True):
+    for m in sorted(adapted, key=by_code):
         rows.append([
             m["code"], f"**{m['name']}**", m["date"], m["org"],
             m["category"], m["backbone"], m["params_M_text"], m["tasks"],
@@ -209,9 +217,11 @@ def main():
       "[`data/models.json`](data/models.json) 发布，可直接引用或二次加工。")
     A("- **核验方式**：每篇文献的发表时间、第一作者单位均给出依据与来源链接，"
       "以出版方记录、OpenAlex DOI 记录、机构邮箱等为准。")
-    A(f"- **编号**：N1–N{len(native)} 为原生无线大模型，P1–P{len(adapted)} 为预训练大模型适配。"
-      "N1–N76 与 P1–P64 沿用原始编号体系，便于交叉对照；N77 起、P65 起为 2026-11-27 从 Zotero 群组库补录的条目。")
-    A(f"- **补录条目**：N77–N{len(native)}、P65–P{len(adapted)} 共 {n_sup} 条于 2026-11-27 由维护者的 "
+    A(f"- **编号**：N01–N{len(native):02d} 为原生无线大模型，P01–P{len(adapted):02d} 为预训练大模型适配，"
+      "两组各自独立编号。编号按**发表时间从旧到新**编排，最早的一条为 01，两位补零（N01、P01…，满 100 起三位）；"
+      "时间只精确到月或年时按该月/该年首日排序，同一排序值沿用原表次序。"
+      "原始编号保留在数据文件的 `orig_code` 字段，便于与既有表格、报告 PDF 交叉对照。")
+    A(f"- **补录条目**：其中 {n_sup} 条于 2026-11-27 由维护者的 "
       "Zotero 群组库补入。题录信息（标题、作者、出处、时间、链接）可直接核验；输入表征、注意力骨架、"
       "下游任务为依据摘要的初判；参数量与训练数据多未公开，以「—」表示，不参与规模统计与图表。"
       "卡片与矩阵中标「补录·待核」，核校后去掉标记即转为正式条目。")

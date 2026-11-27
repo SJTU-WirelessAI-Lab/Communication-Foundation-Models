@@ -87,6 +87,11 @@
     return true;
   }
 
+  function codeNum(code) {
+    var n = parseInt(String(code || '').replace(/\D/g, ''), 10);
+    return isNaN(n) ? 0 : n;
+  }
+
   function sortModels(list) {
     var by = state.sort;
     return list.slice().sort(function (a, b) {
@@ -99,7 +104,7 @@
         return by === 'param-desc' ? pb - pa : pa - pb;
       }
       var cmp = a.date < b.date ? -1 : (a.date > b.date ? 1 : 0);
-      if (cmp === 0) cmp = a.code < b.code ? -1 : 1;
+      if (cmp === 0) cmp = codeNum(a.code) - codeNum(b.code);
       return by === 'date-asc' ? cmp : -cmp;
     });
   }

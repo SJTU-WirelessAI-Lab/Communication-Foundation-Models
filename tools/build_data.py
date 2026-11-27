@@ -113,7 +113,10 @@ def short_org(aff: str):
 
 # ---------------------------------------------------------------- 文本清洗
 def clean_name(raw: str):
-    """'MSM Foun- dationModel [N72]' -> ('MSM FoundationModel', 'N72')"""
+    """'MSM Foun- dationModel [N72]' -> ('MSM FoundationModel', 'N72')
+
+    这里的 N72 是原表编号；成品编号在 main() 末尾统一重排。
+    """
     m = re.search(r"\[([NP]\d+)\]", raw)
     code = m.group(1) if m else ""
     name = raw[: m.start()] if m else raw
@@ -167,7 +170,7 @@ def to_M(text: str) -> str:
 
 
 # 原表这些格子里的数字不是「模型参数量」（分别是注意力块维度、样本数），不参与统计
-NOT_PARAMS = {"P15", "P42"}
+NOT_PARAMS = {"P15", "P42"}  # 按原表编号判断，重编号发生在 main() 末尾
 
 
 def parse_params(raw: str, code: str = ""):
@@ -381,6 +384,12 @@ def main():
 
     models.sort(key=lambda m: (m["date"], m["code"]))
 
+    # 统一编号：按发表时间从旧到新、两位补零（N01、P01…），原编号存入 orig_code。
+    # 注意 parse_params 的 NOT_PARAMS 判断发生在上面的循环里，用的仍是原表编号，语义不变。
+    from renumber import assign, reorder_fields
+    assign(models)
+    reorder_fields(models)
+
     abbrev = []
     for r in load_sheet(wb["技术缩写"]):
         k = tidy(r.get("缩写"))
@@ -402,8 +411,12 @@ def main():
                          "1 B = 1000 M 换算；斜线分隔同项工作中的不同模型规模。"
                          "预训练大模型适配区分基座、总参数量和可训练参数量。")
         elif n["item"] == "原文编号":
-            n["desc"] = ("N1–N76 对应原生无线大模型，P1–P64 对应预训练大模型适配。"
-                         "编号沿用原始编号体系，按时间排序后可继续按原编号对照。")
+            n["desc"] = ("N01 起为原生无线大模型，P01 起为预训练大模型适配，两组各自独立编号，"
+                         "按发表时间从旧到新编排，最早的一条为 01；原始编号见 orig_code 字段。")
+        elif n["item"] == "排序":
+            n["desc"] = ("表格按发表时间从旧到新排列，与编号顺序一致；网页默认从新到旧。"
+                         "来源精确到月或年时显示年月或年份，并以该月或该年的首日作为排序值；"
+                         "同一排序值沿用原表次序。")
         elif n["item"] == "数量单位与符号":
             n["desc"] = ("参数量统一以 M（百万）为单位；样本量仍沿用 K＝千、M＝百万、B＝十亿。"
                          "「—」表示原表未注明或不适用。")

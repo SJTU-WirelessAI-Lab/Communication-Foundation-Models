@@ -13,7 +13,8 @@
  },
  "models": [
   {
-   "code": "N76",
+   "code": "N01",
+   "orig_code": "N76",
    "name": "SWiT",
    "kind": "native",
    "date": "2024-01-08",
@@ -46,7 +47,8 @@
    "url": "https://doi.org/10.1109/twc.2023.3348203"
   },
   {
-   "code": "P62",
+   "code": "P03",
+   "orig_code": "P62",
    "name": "LLM4CP",
    "kind": "adapted",
    "date": "2024-06-25",
@@ -72,7 +74,8 @@
    "url": "https://doi.org/10.23919/jcin.2024.10582829"
   },
   {
-   "code": "N75",
+   "code": "N03",
+   "orig_code": "N75",
    "name": "TF-PT",
    "kind": "native",
    "date": "2024-10-14",
@@ -105,7 +108,8 @@
    "url": "https://doi.org/10.1109/ipin62893.2024.10786154"
   },
   {
-   "code": "N74",
+   "code": "N05",
+   "orig_code": "N74",
    "name": "FM-Fi",
    "kind": "native",
    "date": "2024-11-04",
@@ -138,7 +142,8 @@
    "url": "https://doi.org/10.1145/3666025.3699349"
   },
   {
-   "code": "N72",
+   "code": "N06",
+   "orig_code": "N72",
    "name": "MSM FoundationModel",
    "kind": "native",
    "date": "2024-12-08",
@@ -171,7 +176,8 @@
    "url": "https://doi.org/10.1109/globecom52923.2024.10901287"
   },
   {
-   "code": "N69",
+   "code": "N07",
+   "orig_code": "N69",
    "name": "BERT4MIMO",
    "kind": "native",
    "date": "2025-01-03",
@@ -204,7 +210,8 @@
    "url": "https://arxiv.org/abs/2501.01802"
   },
   {
-   "code": "P57",
+   "code": "P10",
+   "orig_code": "P57",
    "name": "RadioLLM",
    "kind": "adapted",
    "date": "2025-01-28",
@@ -230,7 +237,8 @@
    "url": "https://arxiv.org/abs/2501.17888"
   },
   {
-   "code": "P61",
+   "code": "P11",
+   "orig_code": "P61",
    "name": "BP-LLM",
    "kind": "adapted",
    "date": "2025-02-19",
@@ -256,7 +264,8 @@
    "url": "https://doi.org/10.1109/lwc.2025.3543567"
   },
   {
-   "code": "P55",
+   "code": "P13",
+   "orig_code": "P55",
    "name": "2DLAM",
    "kind": "adapted",
    "date": "2025-03-04",
@@ -282,7 +291,8 @@
    "url": "https://openreview.net/forum?id=AbmUZ4oJoP"
   },
   {
-   "code": "N64",
+   "code": "N10",
+   "orig_code": "N64",
    "name": "SpectrumFM",
    "kind": "native",
    "date": "2025-05-02",
@@ -315,7 +325,8 @@
    "url": "https://arxiv.org/abs/2505.06256"
   },
   {
-   "code": "P52",
+   "code": "P16",
+   "orig_code": "P52",
    "name": "LLM4Equalization",
    "kind": "adapted",
    "date": "2025-05-06",
@@ -341,7 +352,8 @@
    "url": "https://doi.org/10.1109/ojcoms.2025.3567495"
   },
   {
-   "code": "N65",
+   "code": "N13",
+   "orig_code": "N65",
    "name": "FoundationModel（通信系统）",
    "kind": "native",
    "date": "2025-05-20",
@@ -374,7 +386,8 @@
    "url": "https://arxiv.org/abs/2505.14603"
   },
   {
-   "code": "N67",
+   "code": "N15",
+   "orig_code": "N67",
    "name": "CSI-CLIP",
    "kind": "native",
    "date": "2025-05-26",
@@ -408,7 +421,8 @@
    "url": "https://doi.org/10.1109/icmlcn64995.2025.11140262"
   },
   {
-   "code": "N73",
+   "code": "N14",
+   "orig_code": "N73",
    "name": "LWM",
    "kind": "native",
    "date": "2025-05-26",
@@ -441,7 +455,8 @@
    "url": "https://doi.org/10.1109/icmlcn64995.2025.11140266"
   },
   {
-   "code": "N71",
+   "code": "N16",
+   "orig_code": "N71",
    "name": "ViT-enabled MSM",
    "kind": "native",
    "date": "2025-06-08",
@@ -474,7 +489,8 @@
    "url": "https://doi.org/10.1109/icc52391.2025.11161954"
   },
   {
-   "code": "P35",
+   "code": "P19",
+   "orig_code": "P35",
    "name": "LLM-CF",
    "kind": "adapted",
    "date": "2025-06-08",
@@ -500,7 +516,8 @@
    "url": "https://doi.org/10.1109/iccworkshops67674.2025.11162173"
   },
   {
-   "code": "P44",
+   "code": "P20",
+   "orig_code": "P44",
    "name": "DeepForm",
    "kind": "adapted",
    "date": "2025-06-10",
@@ -526,7 +543,8 @@
    "url": "https://arxiv.org/abs/2506.08551"
   },
   {
-   "code": "N68",
+   "code": "N17",
+   "orig_code": "N68",
    "name": "WirelessGPT",
    "kind": "native",
    "date": "2025-06-13",
@@ -559,7 +577,8 @@
    "url": "https://doi.org/10.1109/mnet.2025.3579496"
   },
   {
-   "code": "P43",
+   "code": "P21",
+   "orig_code": "P43",
    "name": "M2BeamLLM",
    "kind": "adapted",
    "date": "2025-06-17",
@@ -585,7 +604,8 @@
    "url": "https://arxiv.org/abs/2506.14532"
   },
   {
-   "code": "P58",
+   "code": "P23",
+   "orig_code": "P58",
    "name": "LLM4WM",
    "kind": "adapted",
    "date": "2025-07-03",
@@ -611,7 +631,8 @@
    "url": "https://doi.org/10.1109/tmlcn.2025.3585845"
   },
   {
-   "code": "P42",
+   "code": "P24",
+   "orig_code": "P42",
    "name": "LVM4CSI",
    "kind": "adapted",
    "date": "2025-07-07",
@@ -637,7 +658,8 @@
    "url": "https://arxiv.org/abs/2507.05121"
   },
   {
-   "code": "N61",
+   "code": "N18",
+   "orig_code": "N61",
    "name": "FoundationModel（多任务预测）",
    "kind": "native",
    "date": "2025-07-08",
@@ -670,7 +692,8 @@
    "url": "https://arxiv.org/abs/2507.05938"
   },
   {
-   "code": "N57",
+   "code": "N19",
+   "orig_code": "N57",
    "name": "FM-Fi 2.0",
    "kind": "native",
    "date": "2025-07-28",
@@ -703,7 +726,8 @@
    "url": "https://doi.org/10.1109/tmc.2025.3593406"
   },
   {
-   "code": "P51",
+   "code": "P26",
+   "orig_code": "P51",
    "name": "ASLLM",
    "kind": "adapted",
    "date": "2025-08-01",
@@ -729,7 +753,8 @@
    "url": "https://doi.org/10.11999/JEIT250105"
   },
   {
-   "code": "P31",
+   "code": "P27",
+   "orig_code": "P31",
    "name": "LLM4TS",
    "kind": "adapted",
    "date": "2025-08-03",
@@ -755,7 +780,8 @@
    "url": "https://doi.org/10.1109/igarss55030.2025.11313965"
   },
   {
-   "code": "N58",
+   "code": "N20",
+   "orig_code": "N58",
    "name": "MAEPD",
    "kind": "native",
    "date": "2025-08-06",
@@ -788,7 +814,8 @@
    "url": "https://arxiv.org/abs/2508.04316"
   },
   {
-   "code": "P49",
+   "code": "P28",
+   "orig_code": "P49",
    "name": "SA-LLM4CP",
    "kind": "adapted",
    "date": "2025-08-19",
@@ -814,7 +841,8 @@
    "url": "https://doi.org/10.1109/lwc.2025.3600454"
   },
   {
-   "code": "N66",
+   "code": "N21",
+   "orig_code": "N66",
    "name": "WavesFM",
    "kind": "native",
    "date": "2025-08-20",
@@ -848,7 +876,8 @@
    "url": "https://doi.org/10.1109/ojcoms.2025.3600616"
   },
   {
-   "code": "P39",
+   "code": "P29",
+   "orig_code": "P39",
    "name": "LLM+FAS",
    "kind": "adapted",
    "date": "2025-08-20",
@@ -874,7 +903,8 @@
    "url": "https://doi.org/10.3390/s25165177"
   },
   {
-   "code": "N60",
+   "code": "N22",
+   "orig_code": "N60",
    "name": "Foundation Model（MIMO预编码）",
    "kind": "native",
    "date": "2025-09-01",
@@ -907,7 +937,8 @@
    "url": "https://doi.org/10.1109/pimrc62392.2025.11274999"
   },
   {
-   "code": "P29",
+   "code": "P30",
+   "orig_code": "P29",
    "name": "LLM-Rx",
    "kind": "adapted",
    "date": "2025-09-01",
@@ -933,7 +964,8 @@
    "url": "https://doi.org/10.23919/jcin.2025.11207204"
   },
   {
-   "code": "P45",
+   "code": "P31",
+   "orig_code": "P45",
    "name": "LLM联合用户关联与波束赋形",
    "kind": "adapted",
    "date": "2025-09-05",
@@ -959,7 +991,8 @@
    "url": "https://doi.org/10.1109/ojcoms.2025.3606812"
   },
   {
-   "code": "P36",
+   "code": "P32",
+   "orig_code": "P36",
    "name": "SCA-LLM",
    "kind": "adapted",
    "date": "2025-09-09",
@@ -985,7 +1018,8 @@
    "url": "https://arxiv.org/abs/2509.08139"
   },
   {
-   "code": "N53",
+   "code": "N23",
+   "orig_code": "N53",
    "name": "BERT4beam",
    "kind": "native",
    "date": "2025-09-14",
@@ -1018,7 +1052,8 @@
    "url": "https://arxiv.org/abs/2509.11056"
   },
   {
-   "code": "P32",
+   "code": "P33",
+   "orig_code": "P32",
    "name": "RadarLLM（RadarPLM）",
    "kind": "adapted",
    "date": "2025-09-15",
@@ -1044,7 +1079,8 @@
    "url": "https://arxiv.org/abs/2509.12089"
   },
   {
-   "code": "N52",
+   "code": "N24",
+   "orig_code": "N52",
    "name": "MobiGPT",
    "kind": "native",
    "date": "2025-09-17",
@@ -1077,7 +1113,8 @@
    "url": "https://arxiv.org/abs/2509.18166"
   },
   {
-   "code": "P30",
+   "code": "P34",
+   "orig_code": "P30",
    "name": "SignalLLM",
    "kind": "adapted",
    "date": "2025-09-21",
@@ -1103,7 +1140,8 @@
    "url": "https://arxiv.org/abs/2509.17197"
   },
   {
-   "code": "P28",
+   "code": "P35",
+   "orig_code": "P28",
    "name": "ChannelGPT",
    "kind": "adapted",
    "date": "2025-09-25",
@@ -1129,7 +1167,8 @@
    "url": "https://doi.org/10.1109/mcom.001.2400780"
   },
   {
-   "code": "P27",
+   "code": "P36",
+   "orig_code": "P27",
    "name": "CPLLM&BFLLM",
    "kind": "adapted",
    "date": "2025-10-12",
@@ -1155,7 +1194,8 @@
    "url": "https://arxiv.org/abs/2510.10561"
   },
   {
-   "code": "P56",
+   "code": "P37",
+   "orig_code": "P56",
    "name": "Port-LLM",
    "kind": "adapted",
    "date": "2025-10-14",
@@ -1181,7 +1221,8 @@
    "url": "https://doi.org/10.1109/tcomm.2025.3621278"
   },
   {
-   "code": "P54",
+   "code": "P38",
+   "orig_code": "P54",
    "name": "BeamLLM",
    "kind": "adapted",
    "date": "2025-10-19",
@@ -1207,7 +1248,8 @@
    "url": "https://doi.org/10.1109/vtc2025-fall65116.2025.11309918"
   },
   {
-   "code": "P16",
+   "code": "P39",
+   "orig_code": "P16",
    "name": "LLM4XCE",
    "kind": "adapted",
    "date": "2025-10-23",
@@ -1233,7 +1275,8 @@
    "url": "https://doi.org/10.1109/wcsp68525.2025.1010569"
   },
   {
-   "code": "P60",
+   "code": "P40",
+   "orig_code": "P60",
    "name": "Multi-task LLM",
    "kind": "adapted",
    "date": "2025-10-27",
@@ -1259,7 +1302,8 @@
    "url": "https://doi.org/10.1109/tcomm.2025.3626010"
   },
   {
-   "code": "P25",
+   "code": "P41",
+   "orig_code": "P25",
    "name": "GPT2+FAS",
    "kind": "adapted",
    "date": "2025-10-28",
@@ -1285,7 +1329,8 @@
    "url": "https://doi.org/10.1109/tnse.2025.3626002"
   },
   {
-   "code": "N44",
+   "code": "N25",
+   "orig_code": "N44",
    "name": "掩码预训练定位模型",
    "kind": "native",
    "date": "2025-11-01",
@@ -1318,7 +1363,8 @@
    "url": "https://doi.org/10.1088/1742-6596/3135/1/012037"
   },
   {
-   "code": "P23",
+   "code": "P42",
+   "orig_code": "P23",
    "name": "CP-GPT",
    "kind": "adapted",
    "date": "2025-11-01",
@@ -1344,7 +1390,8 @@
    "url": "https://doi.org/10.18653/v1/2025.emnlp-main.677"
   },
   {
-   "code": "P22",
+   "code": "P43",
+   "orig_code": "P22",
    "name": "FM4Com",
    "kind": "adapted",
    "date": "2025-11-07",
@@ -1370,7 +1417,8 @@
    "url": "https://arxiv.org/abs/2511.05094"
   },
   {
-   "code": "P21",
+   "code": "P44",
+   "orig_code": "P21",
    "name": "LLM-PASS",
    "kind": "adapted",
    "date": "2025-11-12",
@@ -1396,7 +1444,8 @@
    "url": "https://arxiv.org/abs/2511.09453"
   },
   {
-   "code": "N45",
+   "code": "N26",
+   "orig_code": "N45",
    "name": "WMLM",
    "kind": "native",
    "date": "2025-11-17",
@@ -1429,7 +1478,8 @@
    "url": "https://arxiv.org/abs/2511.21707"
   },
   {
-   "code": "P15",
+   "code": "P45",
+   "orig_code": "P15",
    "name": "LMM-PS",
    "kind": "adapted",
    "date": "2025-11-17",
@@ -1455,7 +1505,8 @@
    "url": "https://doi.org/10.1109/tccn.2025.3633741"
   },
   {
-   "code": "N47",
+   "code": "N27",
+   "orig_code": "N47",
    "name": "WiCo-PG",
    "kind": "native",
    "date": "2025-11-19",
@@ -1488,7 +1539,8 @@
    "url": "https://arxiv.org/abs/2511.15030"
   },
   {
-   "code": "N63",
+   "code": "N28",
+   "orig_code": "N63",
    "name": "WTR",
    "kind": "native",
    "date": "2025-11-21",
@@ -1522,7 +1574,8 @@
    "url": "https://doi.org/10.1109/ojcoms.2025.3636436"
   },
   {
-   "code": "N46",
+   "code": "N29",
+   "orig_code": "N46",
    "name": "FM Wi-Fi Sensing",
    "kind": "native",
    "date": "2025-11-24",
@@ -1555,7 +1608,8 @@
    "url": "https://arxiv.org/abs/2511.18792"
   },
   {
-   "code": "P18",
+   "code": "P50",
+   "orig_code": "P18",
    "name": "AutoMAS",
    "kind": "adapted",
    "date": "2025-12-08",
@@ -1581,7 +1635,8 @@
    "url": "https://doi.org/10.1109/gcwkshps68340.2025.11591083"
   },
   {
-   "code": "P37",
+   "code": "P49",
+   "orig_code": "P37",
    "name": "MLLM",
    "kind": "adapted",
    "date": "2025-12-08",
@@ -1607,7 +1662,8 @@
    "url": "https://doi.org/10.1109/globecom59602.2025.11431633"
   },
   {
-   "code": "P38",
+   "code": "P48",
+   "orig_code": "P38",
    "name": "Port-LLM",
    "kind": "adapted",
    "date": "2025-12-08",
@@ -1633,7 +1689,8 @@
    "url": "https://doi.org/10.1109/globecom59602.2025.11432485"
   },
   {
-   "code": "P53",
+   "code": "P47",
+   "orig_code": "P53",
    "name": "IoX",
    "kind": "adapted",
    "date": "2025-12-08",
@@ -1659,7 +1716,8 @@
    "url": "https://doi.org/10.1109/globecom59602.2025.11431757"
   },
   {
-   "code": "P59",
+   "code": "P46",
+   "orig_code": "P59",
    "name": "LLM4feedback",
    "kind": "adapted",
    "date": "2025-12-08",
@@ -1685,7 +1743,8 @@
    "url": "https://doi.org/10.1109/globecom59602.2025.11432525"
   },
   {
-   "code": "P40",
+   "code": "P51",
+   "orig_code": "P40",
    "name": "LLM-RIMSA",
    "kind": "adapted",
    "date": "2025-12-11",
@@ -1711,7 +1770,8 @@
    "url": "https://doi.org/10.1109/jsac.2025.3642841"
   },
   {
-   "code": "N70",
+   "code": "N30",
+   "orig_code": "N70",
    "name": "Prompt-Enabled LAM",
    "kind": "native",
    "date": "2025-12-12",
@@ -1744,7 +1804,8 @@
    "url": "https://doi.org/10.1109/jsac.2025.3643823"
   },
   {
-   "code": "P48",
+   "code": "P52",
+   "orig_code": "P48",
    "name": "FAS-LLM",
    "kind": "adapted",
    "date": "2025-12-22",
@@ -1770,7 +1831,8 @@
    "url": "https://doi.org/10.1109/jsac.2025.3647013"
   },
   {
-   "code": "P47",
+   "code": "P53",
+   "orig_code": "P47",
    "name": "CSI-ALM",
    "kind": "adapted",
    "date": "2025-12-23",
@@ -1796,7 +1858,8 @@
    "url": "https://doi.org/10.1109/jsac.2025.3647607"
   },
   {
-   "code": "P19",
+   "code": "P54",
+   "orig_code": "P19",
    "name": "LLM4AMC",
    "kind": "adapted",
    "date": "2025-12-25",
@@ -1822,7 +1885,8 @@
    "url": "https://doi.org/10.23919/jcin.2025.11357496"
   },
   {
-   "code": "N41",
+   "code": "N31",
+   "orig_code": "N41",
    "name": "WMFM",
    "kind": "native",
    "date": "2025-12-29",
@@ -1856,7 +1920,8 @@
    "url": "https://arxiv.org/abs/2512.23897"
   },
   {
-   "code": "N39",
+   "code": "N36",
+   "orig_code": "N39",
    "name": "WiFo-MUD",
    "kind": "native",
    "date": "2026-01-02",
@@ -1889,7 +1954,8 @@
    "url": "https://arxiv.org/abs/2601.00612"
   },
   {
-   "code": "N38",
+   "code": "N37",
+   "orig_code": "N38",
    "name": "CSI-MAE",
    "kind": "native",
    "date": "2026-01-07",
@@ -1922,7 +1988,8 @@
    "url": "https://arxiv.org/abs/2601.03789"
   },
   {
-   "code": "N35",
+   "code": "N38",
+   "orig_code": "N35",
    "name": "WiFo-E",
    "kind": "native",
    "date": "2026-01-14",
@@ -1955,7 +2022,8 @@
    "url": "https://arxiv.org/abs/2601.09186"
   },
   {
-   "code": "P14",
+   "code": "P57",
+   "orig_code": "P14",
    "name": "FTAlign-LLM",
    "kind": "adapted",
    "date": "2026-01-15",
@@ -1981,7 +2049,8 @@
    "url": "https://doi.org/10.1109/jsac.2026.3654883"
   },
   {
-   "code": "N59",
+   "code": "N39",
+   "orig_code": "N59",
    "name": "ICWLM",
    "kind": "native",
    "date": "2026-01-19",
@@ -2014,7 +2083,8 @@
    "url": "https://doi.org/10.1109/tcomm.2026.3655778"
   },
   {
-   "code": "P63",
+   "code": "P58",
+   "orig_code": "P63",
    "name": "LLM4FB",
    "kind": "adapted",
    "date": "2026-01-20",
@@ -2040,7 +2110,8 @@
    "url": "https://doi.org/10.3390/s26020691"
   },
   {
-   "code": "N32",
+   "code": "N40",
+   "orig_code": "N32",
    "name": "HeterCSI",
    "kind": "native",
    "date": "2026-01-26",
@@ -2073,7 +2144,8 @@
    "url": "https://arxiv.org/abs/2601.18200"
   },
   {
-   "code": "N33",
+   "code": "N42",
+   "orig_code": "N33",
    "name": "RF-MatID",
    "kind": "native",
    "date": "2026-01-28",
@@ -2106,7 +2178,8 @@
    "url": "https://arxiv.org/abs/2601.20377"
   },
   {
-   "code": "N34",
+   "code": "N41",
+   "orig_code": "N34",
    "name": "WirelessJEPA",
    "kind": "native",
    "date": "2026-01-28",
@@ -2139,7 +2212,8 @@
    "url": "https://arxiv.org/abs/2601.20190"
   },
   {
-   "code": "N30",
+   "code": "N43",
+   "orig_code": "N30",
    "name": "MMFM4WCS",
    "kind": "native",
    "date": "2026-02-03",
@@ -2172,7 +2246,8 @@
    "url": "https://arxiv.org/abs/2602.04016"
   },
   {
-   "code": "N29",
+   "code": "N44",
+   "orig_code": "N29",
    "name": "AM-FM",
    "kind": "native",
    "date": "2026-02-04",
@@ -2205,7 +2280,8 @@
    "url": "https://arxiv.org/abs/2602.11200"
   },
   {
-   "code": "N62",
+   "code": "N45",
+   "orig_code": "N62",
    "name": "IQFM",
    "kind": "native",
    "date": "2026-02-06",
@@ -2238,7 +2314,8 @@
    "url": "https://doi.org/10.1109/ojcoms.2026.3661435"
   },
   {
-   "code": "N50",
+   "code": "N46",
+   "orig_code": "N50",
    "name": "Tiny-WiFo",
    "kind": "native",
    "date": "2026-02-12",
@@ -2271,7 +2348,8 @@
    "url": "https://doi.org/10.1109/lwc.2026.3664439"
   },
   {
-   "code": "P34",
+   "code": "P59",
+   "orig_code": "P34",
    "name": "LLM4SAGSIN",
    "kind": "adapted",
    "date": "2026-02-16",
@@ -2297,7 +2375,8 @@
    "url": "https://doi.org/10.1109/mcom.001.2500470"
   },
   {
-   "code": "P12",
+   "code": "P60",
+   "orig_code": "P12",
    "name": "LLM-GWO",
    "kind": "adapted",
    "date": "2026-02-17",
@@ -2323,7 +2402,8 @@
    "url": "https://doi.org/10.1109/tmc.2026.3665626"
   },
   {
-   "code": "P11",
+   "code": "P61",
+   "orig_code": "P11",
    "name": "PC-LLM",
    "kind": "adapted",
    "date": "2026-02-28",
@@ -2349,7 +2429,8 @@
    "url": "https://arxiv.org/abs/2603.00474"
   },
   {
-   "code": "P13",
+   "code": "P62",
+   "orig_code": "P13",
    "name": "LLM（感知辅助通信）",
    "kind": "adapted",
    "date": "2026-03-02",
@@ -2375,7 +2456,8 @@
    "url": "https://doi.org/10.1109/twc.2026.3666846"
   },
   {
-   "code": "N25",
+   "code": "N48",
+   "orig_code": "N25",
    "name": "WWM",
    "kind": "native",
    "date": "2026-03-26",
@@ -2409,7 +2491,8 @@
    "url": "https://arxiv.org/abs/2603.25216"
   },
   {
-   "code": "N23",
+   "code": "N50",
+   "orig_code": "N23",
    "name": "WiMamba",
    "kind": "native",
    "date": "2026-03-27",
@@ -2442,7 +2525,8 @@
    "url": "https://arxiv.org/abs/2603.26367"
   },
   {
-   "code": "N24",
+   "code": "N49",
+   "orig_code": "N24",
    "name": "MCM",
    "kind": "native",
    "date": "2026-03-27",
@@ -2475,7 +2559,8 @@
    "url": "https://doi.org/10.1109/mcom.001.2500406"
   },
   {
-   "code": "N22",
+   "code": "N51",
+   "orig_code": "N22",
    "name": "JEPA-MSAC",
    "kind": "native",
    "date": "2026-03-31",
@@ -2508,7 +2593,8 @@
    "url": "https://arxiv.org/abs/2603.29796"
   },
   {
-   "code": "P20",
+   "code": "P67",
+   "orig_code": "P20",
    "name": "RadioSim Agent",
    "kind": "adapted",
    "date": "2026-04-01",
@@ -2534,7 +2620,8 @@
    "url": "https://doi.org/10.23919/eucap68105.2026.11612343"
   },
   {
-   "code": "N21",
+   "code": "N52",
+   "orig_code": "N21",
    "name": "GFM",
    "kind": "native",
    "date": "2026-04-08",
@@ -2567,7 +2654,8 @@
    "url": "https://arxiv.org/abs/2604.07390"
   },
   {
-   "code": "N56",
+   "code": "N53",
+   "orig_code": "N56",
    "name": "WiFo-CF",
    "kind": "native",
    "date": "2026-04-10",
@@ -2600,7 +2688,8 @@
    "url": "https://doi.org/10.1109/twc.2026.3681311"
   },
   {
-   "code": "P26",
+   "code": "P71",
+   "orig_code": "P26",
    "name": "CNN-GPT2",
    "kind": "adapted",
    "date": "2026-04-16",
@@ -2626,7 +2715,8 @@
    "url": "https://doi.org/10.1109/twc.2026.3682058"
   },
   {
-   "code": "P7",
+   "code": "P72",
+   "orig_code": "P7",
    "name": "MambaCSP",
    "kind": "adapted",
    "date": "2026-04-23",
@@ -2652,7 +2742,8 @@
    "url": "https://arxiv.org/abs/2604.21957"
   },
   {
-   "code": "P6",
+   "code": "P73",
+   "orig_code": "P6",
    "name": "CRS-LLM",
    "kind": "adapted",
    "date": "2026-04-30",
@@ -2678,7 +2769,8 @@
    "url": "https://arxiv.org/abs/2604.27945"
   },
   {
-   "code": "N19",
+   "code": "N56",
+   "orig_code": "N19",
    "name": "3D-RoPE",
    "kind": "native",
    "date": "2026-05-01",
@@ -2711,7 +2803,8 @@
    "url": "https://arxiv.org/abs/2605.00968"
   },
   {
-   "code": "N17",
+   "code": "N57",
+   "orig_code": "N17",
    "name": "Foundation Model（规模研究）",
    "kind": "native",
    "date": "2026-05-08",
@@ -2744,7 +2837,8 @@
    "url": "https://arxiv.org/abs/2605.07266"
   },
   {
-   "code": "P5",
+   "code": "P74",
+   "orig_code": "P5",
    "name": "LSMs",
    "kind": "adapted",
    "date": "2026-05-11",
@@ -2770,7 +2864,8 @@
    "url": "https://doi.org/10.1109/dyspan69846.2026.11571121"
   },
   {
-   "code": "P24",
+   "code": "P75",
+   "orig_code": "P24",
    "name": "LLM4PG",
    "kind": "adapted",
    "date": "2026-05-15",
@@ -2796,7 +2891,8 @@
    "url": "https://doi.org/10.1109/tmlcn.2026.3693982"
   },
   {
-   "code": "N51",
+   "code": "N60",
+   "orig_code": "N51",
    "name": "CSI-4CAST",
    "kind": "native",
    "date": "2026-05-19",
@@ -2829,7 +2925,8 @@
    "url": "https://doi.org/10.1109/tmlcn.2026.3694830"
   },
   {
-   "code": "N16",
+   "code": "N62",
+   "orig_code": "N16",
    "name": "ComHymba",
    "kind": "native",
    "date": "2026-05-22",
@@ -2862,7 +2959,8 @@
    "url": "https://arxiv.org/abs/2605.23468"
   },
   {
-   "code": "N26",
+   "code": "N66",
+   "orig_code": "N26",
    "name": "LWM-Temporal",
    "kind": "native",
    "date": "2026-05-24",
@@ -2895,7 +2993,8 @@
    "url": "https://doi.org/10.1109/icc59461.2026.11586824"
   },
   {
-   "code": "N28",
+   "code": "N65",
+   "orig_code": "N28",
    "name": "FM-RME",
    "kind": "native",
    "date": "2026-05-24",
@@ -2928,7 +3027,8 @@
    "url": "https://doi.org/10.1109/icc59461.2026.11586874"
   },
   {
-   "code": "N37",
+   "code": "N64",
+   "orig_code": "N37",
    "name": "LWM-Spectro",
    "kind": "native",
    "date": "2026-05-24",
@@ -2961,7 +3061,8 @@
    "url": "https://doi.org/10.1109/icc59461.2026.11587404"
   },
   {
-   "code": "N49",
+   "code": "N63",
+   "orig_code": "N49",
    "name": "Multimodal-WFMs",
    "kind": "native",
    "date": "2026-05-24",
@@ -2995,7 +3096,8 @@
    "url": "https://doi.org/10.1109/icc59461.2026.11587642"
   },
   {
-   "code": "P17",
+   "code": "P76",
+   "orig_code": "P17",
    "name": "MMSense",
    "kind": "adapted",
    "date": "2026-05-24",
@@ -3021,7 +3123,8 @@
    "url": "https://doi.org/10.1109/icc59461.2026.11586791"
   },
   {
-   "code": "N15",
+   "code": "N67",
+   "orig_code": "N15",
    "name": "SpikeWFM",
    "kind": "native",
    "date": "2026-05-28",
@@ -3054,7 +3157,8 @@
    "url": "https://arxiv.org/abs/2606.00120"
   },
   {
-   "code": "N14",
+   "code": "N69",
+   "orig_code": "N14",
    "name": "RA-LWLM",
    "kind": "native",
    "date": "2026-06-01",
@@ -3087,7 +3191,8 @@
    "url": "https://arxiv.org/abs/2606.01899"
   },
   {
-   "code": "N40",
+   "code": "N68",
+   "orig_code": "N40",
    "name": "PFM",
    "kind": "native",
    "date": "2026-06-01",
@@ -3120,7 +3225,8 @@
    "url": "https://doi.org/10.1109/tcomm.2026.3698937"
   },
   {
-   "code": "P9",
+   "code": "P77",
+   "orig_code": "P9",
    "name": "LLM-Viterbi",
    "kind": "adapted",
    "date": "2026-06-01",
@@ -3146,7 +3252,8 @@
    "url": "https://doi.org/10.1109/isit62367.2026.11654159"
   },
   {
-   "code": "N13",
+   "code": "N70",
+   "orig_code": "N13",
    "name": "LatentWave",
    "kind": "native",
    "date": "2026-06-04",
@@ -3180,7 +3287,8 @@
    "url": "https://arxiv.org/abs/2606.06373"
   },
   {
-   "code": "N8",
+   "code": "N71",
+   "orig_code": "N8",
    "name": "HS-PINNnet",
    "kind": "native",
    "date": "2026-06-20",
@@ -3213,7 +3321,8 @@
    "url": "https://arxiv.org/abs/2606.23730"
   },
   {
-   "code": "N10",
+   "code": "N72",
+   "orig_code": "N10",
    "name": "CSI-CLIP++",
    "kind": "native",
    "date": "2026-06-24",
@@ -3247,7 +3356,8 @@
    "url": "https://arxiv.org/abs/2606.25714"
   },
   {
-   "code": "N48",
+   "code": "N73",
+   "orig_code": "N48",
    "name": "WiCo-MG",
    "kind": "native",
    "date": "2026-07-03",
@@ -3280,7 +3390,8 @@
    "url": "https://doi.org/10.1038/s44459-026-00046-x"
   },
   {
-   "code": "N9",
+   "code": "N74",
+   "orig_code": "N9",
    "name": "Foundation Models（早退机制）",
    "kind": "native",
    "date": "2026-07-06",
@@ -3313,7 +3424,8 @@
    "url": "https://doi.org/10.1109/lcomm.2026.3710677"
   },
   {
-   "code": "N54",
+   "code": "N75",
+   "orig_code": "N54",
    "name": "MUSE-FM",
    "kind": "native",
    "date": "2026-07-08",
@@ -3346,7 +3458,8 @@
    "url": "https://doi.org/10.1109/twc.2026.3708709"
   },
   {
-   "code": "N6",
+   "code": "N76",
+   "orig_code": "N6",
    "name": "FM-Receiver",
    "kind": "native",
    "date": "2026-07-14",
@@ -3379,7 +3492,8 @@
    "url": "https://arxiv.org/abs/2607.12555"
   },
   {
-   "code": "N5",
+   "code": "N77",
+   "orig_code": "N5",
    "name": "M3F-UAV",
    "kind": "native",
    "date": "2026-07-15",
@@ -3413,7 +3527,8 @@
    "url": "https://arxiv.org/abs/2607.13678"
   },
   {
-   "code": "N4",
+   "code": "N78",
+   "orig_code": "N4",
    "name": "WFM",
    "kind": "native",
    "date": "2026-07-18",
@@ -3446,7 +3561,8 @@
    "url": "https://arxiv.org/abs/2607.16877"
   },
   {
-   "code": "N7",
+   "code": "N79",
+   "orig_code": "N7",
    "name": "LMM-EMM",
    "kind": "native",
    "date": "2026-07-20",
@@ -3479,7 +3595,8 @@
    "url": "https://doi.org/10.1109/twc.2026.3712362"
   },
   {
-   "code": "N2",
+   "code": "N80",
+   "orig_code": "N2",
    "name": "JEPA-CFM",
    "kind": "native",
    "date": "2026-07-22",
@@ -3512,7 +3629,8 @@
    "url": "https://arxiv.org/abs/2607.20202"
   },
   {
-   "code": "N1",
+   "code": "N81",
+   "orig_code": "N1",
    "name": "FM（跨频段CSI重建）",
    "kind": "native",
    "date": "2026-07-24",
@@ -3545,7 +3663,8 @@
    "url": "https://arxiv.org/abs/2607.22204"
   },
   {
-   "code": "N36",
+   "code": "N82",
+   "orig_code": "N36",
    "name": "WiFo-M²",
    "kind": "native",
    "date": "2026-07-29",
@@ -3579,7 +3698,8 @@
    "url": "https://doi.org/10.1109/tccn.2026.3717927"
   },
   {
-   "code": "P4",
+   "code": "P78",
+   "orig_code": "P4",
    "name": "SecureISAC-LLM",
    "kind": "adapted",
    "date": "2026-07-29",
@@ -3605,7 +3725,8 @@
    "url": "https://doi.org/10.1109/tvt.2026.3718057"
   },
   {
-   "code": "P46",
+   "code": "P79",
+   "orig_code": "P46",
    "name": "LLM4SG",
    "kind": "adapted",
    "date": "2026-07-30",
@@ -3631,7 +3752,8 @@
    "url": "https://doi.org/10.1109/tmlcn.2026.3717538"
   },
   {
-   "code": "N43",
+   "code": "N87",
+   "orig_code": "N43",
    "name": "WiFo-2",
    "kind": "native",
    "date": "2026-08-17",
@@ -3664,7 +3786,8 @@
    "url": "https://doi.org/10.1093/nsr/nwag500"
   },
   {
-   "code": "N42",
+   "code": "N89",
+   "orig_code": "N42",
    "name": "LASCO",
    "kind": "native",
    "date": "2026-08-31",
@@ -3697,7 +3820,8 @@
    "url": "https://doi.org/10.1109/twc.2026.3726599"
   },
   {
-   "code": "N3",
+   "code": "N90",
+   "orig_code": "N3",
    "name": "WMFM-OOD",
    "kind": "native",
    "date": "2026-09-01",
@@ -3731,7 +3855,8 @@
    "url": "https://doi.org/10.1109/vtc2026-fall68024.2026.11758459"
   },
   {
-   "code": "P10",
+   "code": "P80",
+   "orig_code": "P10",
    "name": "LLM（CSI预测）",
    "kind": "adapted",
    "date": "2026-09-01",
@@ -3757,7 +3882,8 @@
    "url": "https://doi.org/10.1109/etfa68377.2026.11724716"
   },
   {
-   "code": "P50",
+   "code": "P81",
+   "orig_code": "P50",
    "name": "LVM4CF",
    "kind": "adapted",
    "date": "2026-09-08",
@@ -3783,7 +3909,8 @@
    "url": "https://doi.org/10.1109/tcomm.2026.3731789"
   },
   {
-   "code": "P3",
+   "code": "P82",
+   "orig_code": "P3",
    "name": "CoFi-CLM",
    "kind": "adapted",
    "date": "2026-09-14",
@@ -3809,7 +3936,8 @@
    "url": "https://arxiv.org/abs/2609.15865"
   },
   {
-   "code": "N27",
+   "code": "N92",
+   "orig_code": "N27",
    "name": "TokenCom",
    "kind": "native",
    "date": "2026-09-23",
@@ -3842,7 +3970,8 @@
    "url": "https://doi.org/10.1007/s11432-026-5166-3"
   },
   {
-   "code": "P33",
+   "code": "P83",
+   "orig_code": "P33",
    "name": "LPC-FT",
    "kind": "adapted",
    "date": "2026-09-23",
@@ -3868,7 +3997,8 @@
    "url": "https://doi.org/10.1038/s44459-026-00082-7"
   },
   {
-   "code": "P2",
+   "code": "P84",
+   "orig_code": "P2",
    "name": "LLMBP-Lite",
    "kind": "adapted",
    "date": "2026-09-28",
@@ -3894,7 +4024,8 @@
    "url": "https://arxiv.org/abs/2609.35459"
   },
   {
-   "code": "P64",
+   "code": "P85",
+   "orig_code": "P64",
    "name": "ChannelLM",
    "kind": "adapted",
    "date": "2026-10-01",
@@ -3920,7 +4051,8 @@
    "url": "https://doi.org/10.1038/s44459-026-00088-1"
   },
   {
-   "code": "P41",
+   "code": "P86",
+   "orig_code": "P41",
    "name": "PLM-CSI",
    "kind": "adapted",
    "date": "2026-10-02",
@@ -3946,7 +4078,8 @@
    "url": "https://doi.org/10.1109/tmc.2026.3740321"
   },
   {
-   "code": "N11",
+   "code": "N94",
+   "orig_code": "N11",
    "name": "CMLP",
    "kind": "native",
    "date": "2026-10-06",
@@ -3979,7 +4112,8 @@
    "url": "https://doi.org/10.1016/j.eng.2026.09.010"
   },
   {
-   "code": "N31",
+   "code": "N95",
+   "orig_code": "N31",
    "name": "FPM",
    "kind": "native",
    "date": "2026-10-07",
@@ -4012,7 +4146,8 @@
    "url": "https://doi.org/10.1109/tccn.2026.3739531"
   },
   {
-   "code": "P1",
+   "code": "P87",
+   "orig_code": "P1",
    "name": "UniSF-LLM",
    "kind": "adapted",
    "date": "2026-10-16",
@@ -4038,7 +4173,8 @@
    "url": "https://doi.org/10.1109/tvt.2026.3744359"
   },
   {
-   "code": "N55",
+   "code": "N99",
+   "orig_code": "N55",
    "name": "ReQuestNet",
    "kind": "native",
    "date": "2026-10-19",
@@ -4071,7 +4207,8 @@
    "url": "https://doi.org/10.1109/tmlcn.2026.3744637"
   },
   {
-   "code": "P8",
+   "code": "P88",
+   "orig_code": "P8",
    "name": "LLM-AUG",
    "kind": "adapted",
    "date": "2026-10-27",
@@ -4097,7 +4234,8 @@
    "url": "https://doi.org/10.1109/tmlcn.2026.3748056"
   },
   {
-   "code": "N20",
+   "code": "N101",
+   "orig_code": "N20",
    "name": "AirFM-DDA",
    "kind": "native",
    "date": "2026-11-09",
@@ -4130,7 +4268,8 @@
    "url": "https://doi.org/10.1109/tnse.2026.3751509"
   },
   {
-   "code": "N12",
+   "code": "N102",
+   "orig_code": "N12",
    "name": "ConsisFormer",
    "kind": "native",
    "date": "2026-11-11",
@@ -4163,7 +4302,8 @@
    "url": "https://doi.org/10.1109/jstsp.2026.3753091"
   },
   {
-   "code": "N18",
+   "code": "N103",
+   "orig_code": "N18",
    "name": "AWF",
    "kind": "native",
    "date": "2026-11-12",
@@ -4196,7 +4336,8 @@
    "url": "https://doi.org/10.1109/jstsp.2026.3753083"
   },
   {
-   "code": "N77",
+   "code": "N98",
+   "orig_code": "N77",
    "name": "AWM",
    "kind": "native",
    "date": "2026-10-16",
@@ -4231,7 +4372,8 @@
    "zotero": "25KCMYYL"
   },
   {
-   "code": "N78",
+   "code": "N91",
+   "orig_code": "N78",
    "name": "A Graph Foundation Model for Large…",
    "kind": "native",
    "date": "2026-09-06",
@@ -4266,7 +4408,8 @@
    "zotero": "2CKWK95I"
   },
   {
-   "code": "N79",
+   "code": "N35",
+   "orig_code": "N79",
    "name": "WirelessGPT",
    "kind": "native",
    "date": "2026",
@@ -4301,7 +4444,8 @@
    "zotero": "36U4AJ59"
   },
   {
-   "code": "N80",
+   "code": "N86",
+   "orig_code": "N80",
    "name": "A JEPA-Based Field-Layer World Mod…",
    "kind": "native",
    "date": "2026-08-10",
@@ -4336,7 +4480,8 @@
    "zotero": "4UE39F4I"
   },
   {
-   "code": "N81",
+   "code": "N34",
+   "orig_code": "N81",
    "name": "Digital Twin-Based Channel Generat…",
    "kind": "native",
    "date": "2026",
@@ -4371,7 +4516,8 @@
    "zotero": "5N5QY73J"
   },
   {
-   "code": "N82",
+   "code": "N96",
+   "orig_code": "N82",
    "name": "LWM-TF",
    "kind": "native",
    "date": "2026-10-14",
@@ -4406,7 +4552,8 @@
    "zotero": "7A6WMQF9"
   },
   {
-   "code": "N83",
+   "code": "N105",
+   "orig_code": "N83",
    "name": "WiFo-D",
    "kind": "native",
    "date": "2026-11-19",
@@ -4442,6 +4589,7 @@
   },
   {
    "code": "N84",
+   "orig_code": "N84",
    "name": "MultiPathFormer",
    "kind": "native",
    "date": "2026-08-05",
@@ -4476,7 +4624,8 @@
    "zotero": "8KKU9F3Y"
   },
   {
-   "code": "N85",
+   "code": "N61",
+   "orig_code": "N85",
    "name": "LWM-CDE",
    "kind": "native",
    "date": "2026-05-22",
@@ -4511,7 +4660,8 @@
    "zotero": "B5M6CIWC"
   },
   {
-   "code": "N86",
+   "code": "N09",
+   "orig_code": "N86",
    "name": "LWM",
    "kind": "native",
    "date": "2025-04-07",
@@ -4546,7 +4696,8 @@
    "zotero": "BHA6NNZL"
   },
   {
-   "code": "N87",
+   "code": "N88",
+   "orig_code": "N87",
    "name": "Channel2World",
    "kind": "native",
    "date": "2026-08-18",
@@ -4582,7 +4733,8 @@
    "zotero": "DWHETMBI"
   },
   {
-   "code": "N88",
+   "code": "N08",
+   "orig_code": "N88",
    "name": "WiFo",
    "kind": "native",
    "date": "2025-03-19",
@@ -4617,7 +4769,8 @@
    "zotero": "G8IVJUNZ"
   },
   {
-   "code": "N89",
+   "code": "N54",
+   "orig_code": "N89",
    "name": "FARM",
    "kind": "native",
    "date": "2026-04-19",
@@ -4652,7 +4805,8 @@
    "zotero": "HW3D2T9V"
   },
   {
-   "code": "N90",
+   "code": "N59",
+   "orig_code": "N90",
    "name": "PilotWiMAE",
    "kind": "native",
    "date": "2026-05-19",
@@ -4687,7 +4841,8 @@
    "zotero": "I2BGJM4B"
   },
   {
-   "code": "N91",
+   "code": "N97",
+   "orig_code": "N91",
    "name": "LWMa",
    "kind": "native",
    "date": "2026-10-16",
@@ -4722,7 +4877,8 @@
    "zotero": "K8E8DEPW"
   },
   {
-   "code": "N92",
+   "code": "N58",
+   "orig_code": "N92",
    "name": "SiFo",
    "kind": "native",
    "date": "2026-05-15",
@@ -4757,7 +4913,8 @@
    "zotero": "KPSKQMQX"
   },
   {
-   "code": "N93",
+   "code": "N47",
+   "orig_code": "N93",
    "name": "RF-GPT",
    "kind": "native",
    "date": "2026-02-16",
@@ -4793,7 +4950,8 @@
    "zotero": "MEKCRHDW"
   },
   {
-   "code": "N94",
+   "code": "N93",
+   "orig_code": "N94",
    "name": "WM4ISAC",
    "kind": "native",
    "date": "2026-10-06",
@@ -4828,7 +4986,8 @@
    "zotero": "MNJ6RUJA"
   },
   {
-   "code": "N95",
+   "code": "N100",
+   "orig_code": "N95",
    "name": "WiPo",
    "kind": "native",
    "date": "2026-11-00",
@@ -4864,7 +5023,8 @@
    "zotero": "MNTP5QEY"
   },
   {
-   "code": "N96",
+   "code": "N83",
+   "orig_code": "N96",
    "name": "Point2Radio",
    "kind": "native",
    "date": "2026-08-03",
@@ -4899,7 +5059,8 @@
    "zotero": "NPR7HKDS"
   },
   {
-   "code": "N97",
+   "code": "N02",
+   "orig_code": "N97",
    "name": "6G-Oriented CSI-Based Multi-Modal…",
    "kind": "native",
    "date": "2024-06-09",
@@ -4935,7 +5096,8 @@
    "zotero": "P75QRZDY"
   },
   {
-   "code": "N98",
+   "code": "N33",
+   "orig_code": "N98",
    "name": "Explainable Cross-Modal Foundation…",
    "kind": "native",
    "date": "2026",
@@ -4970,7 +5132,8 @@
    "zotero": "QFPQL4WA"
   },
   {
-   "code": "N99",
+   "code": "N12",
+   "orig_code": "N99",
    "name": "LWLM",
    "kind": "native",
    "date": "2025-05-15",
@@ -5005,7 +5168,8 @@
    "zotero": "RQHQ3DER"
   },
   {
-   "code": "N100",
+   "code": "N55",
+   "orig_code": "N100",
    "name": "WiFo-MiSAC",
    "kind": "native",
    "date": "2026-04-20",
@@ -5040,7 +5204,8 @@
    "zotero": "SVRFLHL3"
   },
   {
-   "code": "N101",
+   "code": "N04",
+   "orig_code": "N101",
    "name": "ChannelGPT",
    "kind": "native",
    "date": "2024-10-17",
@@ -5075,7 +5240,8 @@
    "zotero": "UIN3N897"
   },
   {
-   "code": "N102",
+   "code": "N11",
+   "orig_code": "N102",
    "name": "A Multi-Task Foundation Model for…",
    "kind": "native",
    "date": "2025-05-14",
@@ -5110,7 +5276,8 @@
    "zotero": "VICXSMTT"
   },
   {
-   "code": "N103",
+   "code": "N85",
+   "orig_code": "N103",
    "name": "WiFo-INR",
    "kind": "native",
    "date": "2026-08-08",
@@ -5147,6 +5314,7 @@
   },
   {
    "code": "N104",
+   "orig_code": "N104",
    "name": "WiFo-R",
    "kind": "native",
    "date": "2026-11-14",
@@ -5181,7 +5349,8 @@
    "zotero": "XGBLUK6J"
   },
   {
-   "code": "N105",
+   "code": "N32",
+   "orig_code": "N105",
    "name": "SoM",
    "kind": "native",
    "date": "2026",
@@ -5216,7 +5385,8 @@
    "zotero": "93JFZTVG"
   },
   {
-   "code": "P65",
+   "code": "P64",
+   "orig_code": "P65",
    "name": "Structure-Aware Multimodal LLM Fra…",
    "kind": "adapted",
    "date": "2026-03-17",
@@ -5254,7 +5424,8 @@
    "category": "多模态模型"
   },
   {
-   "code": "P66",
+   "code": "P05",
+   "orig_code": "P66",
    "name": "LLM Agents as 6G Orchestrator",
    "kind": "adapted",
    "date": "2024-09-21",
@@ -5292,7 +5463,8 @@
    "category": "大模型智能体"
   },
   {
-   "code": "P67",
+   "code": "P09",
+   "orig_code": "P67",
    "name": "Large Model at Edge",
    "kind": "adapted",
    "date": "2025",
@@ -5330,7 +5502,8 @@
    "category": "语言模型"
   },
   {
-   "code": "P68",
+   "code": "P02",
+   "orig_code": "P68",
    "name": "WirelessLLM",
    "kind": "adapted",
    "date": "2024-06-00",
@@ -5368,7 +5541,8 @@
    "category": "多模态模型"
   },
   {
-   "code": "P69",
+   "code": "P01",
+   "orig_code": "P69",
    "name": "Mixture of Experts for Intelligent",
    "kind": "adapted",
    "date": "2024-05-00",
@@ -5406,7 +5580,8 @@
    "category": "语言模型"
   },
   {
-   "code": "P70",
+   "code": "P08",
+   "orig_code": "P70",
    "name": "LLM-Empowered Near-Field Communica…",
    "kind": "adapted",
    "date": "2025",
@@ -5444,7 +5619,8 @@
    "category": "语言模型"
   },
   {
-   "code": "P71",
+   "code": "P25",
+   "orig_code": "P71",
    "name": "AI2MMUM",
    "kind": "adapted",
    "date": "2025-08-00",
@@ -5482,7 +5658,8 @@
    "category": "多模态模型"
   },
   {
-   "code": "P72",
+   "code": "P68",
+   "orig_code": "P72",
    "name": "Multimodal Large Language Model En…",
    "kind": "adapted",
    "date": "2026-04-10",
@@ -5520,7 +5697,8 @@
    "category": "多模态模型"
   },
   {
-   "code": "P73",
+   "code": "P17",
+   "orig_code": "P73",
    "name": "Towards Agentic AI Networking in 6",
    "kind": "adapted",
    "date": "2025-05-11",
@@ -5558,7 +5736,8 @@
    "category": "大模型智能体"
   },
   {
-   "code": "P74",
+   "code": "P63",
+   "orig_code": "P74",
    "name": "Multi-Modal Intelligent Channel Mo",
    "kind": "adapted",
    "date": "2026-03-11",
@@ -5596,7 +5775,8 @@
    "category": "多模态模型"
   },
   {
-   "code": "P75",
+   "code": "P70",
+   "orig_code": "P75",
    "name": "Graph-Enhanced LLM for SWAN-ISAC",
    "kind": "adapted",
    "date": "2026-04-11",
@@ -5634,7 +5814,8 @@
    "category": "语言模型"
   },
   {
-   "code": "P76",
+   "code": "P56",
+   "orig_code": "P76",
    "name": "Aerial Agentic AI",
    "kind": "adapted",
    "date": "2026",
@@ -5672,7 +5853,8 @@
    "category": "大模型智能体"
   },
   {
-   "code": "P77",
+   "code": "P18",
+   "orig_code": "P77",
    "name": "Multi-Modal Large Models Based Bea",
    "kind": "adapted",
    "date": "2025-06-06",
@@ -5710,7 +5892,8 @@
    "category": "多模态模型"
   },
   {
-   "code": "P78",
+   "code": "P07",
+   "orig_code": "P78",
    "name": "Physics-Guided Language Model via…",
    "kind": "adapted",
    "date": "2025",
@@ -5748,7 +5931,8 @@
    "category": "多模态模型"
   },
   {
-   "code": "P79",
+   "code": "P06",
+   "orig_code": "P79",
    "name": "Foundation Model-Aided Channel-Ada…",
    "kind": "adapted",
    "date": "2025",
@@ -5786,7 +5970,8 @@
    "category": "语言模型"
   },
   {
-   "code": "P80",
+   "code": "P65",
+   "orig_code": "P80",
    "name": "BeamAgent",
    "kind": "adapted",
    "date": "2026-03-19",
@@ -5824,7 +6009,8 @@
    "category": "大模型智能体"
   },
   {
-   "code": "P81",
+   "code": "P14",
+   "orig_code": "P81",
    "name": "Large Language Model Based Multi-O…",
    "kind": "adapted",
    "date": "2025-04-00",
@@ -5862,7 +6048,8 @@
    "category": "语言模型"
   },
   {
-   "code": "P82",
+   "code": "P69",
+   "orig_code": "P82",
    "name": "LLM-enabled Antenna Partitioning a…",
    "kind": "adapted",
    "date": "2026-04-11",
@@ -5900,7 +6087,8 @@
    "category": "语言模型"
   },
   {
-   "code": "P83",
+   "code": "P12",
+   "orig_code": "P83",
    "name": "CSI-GPT",
    "kind": "adapted",
    "date": "2025-03-00",
@@ -5938,7 +6126,8 @@
    "category": "语言模型"
   },
   {
-   "code": "P84",
+   "code": "P66",
+   "orig_code": "P84",
    "name": "MERLIN",
    "kind": "adapted",
    "date": "2026-03-24",
@@ -5976,7 +6165,8 @@
    "category": "多模态模型"
   },
   {
-   "code": "P85",
+   "code": "P55",
+   "orig_code": "P85",
    "name": "MaLAM4Com",
    "kind": "adapted",
    "date": "2026",
@@ -6014,7 +6204,8 @@
    "category": "大模型智能体"
   },
   {
-   "code": "P86",
+   "code": "P04",
+   "orig_code": "P86",
    "name": "LLM-Empowered Resource Allocation…",
    "kind": "adapted",
    "date": "2024-08-06",
@@ -6052,7 +6243,8 @@
    "category": "语言模型"
   },
   {
-   "code": "P87",
+   "code": "P15",
+   "orig_code": "P87",
    "name": "LLM-OptiRA",
    "kind": "adapted",
    "date": "2025-05-04",
@@ -6090,7 +6282,8 @@
    "category": "语言模型"
   },
   {
-   "code": "P88",
+   "code": "P22",
+   "orig_code": "P88",
    "name": "Large AI model for delay-Doppler d…",
    "kind": "adapted",
    "date": "2025-07-00",
@@ -6437,7 +6630,7 @@
   },
   {
    "item": "排序",
-   "desc": "默认从新到旧排列。来源精确到月或年时显示年月或年份，并以该月或该年的首日作为 Excel 排序值。相同排序值按日期精度、类别与原编号排列。"
+   "desc": "表格按发表时间从旧到新排列，与编号顺序一致；网页默认从新到旧。来源精确到月或年时显示年月或年份，并以该月或该年的首日作为排序值；同一排序值沿用原表次序。"
   },
   {
    "item": "第一作者单位",
@@ -6445,7 +6638,7 @@
   },
   {
    "item": "原文编号",
-   "desc": "N1–N76 对应原生无线大模型，P1–P64 对应预训练大模型适配。编号沿用原始编号体系，按时间排序后可继续按原编号对照。"
+   "desc": "N01–N105 对应原生无线大模型，P01–P88 对应预训练大模型适配。两组各自独立编号，按发表时间从旧到新编排，最早的一条为 01；原始编号见数据文件的 orig_code 字段，便于与既有表格、报告 PDF 对照。"
   },
   {
    "item": "含帧结构先验的 PE",
