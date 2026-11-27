@@ -77,7 +77,7 @@ def main():
     het_yes = sum(1 for m in native if m["hetero"] == "yes")
     het_no = sum(1 for m in native if m["hetero"] == "no")
     het_na = len(native) - het_yes - het_no
-    # 参数量口径：只算公开可核验的，补录条目一并计入（与 tools/plot_figs.py 图 1 同源）
+    # 参数量口径：只算公开可核验的，后期补充条目一并计入（与 tools/plot_figs.py 图 1 同源）
     p_nat = sorted(m["params_M"] for m in native if m["params_M"])
     p_adp = sorted(m["params_M"] for m in adapted if m["params_M"])
     MED_NATIVE, MED_ADAPTED = round(median(p_nat), 1), round(median(p_adp), 1)
@@ -244,7 +244,7 @@ def main():
       "两组各自独立编号。编号按**发表时间从旧到新**编排，最早的一条为 001，统一三位补零（N001、P001…）；"
       "时间只精确到月或年时按该月/该年首日排序，同一排序值沿用原表次序。"
       "原始编号保留在数据文件的 `orig_code` 字段，便于与既有表格、报告 PDF 交叉对照。")
-    A(f"- **补录条目**：其中 {n_sup} 条由维护者补充收录，题录信息（标题、作者、出处、时间、链接）可直接核验；"
+    A(f"- **后期补充条目**：其中 {n_sup} 条由维护者补充收录，题录信息（标题、作者、出处、时间、链接）可直接核验；"
       f"这 {n_ver} 条已逐一对照论文全文，输入表征、注意力骨架、下游任务、参数量与训练数据均以原文摘要、表格与实验章节为准。"
       "原文确实未披露的项仍以「—」表示，不做推算；已披露的参数量按原值计入规模统计与图表。")
     A("- **单位**：参数量统一换算为 **M（百万）**，原表以 B 注明的条目已按 1 B = 1000 M 换算"
