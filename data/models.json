@@ -84,7 +84,7 @@
    "zotero": "P75QRZDY",
    "params_note": "ViT 主干 42.6 M；下游 MLP 适配头约 0.5 M",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N003",
@@ -259,7 +259,7 @@
    "zotero": "G8IVJUNZ",
    "params_note": "WiFo-Large 86.1 M；同系列 Tiny 0.3 / Little 1.4 / Small 5.5 / Base 21.6 M",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N008",
@@ -331,7 +331,7 @@
    "supplement": true,
    "zotero": "VICXSMTT",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N010",
@@ -370,7 +370,7 @@
    "zotero": "RQHQ3DER",
    "params_note": "LWLM 编码器 5.27 M；定位解码器 0.07 M",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N011",
@@ -990,7 +990,7 @@
    "zotero": "36U4AJ59",
    "params_note": "骨干 79.5 M ＋ 下游适配 2.1 M（表 III）；正文概述称 80 M",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对"
   },
   {
    "code": "N029",
@@ -1097,7 +1097,7 @@
    "supplement": true,
    "zotero": "93JFZTVG",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N032",
@@ -1136,7 +1136,7 @@
    "zotero": "QFPQL4WA",
    "params_note": "17 M 可训练 ＋ 109 M 冻结（仅微调最后两层 Transformer）",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N033",
@@ -1175,7 +1175,7 @@
    "zotero": "5N5QY73J",
    "params_note": "基础模型 44.19 M，另有多时融合模块 10.25 M；规模档 14.78–52.60 M",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N034",
@@ -1589,7 +1589,7 @@
    "zotero": "MEKCRHDW",
    "params_note": "RF-GPT-7B（Qwen2.5-VL 微调），另有 3B 版本",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N046",
@@ -1832,7 +1832,7 @@
    "supplement": true,
    "zotero": "HW3D2T9V",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位",
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位",
    "params_note": "FARM-base 63.93 M（表 6）；另设 FARM-large"
   },
   {
@@ -1872,7 +1872,7 @@
    "zotero": "SVRFLHL3",
    "params_note": "总参数 27.72 M，按模态激活 13.05–17.23 M（表 XI）",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N054",
@@ -1978,7 +1978,7 @@
    "supplement": true,
    "zotero": "KPSKQMQX",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N057",
@@ -2016,7 +2016,7 @@
    "supplement": true,
    "zotero": "I2BGJM4B",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位",
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位",
    "params_note": "编码器 1,594,658 参数（表 III/IV）"
   },
   {
@@ -2089,7 +2089,7 @@
    "supplement": true,
    "zotero": "B5M6CIWC",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N060",
@@ -2846,7 +2846,7 @@
    "supplement": true,
    "zotero": "NPR7HKDS",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N082",
@@ -2885,7 +2885,7 @@
    "zotero": "8KKU9F3Y",
    "params_note": "含环境 RAG 的完整模型 35.5 M；不加 RAG 为 35.26 M",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N083",
@@ -2924,7 +2924,7 @@
    "supplement": true,
    "zotero": "WXWFNCYD",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N084",
@@ -2962,7 +2962,7 @@
    "supplement": true,
    "zotero": "4UE39F4I",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N085",
@@ -3036,7 +3036,7 @@
    "zotero": "DWHETMBI",
    "params_note": "环境编码器约 9.2 M；下游微调模型约 1.8 M",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N087",
@@ -3144,7 +3144,7 @@
    "zotero": "2CKWK95I",
    "params_note": "GFM 2.19 M；不含 MPNN 2.03 M、不含图 Transformer 0.11 M",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N090",
@@ -3216,7 +3216,7 @@
    "supplement": true,
    "zotero": "MNJ6RUJA",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N092",
@@ -3323,7 +3323,7 @@
    "zotero": "7A6WMQF9",
    "params_note": "编码器 8.46 M ＋ 解码器 1.12 M",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N095",
@@ -3361,7 +3361,7 @@
    "supplement": true,
    "zotero": "K8E8DEPW",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对；该预印本首页未列单位，单位据同组已发表论文的作者标注核定",
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对；该预印本首页未列单位，单位据同组已发表论文的作者标注核定",
    "params_note": "分布式部署：UE 侧 0.77 M ＋ BS 侧 0.33 M（表 VI，随任务略变）"
   },
   {
@@ -3401,7 +3401,7 @@
    "zotero": "25KCMYYL",
    "params_note": "默认配置 6.38 M；对比的 15 个 ResMLP 基线合计 32.1 M",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N097",
@@ -3475,7 +3475,7 @@
    "zotero": "MNTP5QEY",
    "params_note": "统一基座；新任务适配仅需新增约 1–2 M 参数",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N099",
@@ -3616,7 +3616,7 @@
    "zotero": "XGBLUK6J",
    "params_note": "共享循环结构 26.40 M；非循环堆叠为 87.85 M（表 V）",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "N103",
@@ -3655,7 +3655,7 @@
    "zotero": "88GQ7DY7",
    "params_note": "Large 变体 15.999 M；五档变体 0.263–15.999 M",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P001",
@@ -3696,7 +3696,7 @@
    "backbone": "—",
    "category": "语言模型",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P002",
@@ -3737,7 +3737,7 @@
    "backbone": "—",
    "category": "多模态模型",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P003",
@@ -3805,7 +3805,7 @@
    "backbone": "—",
    "category": "语言模型",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P005",
@@ -3847,7 +3847,7 @@
    "category": "大模型智能体",
    "params_note": "LLaMA2-13B 与 70B 两版；持续训练阶段可训练参数约 3.5 B",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P006",
@@ -3888,7 +3888,7 @@
    "backbone": "—",
    "category": "语言模型",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P007",
@@ -3930,7 +3930,7 @@
    "category": "多模态模型",
    "params_note": "全模型 67.77 M，LoRA 可训练参数 0.89 M（表 V）",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P008",
@@ -3971,7 +3971,7 @@
    "backbone": "GPT-2 系列",
    "category": "语言模型",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P009",
@@ -4012,7 +4012,7 @@
    "backbone": "—",
    "category": "语言模型",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P010",
@@ -4108,7 +4108,7 @@
    "category": "语言模型",
    "params_note": "Swin Transformer 总参数 32.6 M，冻结后微调 3.62 M",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P013",
@@ -4176,7 +4176,7 @@
    "backbone": "—",
    "category": "语言模型",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P015",
@@ -4217,7 +4217,7 @@
    "backbone": "—",
    "category": "语言模型",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P016",
@@ -4285,7 +4285,7 @@
    "backbone": "—",
    "category": "大模型智能体",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P018",
@@ -4327,7 +4327,7 @@
    "category": "多模态模型",
    "params_note": "DeepSeek Janus-Pro-1B（1 B），图像编码器 LoRA 微调",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P019",
@@ -4449,7 +4449,7 @@
    "backbone": "—",
    "category": "语言模型",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P023",
@@ -4545,7 +4545,7 @@
    "category": "多模态模型",
    "params_note": "电信域重训的 LLaMA2-7B ＋ 8.4 M LoRA；EPNN 7.5 M、CFENN 7.1 M",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P026",
@@ -5342,7 +5342,7 @@
    "backbone": "—",
    "category": "大模型智能体",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P055",
@@ -5384,7 +5384,7 @@
    "category": "大模型智能体",
    "params_note": "地面端 7B 级 SLM，UAV 端 TinyLlama-1.1B（1.1 B）",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P056",
@@ -5587,7 +5587,7 @@
    "backbone": "—",
    "category": "多模态模型",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P063",
@@ -5628,7 +5628,7 @@
    "backbone": "—",
    "category": "多模态模型",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P064",
@@ -5669,7 +5669,7 @@
    "backbone": "—",
    "category": "大模型智能体",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P065",
@@ -5711,7 +5711,7 @@
    "category": "多模态模型",
    "params_note": "Qwen3-4B-Instruct 为语言主干，前置 EMind 信号编码器",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P066",
@@ -5780,7 +5780,7 @@
    "category": "多模态模型",
    "params_note": "DeepSeek-R1-7B 为主干，配 ViLT 视觉编码器",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P068",
@@ -5822,7 +5822,7 @@
    "category": "语言模型",
    "params_note": "GPT-2 骨干冻结 + LoRA，可训练参数 4.9–9.8 万；全量重训需 600 万以上",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P069",
@@ -5863,7 +5863,7 @@
    "backbone": "—",
    "category": "语言模型",
    "verified": "full-text",
-   "verified_note": "2026-11-27 依据本地 Zotero 全文 PDF 核对，含第一作者单位"
+   "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
    "code": "P070",
@@ -6693,7 +6693,7 @@
   },
   {
    "item": "补录条目",
-   "desc": "51 条于 2026-11-27 由维护者的 Zotero 群组库补入：题录信息（标题、作者、出处、时间、DOI/arXiv 链接）取自文献数据库，可直接核验；输入表征、注意力骨架、参数量、下游任务、训练数据与第一作者单位均已对照论文全文逐项核校。原文确实未披露的项以「—」表示，不做推算；已披露的参数量按原值计入规模统计与图表。这些条目在卡片与矩阵中标「补录·已核」。"
+   "desc": "51 条于 2026-11-27 由维护者补充收录：题录信息（标题、作者、出处、时间、DOI/arXiv 链接）取自文献数据库，可直接核验；输入表征、注意力骨架、参数量、下游任务、训练数据与第一作者单位均已对照论文全文逐项核校。原文确实未披露的项以「—」表示，不做推算；已披露的参数量按原值计入规模统计与图表。这些条目在卡片与矩阵中标「补录·已核」。"
   }
  ]
 }
