@@ -11,12 +11,40 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "data" / "models.json"
+I18N_DIR = ROOT / "data" / "i18n"
 OUT_JS = ROOT / "assets" / "data.js"
 OUT_MD = ROOT / "README.md"
 
 REPO = "SJTU-WirelessAI-Lab/Communication-Foundation-Models"
 
 HET_LABEL = {"yes": "✓", "no": "×", "na": "—"}
+
+# 中英对照：字段 → 所在文件（terms.json 内按子键取）
+FIELD_FILES = {
+    "name": ("terms.json", "name"),
+    "org": ("org.json", None),
+    "country_label": ("terms.json", "country"),
+    "input": ("terms.json", "input"),
+    "attn": ("terms.json", "attn"),
+    "attn_family": ("terms.json", "attn_family"),
+    "pe": ("terms.json", "pe"),
+    "category": ("terms.json", "category"),
+    "base_family": ("terms.json", "base_family"),
+    "backbone": ("terms.json", "backbone"),
+    "params_note": ("terms.json", "params_note"),
+    "params_M_text": ("terms.json", "params_text"),
+    "tasks": ("tasks.json", None),
+    "dataset": ("dataset.json", None),
+    "data_size": ("data_size.json", None),
+}
+
+# 缩写释义：去掉中文括注后仍需人工给出的少数条目
+ABBR_OVERRIDE = {
+    "Wi-Fi": "IEEE 802.11 wireless local area network",
+    "MIMO-OFDM": "Combination of MIMO and orthogonal frequency-division multiplexing",
+    "CVX": "Convex optimization modeling and solver toolbox (used here to generate optimization labels)",
+    "U-Net": "U-shaped encoder–decoder network",
+}
 
 
 def cell(s):
@@ -26,13 +54,49 @@ def cell(s):
     return s if s else "—"
 
 
-def write_js(data):
+def write_js(data, i18n):
     body = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+    i18n_body = json.dumps(i18n, ensure_ascii=False, separators=(",", ":"))
     OUT_JS.write_text(
-        "/* 由 tools/build_site.py 从 data/models.json 生成，请勿手工编辑 */\n"
-        f"window.CFM_DATA = {body};\n",
+        "/* 由 tools/build_site.py 从 data/models.json 与 data/i18n/*.json 生成，请勿手工编辑 */\n"
+        f"window.CFM_DATA = {body};\n"
+        f"window.CFM_I18N = {i18n_body};\n",
         encoding="utf-8",
     )
+
+
+def abbr_en(desc, abbr):
+    """由「English（中文释义）」取英文全称。"""
+    if abbr in ABBR_OVERRIDE:
+        return ABBR_OVERRIDE[abbr]
+    s = re.sub(r"（[^）]*）", "", desc or "").strip()
+    s = s.replace("／", " / ")
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def load_i18n(data):
+    """载入中英对照表，并校验每个出现过的取值都有译文。"""
+    cache = {}
+
+    def load(name):
+        if name not in cache:
+            cache[name] = json.loads((I18N_DIR / name).read_text(encoding="utf-8"))
+        return cache[name]
+
+    fields, missing = {}, []
+    for field, (fname, sub) in FIELD_FILES.items():
+        table = load(fname)
+        table = table[sub] if sub else table
+        fields[field] = table
+        for value in {m[field] for m in data["models"] if m.get(field)}:
+            # 纯 ASCII 数值 / 拉丁文本本身即为两语通用，无需对照
+            if re.search(r"[\u4e00-\u9fff]", str(value)) and value not in table:
+                missing.append(f"  {field}: {value}")
+    if missing:
+        raise SystemExit("缺少英文对照（请在 data/i18n/ 中补齐）：\n" + "\n".join(missing))
+
+    abbr = {a["abbr"]: abbr_en(a["desc"], a["abbr"]) for a in data["abbreviations"]}
+    return {"fields": fields, "abbr": abbr, "tags": load("terms.json")["tags"]}
 
 
 def table(head, rows):
@@ -54,7 +118,7 @@ def by_code(m):
 
 def main():
     data = json.loads(SRC.read_text(encoding="utf-8"))
-    write_js(data)
+    write_js(data, load_i18n(data))
 
     meta = data["meta"]
     models = data["models"]
@@ -102,7 +166,7 @@ def main():
     A("输入表征、注意力架构、位置编码、训练数据与规模、参数量、下游任务**，并附完整文献出处。")
     A("")
     A(f"> 🌐 **在线浏览**：[sjtu-wirelessai-lab.github.io/Communication-Foundation-Models](https://sjtu-wirelessai-lab.github.io/Communication-Foundation-Models/)"
-      "（可搜索、可筛选、含技术路线对比矩阵）")
+      "（可搜索、可筛选、含技术路线对比矩阵；右上角可切换中文 / English）")
     A(f"> 📦 **结构化数据**：[data/models.json]"
       f"(https://cdn.jsdelivr.net/gh/{REPO}@main/data/models.json)（jsDelivr CDN，返回 `application/json`，可直接 fetch）")
     A(f"> ⚖️ **许可**：数据与文档 [CC BY 4.0](LICENSE)，站点代码 [MIT](LICENSE-CODE)——转载或再分发请保留署名")
@@ -283,7 +347,7 @@ def main():
     A("")
     A("| 范围 | 文件 | 许可 |")
     A("|---|---|---|")
-    A("| 数据与文档 | `data/models.json`、`assets/data.js`、`README.md` 及文内各表 | "
+    A("| 数据与文档 | `data/models.json`、`data/i18n/*.json`、`assets/data.js`、`README.md` 及文内各表 | "
       "[CC BY 4.0](LICENSE) |")
     A("| 站点代码 | `index.html`、`assets/app.js`、`assets/style.css`、`tools/*.py` | "
       "[MIT](LICENSE-CODE) |")

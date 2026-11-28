@@ -4,7 +4,7 @@
 **原生无线大模型**与**预训练大模型适配**两类工作，统一给出**发表时间、第一作者单位、
 输入表征、注意力架构、位置编码、训练数据与规模、参数量、下游任务**，并附完整文献出处。
 
-> 🌐 **在线浏览**：[sjtu-wirelessai-lab.github.io/Communication-Foundation-Models](https://sjtu-wirelessai-lab.github.io/Communication-Foundation-Models/)（可搜索、可筛选、含技术路线对比矩阵）
+> 🌐 **在线浏览**：[sjtu-wirelessai-lab.github.io/Communication-Foundation-Models](https://sjtu-wirelessai-lab.github.io/Communication-Foundation-Models/)（可搜索、可筛选、含技术路线对比矩阵；右上角可切换中文 / English）
 > 📦 **结构化数据**：[data/models.json](https://cdn.jsdelivr.net/gh/SJTU-WirelessAI-Lab/Communication-Foundation-Models@main/data/models.json)（jsDelivr CDN，返回 `application/json`，可直接 fetch）
 > ⚖️ **许可**：数据与文档 [CC BY 4.0](LICENSE)，站点代码 [MIT](LICENSE-CODE)——转载或再分发请保留署名
 
@@ -508,7 +508,7 @@ python tools/build_site.py            # data/models.json → assets/data.js + RE
 
 | 范围 | 文件 | 许可 |
 |---|---|---|
-| 数据与文档 | `data/models.json`、`assets/data.js`、`README.md` 及文内各表 | [CC BY 4.0](LICENSE) |
+| 数据与文档 | `data/models.json`、`data/i18n/*.json`、`assets/data.js`、`README.md` 及文内各表 | [CC BY 4.0](LICENSE) |
 | 站点代码 | `index.html`、`assets/app.js`、`assets/style.css`、`tools/*.py` | [MIT](LICENSE-CODE) |
 
 **CC BY 4.0** 允许复制、再分发、改编，并可用于商业目的，条件是**署名**（给出作者、来源链接与许可链接）并**注明是否作出修改**。建议署名格式：

@@ -569,3 +569,34 @@ table.abbr td:last-child { color: var(--text-2); }
   .kv-row { grid-template-columns: 52px 1fr; }
 }
 
+/* ==========================================================================
+   中英切换（2026-11）
+   ========================================================================== */
+.lang-btn {
+  display: inline-flex; align-items: center; gap: 2px; padding: 3px;
+  border: 1px solid var(--border-strong); border-radius: 9px;
+  background: var(--surface); box-shadow: var(--shadow-sm);
+  cursor: pointer; margin-left: 8px; font-family: inherit;
+  transition: border-color .15s;
+}
+.lang-btn:hover { border-color: var(--accent); }
+.lang-btn .lang-opt {
+  font-size: 12px; font-weight: 650; color: var(--text-3); line-height: 1.2;
+  padding: 4px 9px; border-radius: 6px; letter-spacing: .01em;
+  transition: background .15s, color .15s;
+}
+.lang-btn .lang-opt.on { background: var(--accent-soft); color: var(--accent); }
+.lang-btn:hover .lang-opt:not(.on) { color: var(--text-2); }
+
+/* 英文文案更长：标签列加宽，标题收紧 */
+html[lang="en"] .kv-row { grid-template-columns: 96px 1fr; }
+html[lang="en"] .hero h1 { font-size: clamp(28px, 3.5vw, 42px); letter-spacing: -.015em; }
+html[lang="en"] .hero .lede { font-size: 16px; }
+html[lang="en"] .card-title h3 { letter-spacing: -.01em; }
+html[lang="en"] .finding h4 { font-size: 13px; }
+html[lang="en"] table.abbr td:first-child { width: 190px; }
+
+@media (max-width: 720px) {
+  .lang-btn { margin-left: auto; }
+  html[lang="en"] .kv-row { grid-template-columns: 86px 1fr; }
+}
