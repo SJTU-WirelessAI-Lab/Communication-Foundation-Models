@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>通信基座模型索引 | Communication Foundation Models</title>
-<meta name="description" content="面向无线接入网的通信基座模型索引：汇编 2024–2026 年 190 篇文献，涵盖原生无线大模型与预训练大模型适配，统一给出输入表征、注意力架构、位置编码、训练数据、参数量与下游任务。">
-<link rel="stylesheet" href="assets/style.css?v=20261129b">
+<title>无线通信基座模型索引 | Wireless Foundation Models</title>
+<meta name="description" content="面向无线接入网的基座模型索引：汇编 2024–2026 年 190 篇文献，涵盖原生无线大模型与预训练大模型适配，统一给出输入表征、注意力架构、位置编码、训练数据、参数量与下游任务。">
+<link rel="stylesheet" href="assets/style.css?v=20261129c">
 </head>
 <body>
 
@@ -15,8 +15,8 @@
     <a class="brand" href="#top">
       <span class="brand-mark">FM</span>
       <span class="brand-text">
-        <b data-i18n="brand.name">通信基座模型</b>
-        <span data-i18n="brand.sub">Communication Foundation Models</span>
+        <b data-i18n="brand.name">无线通信基座模型</b>
+        <span data-i18n="brand.sub">Wireless Foundation Models</span>
       </span>
     </a>
     <nav class="nav">
@@ -37,7 +37,7 @@
 <!-- ================= hero ================= -->
 <div class="hero" id="top">
   <div class="wrap">
-    <h1 data-i18n="hero.h1">无线接入网的<br><span class="grad">通信基座模型全景索引</span></h1>
+    <h1 data-i18n="hero.h1">无线通信基座模型<br><span class="grad">面向无线接入网的全景索引</span></h1>
     <p class="lede" data-i18n="hero.lede">
       系统汇编 <strong>2024 年以来</strong>公开发表的<strong>原生无线大模型</strong>与<strong>预训练大模型适配</strong>工作，
       统一给出<strong>发表时间、第一作者单位、输入表征、注意力架构、位置编码、训练数据与规模、参数量、下游任务</strong>，
@@ -248,7 +248,7 @@
         <p data-i18n="about.data.p">本站为静态站点，数据源为 <code>data/models.json</code>，渲染逻辑在 <code>assets/app.js</code>，中英字段对照表在 <code>data/i18n/</code>。原始 Excel 属工作组内部文稿，不随仓库分发，对外发布的是字段归一后的结构化数据。</p>
         <ul>
           <li data-i18n="about.data.li1"><code>python tools/build_data.py 源表.xlsx</code>：Excel → <code>data/models.json</code>（需自备原表）</li>
-          <li data-i18n="about.data.li2"><code>python tools/build_site.py</code>：JSON → <code>assets/data.js</code> + <code>README.md</code></li>
+          <li data-i18n="about.data.li2"><code>python tools/build_site.py</code>：JSON → <code>assets/data.js</code> + <code>README.md</code> + <code>README.en.md</code></li>
         </ul>
         <p data-i18n="about.data.repo">仓库：<a href="https://github.com/SJTU-WirelessAI-Lab/Communication-Foundation-Models" target="_blank" rel="noopener">SJTU-WirelessAI-Lab/Communication-Foundation-Models</a></p>
       </div>
@@ -266,7 +266,7 @@
 <!-- ================= footer ================= -->
 <footer class="site-footer">
   <div class="wrap">
-    <p>&copy; <span id="year-now">2026</span> <span data-i18n="footer.copy">通信基座模型索引 · 由 SJTU-WirelessAI-Lab 维护</span></p>
+    <p>&copy; <span id="year-now">2026</span> <span data-i18n="footer.copy">无线通信基座模型索引 · 由 SJTU-WirelessAI-Lab 维护</span></p>
     <div class="links">
       <a href="data/models.json" target="_blank" rel="noopener" data-i18n="footer.data">数据(JSON)</a>
       <a href="LICENSE" target="_blank" rel="noopener" data-i18n="footer.license">许可(CC BY 4.0)</a>
@@ -275,7 +275,7 @@
   </div>
 </footer>
 
-<script src="assets/data.js?v=20261129b"></script>
-<script src="assets/app.js?v=20261129b"></script>
+<script src="assets/data.js?v=20261129c"></script>
+<script src="assets/app.js?v=20261129c"></script>
 </body>
 </html>

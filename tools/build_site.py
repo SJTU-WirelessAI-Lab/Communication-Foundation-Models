@@ -173,7 +173,7 @@ def main():
     md = []
     A = md.append
 
-    A("# 通信基座模型索引 · Communication Foundation Models")
+    A("# 无线通信基座模型索引 · Wireless Foundation Models")
     A("")
     A("**中文** ｜ [English](README.en.md)")
     A("")
@@ -347,8 +347,8 @@ def main():
     A("")
     A("```bibtex")
     A("@misc{cfm2026index,")
-    A("  title  = {Communication Foundation Models: An Index of Native")
-    A("            Wireless Foundation Models and Adapted Large Models},")
+    A("  title  = {Wireless Foundation Models: An Index of Native")
+    A("            Models and Adapted Large Models},")
     A("  author = {Mo, Jianhua and {SJTU Wireless AI Lab}},")
     A("  year   = {2026},")
     A("  note   = {An index of native wireless foundation models")
@@ -371,8 +371,8 @@ def main():
     A("**CC BY 4.0** 允许复制、再分发、改编，并可用于商业目的，条件是**署名**"
       "（给出作者、来源链接与许可链接）并**注明是否作出修改**。建议署名格式：")
     A("")
-    A("> 数据来源：Jianhua Mo, SJTU Wireless AI Lab, *Communication Foundation Models: "
-      f"An Index of Native Wireless Foundation Models and Adapted Large Models* (2026), "
+    A("> 数据来源：Jianhua Mo, SJTU Wireless AI Lab, *Wireless Foundation Models: "
+      f"An Index of Native Models and Adapted Large Models* (2026), "
       f"https://github.com/{REPO} ，许可 CC BY 4.0。")
     A("")
     A("**MIT** 允许在保留版权声明与许可声明的前提下自由使用、修改与再分发站点代码。")
@@ -398,12 +398,12 @@ def main():
     en = []
     B = en.append
 
-    B("# Communication Foundation Models · An Index")
+    B("# Wireless Foundation Models · An Index")
     B("")
     B("[中文](README.md) ｜ **English**")
     B("")
     B("A systematic compilation of publicly released work on **artificial-intelligence foundation")
-    B("models for the radio access network (RAN)** since 2024, covering both **native wireless")
+    B("models for wireless access networks (RAN)** since 2024, covering both **native wireless")
     B("foundation models** and **adaptations of pre-trained large models**, with harmonised fields")
     B("for **publication date, first-author institution, input representation, attention")
     B("architecture, positional encoding, training data and scale, parameter count, and downstream")
@@ -603,8 +603,8 @@ def main():
     B("")
     B("```bibtex")
     B("@misc{cfm2026index,")
-    B("  title  = {Communication Foundation Models: An Index of Native")
-    B("            Wireless Foundation Models and Adapted Large Models},")
+    B("  title  = {Wireless Foundation Models: An Index of Native")
+    B("            Models and Adapted Large Models},")
     B("  author = {Mo, Jianhua and {SJTU Wireless AI Lab}},")
     B("  year   = {2026},")
     B("  note   = {An index of native wireless foundation models")
@@ -628,8 +628,8 @@ def main():
       "purposes, provided that you give **attribution** (author, source link, and license link) "
       "and **indicate whether changes were made**. Suggested form:")
     B("")
-    B("> Data source: Jianhua Mo, SJTU Wireless AI Lab, *Communication Foundation Models: "
-      f"An Index of Native Wireless Foundation Models and Adapted Large Models* (2026), "
+    B("> Data source: Jianhua Mo, SJTU Wireless AI Lab, *Wireless Foundation Models: "
+      f"An Index of Native Models and Adapted Large Models* (2026), "
       f"https://github.com/{REPO} , licensed under CC BY 4.0.")
     B("")
     B("**MIT** permits free use, modification, and redistribution of the site code provided the "

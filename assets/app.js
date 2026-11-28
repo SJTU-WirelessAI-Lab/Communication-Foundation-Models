@@ -1,4 +1,4 @@
-/* 通信基座模型索引 — 前端渲染（中 / 英双语）
+/* 无线通信基座模型索引 — 前端渲染（中 / 英双语）
    数据由 assets/data.js 提供（window.CFM_DATA 结构化数据、window.CFM_I18N 中英对照），
    本文件只负责渲染、语言切换与交互。 */
 (function () {
@@ -96,18 +96,18 @@
 
   // ---------------------------------------------------------------- 静态文案（英文；中文以页面原文为准）
   var EN = {
-    'meta.title': 'Communication Foundation Models | An Index for Wireless Access Networks',
-    'meta.desc': 'An index of communication foundation models for wireless access networks: 190 papers from 2024 to 2026 covering native wireless foundation models and adapted pre-trained large models, tabulating input representation, attention architecture, positional encoding, training data, parameter count and downstream tasks.',
+    'meta.title': 'Wireless Foundation Models | An Index for Radio Access Networks',
+    'meta.desc': 'An index of wireless foundation models for radio access networks: 190 papers from 2024 to 2026 covering native wireless foundation models and adapted pre-trained large models, tabulating input representation, attention architecture, positional encoding, training data, parameter count and downstream tasks.',
 
-    'brand.name': 'Communication Foundation Models',
-    'brand.sub': 'Wireless Access Networks',
+    'brand.name': 'Wireless Foundation Models',
+    'brand.sub': 'for Radio Access Networks',
     'nav.models': 'Models',
     'nav.matrix': 'Roadmap',
     'nav.stats': 'Scale &amp; growth',
     'nav.abbr': 'Abbreviations',
     'nav.about': 'About',
 
-    'hero.h1': 'Communication Foundation Models<br><span class="grad">for Wireless Access Networks</span>',
+    'hero.h1': 'Wireless Foundation Models<br><span class="grad">An Index for Radio Access Networks</span>',
     'hero.lede': 'A systematic index of <strong>native wireless foundation models</strong> and <strong>adapted pre-trained large models</strong> published since <strong>2024</strong>, tabulating <strong>publication date, first-author organization, input representation, attention backbone, positional encoding, training data and scale, parameter count and downstream tasks</strong>, with a <strong>link to the source paper</strong> for every record.',
     'hero.btn1': 'Browse models &#8595;',
     'hero.btn2': 'View the roadmap matrix',
@@ -180,7 +180,7 @@
     'about.data.h': 'Data and reproduction',
     'about.data.p': 'The site is static: the data source is <code>data/models.json</code>, the rendering logic lives in <code>assets/app.js</code>, and the Chinese–English field tables are in <code>data/i18n/</code>. The original Excel workbook is an internal document of the working group and is not distributed with this repository; what is published is the normalised structured data.',
     'about.data.li1': '<code>python tools/build_data.py source.xlsx</code>: Excel → <code>data/models.json</code> (source workbook required)',
-    'about.data.li2': '<code>python tools/build_site.py</code>: JSON → <code>assets/data.js</code> + <code>README.md</code>',
+    'about.data.li2': '<code>python tools/build_site.py</code>: JSON → <code>assets/data.js</code> + <code>README.md</code> + <code>README.en.md</code>',
     'about.data.repo': 'Repository: <a href="https://github.com/SJTU-WirelessAI-Lab/Communication-Foundation-Models" target="_blank" rel="noopener">SJTU-WirelessAI-Lab/Communication-Foundation-Models</a>',
     'about.cite.h': 'Citation and acknowledgements',
     'about.cite.p1': 'Entry details are taken from the papers themselves and from publisher records; publication date, first-author organization and venue can all be traced back to the paper page. The normalised data is released as <code>data/models.json</code>.',
@@ -188,7 +188,7 @@
     'about.cite.p3': 'Data and documentation are licensed under <a href="LICENSE" target="_blank" rel="noopener">CC BY 4.0</a> and may be freely copied, adapted and redistributed with attribution and an indication of changes; the site code is under <a href="LICENSE-CODE" target="_blank" rel="noopener">MIT</a>.',
     'about.cite.p4': '<a href="https://github.com/SJTU-WirelessAI-Lab/Communication-Foundation-Models/issues" target="_blank" rel="noopener">Open an issue &#8599;</a>',
 
-    'footer.copy': 'Communication Foundation Models Index · maintained by SJTU-WirelessAI-Lab',
+    'footer.copy': 'Wireless Foundation Models Index · maintained by SJTU-WirelessAI-Lab',
     'footer.data': 'Data (JSON)',
     'footer.license': 'License (CC BY 4.0)'
   };

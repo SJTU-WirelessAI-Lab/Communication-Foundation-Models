@@ -12,7 +12,7 @@ DST = ROOT / "assets" / "style.css"
 EXT = r'''
 
 /* ==========================================================================
-   Communication Foundation Models — 站点扩展
+   Wireless Foundation Models — 站点扩展
    ========================================================================== */
 
 html { scroll-padding-top: 76px; }

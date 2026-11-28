@@ -1,9 +1,9 @@
-# Communication Foundation Models · An Index
+# Wireless Foundation Models · An Index
 
 [中文](README.md) ｜ **English**
 
 A systematic compilation of publicly released work on **artificial-intelligence foundation
-models for the radio access network (RAN)** since 2024, covering both **native wireless
+models for wireless access networks (RAN)** since 2024, covering both **native wireless
 foundation models** and **adaptations of pre-trained large models**, with harmonised fields
 for **publication date, first-author institution, input representation, attention
 architecture, positional encoding, training data and scale, parameter count, and downstream
@@ -497,8 +497,8 @@ If this index is useful for your research or standardisation work, please cite:
 
 ```bibtex
 @misc{cfm2026index,
-  title  = {Communication Foundation Models: An Index of Native
-            Wireless Foundation Models and Adapted Large Models},
+  title  = {Wireless Foundation Models: An Index of Native
+            Models and Adapted Large Models},
   author = {Mo, Jianhua and {SJTU Wireless AI Lab}},
   year   = {2026},
   note   = {An index of native wireless foundation models
@@ -518,7 +518,7 @@ This repository uses a **split license** for data and code:
 
 **CC BY 4.0** permits copying, redistribution, and adaptation, including for commercial purposes, provided that you give **attribution** (author, source link, and license link) and **indicate whether changes were made**. Suggested form:
 
-> Data source: Jianhua Mo, SJTU Wireless AI Lab, *Communication Foundation Models: An Index of Native Wireless Foundation Models and Adapted Large Models* (2026), https://github.com/SJTU-WirelessAI-Lab/Communication-Foundation-Models , licensed under CC BY 4.0.
+> Data source: Jianhua Mo, SJTU Wireless AI Lab, *Wireless Foundation Models: An Index of Native Models and Adapted Large Models* (2026), https://github.com/SJTU-WirelessAI-Lab/Communication-Foundation-Models , licensed under CC BY 4.0.
 
 **MIT** permits free use, modification, and redistribution of the site code provided the copyright and license notices are retained.
 

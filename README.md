@@ -1,4 +1,4 @@
-# 通信基座模型索引 · Communication Foundation Models
+# 无线通信基座模型索引 · Wireless Foundation Models
 
 **中文** ｜ [English](README.en.md)
 
@@ -494,8 +494,8 @@ python tools/build_site.py            # data/models.json → assets/data.js + RE
 
 ```bibtex
 @misc{cfm2026index,
-  title  = {Communication Foundation Models: An Index of Native
-            Wireless Foundation Models and Adapted Large Models},
+  title  = {Wireless Foundation Models: An Index of Native
+            Models and Adapted Large Models},
   author = {Mo, Jianhua and {SJTU Wireless AI Lab}},
   year   = {2026},
   note   = {An index of native wireless foundation models
@@ -515,7 +515,7 @@ python tools/build_site.py            # data/models.json → assets/data.js + RE
 
 **CC BY 4.0** 允许复制、再分发、改编，并可用于商业目的，条件是**署名**（给出作者、来源链接与许可链接）并**注明是否作出修改**。建议署名格式：
 
-> 数据来源：Jianhua Mo, SJTU Wireless AI Lab, *Communication Foundation Models: An Index of Native Wireless Foundation Models and Adapted Large Models* (2026), https://github.com/SJTU-WirelessAI-Lab/Communication-Foundation-Models ，许可 CC BY 4.0。
+> 数据来源：Jianhua Mo, SJTU Wireless AI Lab, *Wireless Foundation Models: An Index of Native Models and Adapted Large Models* (2026), https://github.com/SJTU-WirelessAI-Lab/Communication-Foundation-Models ，许可 CC BY 4.0。
 
 **MIT** 允许在保留版权声明与许可声明的前提下自由使用、修改与再分发站点代码。
 

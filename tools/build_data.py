@@ -427,7 +427,7 @@ def main():
 
     payload = {
         "meta": {
-            "title": "通信基座模型索引",
+            "title": "无线通信基座模型索引",
             "subtitle": "Wireless Foundation Models",
             "total": len(models),
             "native": len(native),
