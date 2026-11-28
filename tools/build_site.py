@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""由 data/models.json 生成 assets/data.js 与 README.md。
+"""由 data/models.json 生成 assets/data.js、README.md 与 README.en.md。
 
 用法：python tools/build_site.py
 """
@@ -14,6 +14,7 @@ SRC = ROOT / "data" / "models.json"
 I18N_DIR = ROOT / "data" / "i18n"
 OUT_JS = ROOT / "assets" / "data.js"
 OUT_MD = ROOT / "README.md"
+OUT_MD_EN = ROOT / "README.en.md"
 
 REPO = "SJTU-WirelessAI-Lab/Communication-Foundation-Models"
 
@@ -56,7 +57,9 @@ def cell(s):
 
 def write_js(data, i18n):
     body = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
-    i18n_body = json.dumps(i18n, ensure_ascii=False, separators=(",", ":"))
+    # README 专用的表注译文不进前端，只带 fields / abbr / tags
+    i18n_body = json.dumps({k: i18n[k] for k in ("fields", "abbr", "tags")},
+                           ensure_ascii=False, separators=(",", ":"))
     OUT_JS.write_text(
         "/* 由 tools/build_site.py 从 data/models.json 与 data/i18n/*.json 生成，请勿手工编辑 */\n"
         f"window.CFM_DATA = {body};\n"
@@ -96,7 +99,17 @@ def load_i18n(data):
         raise SystemExit("缺少英文对照（请在 data/i18n/ 中补齐）：\n" + "\n".join(missing))
 
     abbr = {a["abbr"]: abbr_en(a["desc"], a["abbr"]) for a in data["abbreviations"]}
-    return {"fields": fields, "abbr": abbr, "tags": load("terms.json")["tags"]}
+
+    # README 的「表注」逐条给出英文（键为中文项目名，便于与 models.json 对齐）
+    notes_en = load("readme.json")["notes"]
+    for n in data["notes"]:
+        if n["item"] not in notes_en:
+            missing.append(f"  notes: {n['item']}")
+    if missing:
+        raise SystemExit("缺少英文对照（请在 data/i18n/ 中补齐）：\n" + "\n".join(missing))
+
+    return {"fields": fields, "abbr": abbr, "tags": load("terms.json")["tags"],
+            "notes": notes_en}
 
 
 def table(head, rows):
@@ -118,7 +131,8 @@ def by_code(m):
 
 def main():
     data = json.loads(SRC.read_text(encoding="utf-8"))
-    write_js(data, load_i18n(data))
+    i18n = load_i18n(data)
+    write_js(data, i18n)
 
     meta = data["meta"]
     models = data["models"]
@@ -160,6 +174,8 @@ def main():
     A = md.append
 
     A("# 通信基座模型索引 · Communication Foundation Models")
+    A("")
+    A("**中文** ｜ [English](README.en.md)")
     A("")
     A("面向**无线接入网（RAN）中的人工智能大模型**研究，系统汇编 2024 年以来公开发表的")
     A("**原生无线大模型**与**预训练大模型适配**两类工作，统一给出**发表时间、第一作者单位、")
@@ -318,8 +334,8 @@ def main():
     A("# 1.（可选）由原始 Excel 重新生成结构化数据，需自备原表")
     A("python tools/build_data.py 源表.xlsx   # 源表 → data/models.json")
     A("")
-    A("# 2. 由结构化数据重新生成前端数据与 README")
-    A("python tools/build_site.py            # data/models.json → assets/data.js + README.md")
+    A(f"# 2. 由结构化数据重新生成前端数据与中英文 README")
+    A("python tools/build_site.py            # data/models.json → assets/data.js + README.md + README.en.md")
     A("```")
     A("")
     A("新增或修订条目的最小改动路径：直接在 `data/models.json` 中编辑对应对象，"
@@ -347,7 +363,7 @@ def main():
     A("")
     A("| 范围 | 文件 | 许可 |")
     A("|---|---|---|")
-    A("| 数据与文档 | `data/models.json`、`data/i18n/*.json`、`assets/data.js`、`README.md` 及文内各表 | "
+    A("| 数据与文档 | `data/models.json`、`data/i18n/*.json`、`assets/data.js`、`README.md`、`README.en.md` 及文内各表 | "
       "[CC BY 4.0](LICENSE) |")
     A("| 站点代码 | `index.html`、`assets/app.js`、`assets/style.css`、`tools/*.py` | "
       "[MIT](LICENSE-CODE) |")
@@ -368,6 +384,267 @@ def main():
     A("---")
     A("")
     A(f"© 2026 SJTU-WirelessAI-Lab · 数据截至 {meta['last_month']}")
+
+    # ==================== 英文版 README.en.md ====================
+    F = i18n["fields"]
+
+    def tr(field, value):
+        """取英文字段值；无对照（纯数字、缩写等）时原样返回。"""
+        if value is None:
+            return "—"
+        table = F.get(field, {})
+        return table.get(value, value)
+
+    en = []
+    B = en.append
+
+    B("# Communication Foundation Models · An Index")
+    B("")
+    B("[中文](README.md) ｜ **English**")
+    B("")
+    B("A systematic compilation of publicly released work on **artificial-intelligence foundation")
+    B("models for the radio access network (RAN)** since 2024, covering both **native wireless")
+    B("foundation models** and **adaptations of pre-trained large models**, with harmonised fields")
+    B("for **publication date, first-author institution, input representation, attention")
+    B("architecture, positional encoding, training data and scale, parameter count, and downstream")
+    B("tasks**, together with full bibliographic sources.")
+    B("")
+    B("> 🌐 **Browse online**: [sjtu-wirelessai-lab.github.io/Communication-Foundation-Models]"
+      "(https://sjtu-wirelessai-lab.github.io/Communication-Foundation-Models/)"
+      " (searchable, filterable, with a technical-route comparison matrix; switch between 中文 / English at the top right)")
+    B("> 📦 **Structured data**: [data/models.json]"
+      f"(https://cdn.jsdelivr.net/gh/{REPO}@main/data/models.json)"
+      " (jsDelivr CDN, served as `application/json`, ready to fetch)")
+    B("> ⚖️ **License**: data and documentation [CC BY 4.0](LICENSE), site code [MIT](LICENSE-CODE)"
+      " — please retain attribution when reusing or redistributing")
+    B("")
+    B(f"The index currently covers **{total}** papers spanning **{meta['first_month']} – {meta['last_month']}**, "
+      f"with **{meta['org_count']}** first-author institutions in **{meta['country_count']}** countries/regions: "
+      f"**{len(native)}** native wireless foundation models (N001–N{len(native):03d}) and "
+      f"**{len(adapted)}** adapted pre-trained models (P001–P{len(adapted):03d}).")
+    B("")
+    B(f"**Parameter scale.** Among entries with a publicly comparable parameter count "
+      f"({len(p_nat)} native, {len(p_adp)} adapted), the median is **{MED_NATIVE} M** for native models "
+      f"and **{MED_ADAPTED} M** for adapted models — a gap of about **{MED_RATIO:.1f}×**. "
+      "Native models are mostly lightweight and task-specific, whereas adapted models inherit the "
+      "hundred-million to billion scale of language and vision backbones.")
+    B("")
+    B("![Cumulative distribution of parameter counts](assets/fig-params-cdf-en.png)")
+    B("")
+    B(f"**Growth trend.** Within the scope of this index, the cumulative number of native entries "
+      f"overtakes that of adapted entries in **{CROSS}**.")
+    B("")
+    B("![Cumulative number of models by publication date](assets/fig-cumulative-en.png)")
+    B("")
+    B("---")
+    B("")
+    B("## Contents")
+    B("")
+    B("- [Overview](#overview)")
+    B(f"- [Native wireless foundation models](#native-wireless-foundation-models-{len(native)})")
+    B(f"- [Adapted pre-trained models](#adapted-pre-trained-models-{len(adapted)})")
+    B("- [Abbreviations](#abbreviations)")
+    B("- [Table notes (statistical conventions)](#table-notes-statistical-conventions)")
+    B("- [Inclusion notes](#inclusion-notes)")
+    B("- [Citation](#citation)")
+    B("- [License](#license)")
+    B("")
+    B("---")
+    B("")
+    B("## Overview")
+    B("")
+    B(table(["Category", "Entries", "Code range", "Time span", "Representative route"], [
+        ["Native wireless foundation models", len(native), f"N001–N{len(native):03d}",
+         f"{nat_by_code[0]['month']} – {nat_by_code[-1]['month']}",
+         "Dedicated backbones pre-trained from scratch on wireless data (CSI / IQ / multipath)"],
+        ["Adapted pre-trained models", len(adapted), f"P001–P{len(adapted):03d}",
+         f"{adp_by_code[0]['month']} – {adp_by_code[-1]['month']}",
+         "Language / vision / multimodal backbones reused with lightweight fine-tuning or prompt adaptation"],
+        ["**Total**", f"**{total}**", "—", f"{meta['first_month']} – {meta['last_month']}", "—"],
+    ]))
+    B("")
+    B("### Distribution")
+    B("")
+    B("**Native models · input representation** (multi-label)")
+    B("")
+    B(table(["Input representation", "Entries", "Share"],
+            [[i18n["tags"].get(k, k), v, pct(v, len(native))] for k, v in tag_c.most_common()]))
+    B("")
+    B("**Native models · attention backbone**")
+    B("")
+    B(table(["Backbone type", "Entries", "Share"],
+            [[tr("attn_family", k), v, pct(v, len(native))] for k, v in attn_c.most_common()]))
+    B("")
+    B(f"Of the {len(native)} native models, **{het_yes}** ({pct(het_yes, len(native))}) state that they "
+      "can handle heterogeneous CSI (varying numbers of antennas, bandwidths, or subcarriers); "
+      f"{het_no} explicitly do not, and the remaining {het_na} are unlabelled.")
+    B("")
+    B("**Adapted models · pre-trained backbone family**")
+    B("")
+    B(table(["Backbone family", "Entries", "Share"],
+            [[tr("base_family", k), v, pct(v, len(adapted))] for k, v in base_c.most_common()]))
+    B("")
+    B("**Adapted models · model category**")
+    B("")
+    B(table(["Category", "Entries", "Share"],
+            [[tr("category", k), v, pct(v, len(adapted))] for k, v in cat_c.most_common()]))
+    B("")
+    B("**First-author institutions (≥2 entries)**")
+    B("")
+    B(table(["Institution", "Entries"], [[tr("org", k), v] for k, v in org_c.most_common() if v >= 2]))
+    B("")
+    B("---")
+    B("")
+    B(f"## Native wireless foundation models ({len(native)})")
+    B("")
+    B("Dedicated backbones that take wireless data (CSI / IQ / multipath) as input and are "
+      "pre-trained or trained from scratch on wireless data. Ordered by publication date, oldest "
+      "first, matching the code order.")
+    B("")
+    rows_en = []
+    for m in sorted(native, key=by_code):
+        rows_en.append([
+            m["code"], f"**{tr('name', m['name'])}**", m["date"], tr("org", m["org"]),
+            tr("input", m["input"]), HET_LABEL[m["hetero"]],
+            tr("params_M_text", m["params_M_text"]), tr("tasks", m["tasks"]),
+        ])
+    B(table(["Code", "Model", "Published", "First-author institution", "Input",
+             "Heterogeneous CSI", "Params (M)", "Downstream tasks"], rows_en))
+    B("")
+    for m in sorted(native, key=by_code):
+        if m.get("params_note"):
+            B(f"> Note: {tr('name', m['name'])} ({m['code']}) — {tr('params_note', m['params_note'])}.")
+    B("---")
+    B("")
+    B(f"## Adapted pre-trained models ({len(adapted)})")
+    B("")
+    B("Language / vision / vision-language / multimodal backbones or agents reused for wireless "
+      "tasks through prompting, LoRA, partial unfreezing, or architecture transfer. Ordered by "
+      "publication date, oldest first, matching the code order.")
+    B("")
+    rows_en = []
+    for m in sorted(adapted, key=by_code):
+        rows_en.append([
+            m["code"], f"**{tr('name', m['name'])}**", m["date"], tr("org", m["org"]),
+            tr("category", m["category"]), tr("backbone", m["backbone"]),
+            tr("params_M_text", m["params_M_text"]), tr("tasks", m["tasks"]),
+        ])
+    B(table(["Code", "Model", "Published", "First-author institution", "Category",
+             "Pre-trained backbone", "Params (M)", "Downstream tasks"], rows_en))
+    B("")
+    B("---")
+    B("")
+    B("## Abbreviations")
+    B("")
+    B(table(["Abbreviation", "Full name"],
+            [[re.sub(r"\s*／\s*", " / ", a["abbr"]), i18n["abbr"][a["abbr"]]]
+             for a in data["abbreviations"]]))
+    B("")
+    B("---")
+    B("")
+    B("## Table notes (statistical conventions)")
+    B("")
+    B(table(["Item", "Description"],
+            [[i18n["notes"][n["item"]]["item"], i18n["notes"][n["item"]]["desc"]] for n in data["notes"]]))
+    B("")
+    B("---")
+    B("")
+    B("## Inclusion notes")
+    B("")
+    B("- **Scope**: AI foundation-model research for the radio access network (RAN), including "
+      "channel estimation / prediction / feedback, beam management, positioning, spectrum sensing, "
+      "resource allocation, receivers, and semantic and multimodal fusion.")
+    B("- **Data sources**: Entry information is taken from the papers themselves and from publisher "
+      "records; fields are normalised and released as [`data/models.json`](data/models.json), ready "
+      "for citation or further processing.")
+    B("- **Verification**: For every entry, the publication date and first-author institution are "
+      "backed by a source link, using publisher records, OpenAlex DOI records, and institutional "
+      "e-mail domains.")
+    B("- **Deduplication**: Where a work exists as both a preprint and a version of record, or as "
+      "both a conference and a journal paper, only the formally published version is kept, in the "
+      "order journal > conference > arXiv. Two distinct papers on the same model (for example an "
+      "IEEE Network letter and a JSAC paper) are kept as separate entries, with parameter counts "
+      "and tasks checked against each paper; follow-up work with a different technical route "
+      "(such as WiFo-2 or CSI-CLIP++) is likewise retained.")
+    B(f"- **Codes**: N001–N{len(native):03d} are native wireless foundation models and "
+      f"P001–P{len(adapted):03d} adapted pre-trained models, numbered independently in each group. "
+      "Codes follow **publication date, oldest first**, starting at 001 with three-digit zero "
+      "padding (N001, P001, …); dates known only to the month or year are sorted by the first day "
+      "of that month or year, and entries sharing a sort key keep their original order. Original "
+      "codes are preserved in the `orig_code` field for cross-reference with existing tables and "
+      "report PDFs.")
+    B("- **Units**: Parameter counts are converted to **M (million)**; entries given in B are "
+      "converted at 1 B = 1000 M (for example 2.4 B → 2400 M), and the unit is not repeated in "
+      "the tables.")
+    B("- **Missing values**: Fields not disclosed in the source are shown as “—” and are not "
+      "estimated; disclosed parameter counts enter the scale statistics and figures at their "
+      "stated values, and all figures follow the abstracts, tables, and experimental sections of "
+      "the original papers.")
+    B("")
+    B("## Contributing")
+    B("")
+    B("The repository is a static site: the data source is [`data/models.json`](data/models.json) "
+      "and rendering lives in [`assets/app.js`](assets/app.js).")
+    B("")
+    B("```bash")
+    B("# 1. (optional) rebuild the structured data from the original spreadsheet (source file required)")
+    B("python tools/build_data.py source.xlsx   # spreadsheet → data/models.json")
+    B("")
+    B("# 2. rebuild the front-end data and both READMEs from the structured data")
+    B("python tools/build_site.py               # data/models.json → assets/data.js + README.md + README.en.md")
+    B("```")
+    B("")
+    B("The minimal path for adding or revising an entry: edit the corresponding object in "
+      "`data/models.json` and run step 2; if you also updated the spreadsheet, run both steps.")
+    B("")
+    B("## Citation")
+    B("")
+    B("If this index is useful for your research or standardisation work, please cite:")
+    B("")
+    B("```bibtex")
+    B("@misc{cfm2026index,")
+    B("  title  = {Communication Foundation Models: An Index of Native")
+    B("            Wireless Foundation Models and Adapted Large Models},")
+    B("  author = {Mo, Jianhua and {SJTU Wireless AI Lab}},")
+    B("  year   = {2026},")
+    B("  note   = {An index of native wireless foundation models")
+    B("            and adapted large models for wireless access networks},")
+    B("  url    = {https://github.com/" + REPO + "}")
+    B("}")
+    B("```")
+    B("")
+    B("## License")
+    B("")
+    B("This repository uses a **split license** for data and code:")
+    B("")
+    B("| Scope | Files | License |")
+    B("|---|---|---|")
+    B("| Data and documentation | `data/models.json`, `data/i18n/*.json`, `assets/data.js`, "
+      "`README.md`, `README.en.md` and the tables therein | [CC BY 4.0](LICENSE) |")
+    B("| Site code | `index.html`, `assets/app.js`, `assets/style.css`, `tools/*.py` | "
+      "[MIT](LICENSE-CODE) |")
+    B("")
+    B("**CC BY 4.0** permits copying, redistribution, and adaptation, including for commercial "
+      "purposes, provided that you give **attribution** (author, source link, and license link) "
+      "and **indicate whether changes were made**. Suggested form:")
+    B("")
+    B("> Data source: Jianhua Mo, SJTU Wireless AI Lab, *Communication Foundation Models: "
+      f"An Index of Native Wireless Foundation Models and Adapted Large Models* (2026), "
+      f"https://github.com/{REPO} , licensed under CC BY 4.0.")
+    B("")
+    B("**MIT** permits free use, modification, and redistribution of the site code provided the "
+      "copyright and license notices are retained.")
+    B("")
+    B("> Note: factual content such as paper titles, authors, and publication details remains the "
+      "property of the respective authors and publishers; this license covers only the data "
+      "structure, field values, and descriptive text compiled in this repository. The original "
+      "summary spreadsheet is not covered and is not distributed here.")
+    B("")
+    B("---")
+    B("")
+    B(f"© 2026 SJTU-WirelessAI-Lab · Data current as of {meta['last_month']}")
+
+    OUT_MD_EN.write_text("\n".join(en) + "\n", encoding="utf-8")
 
     OUT_MD.write_text("\n".join(md) + "\n", encoding="utf-8")
     print(f"wrote {OUT_MD} ({OUT_MD.stat().st_size / 1024:.0f} KB), {OUT_JS} ({OUT_JS.stat().st_size / 1024:.0f} KB)")

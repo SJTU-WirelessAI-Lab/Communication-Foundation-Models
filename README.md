@@ -1,5 +1,7 @@
 # 通信基座模型索引 · Communication Foundation Models
 
+**中文** ｜ [English](README.en.md)
+
 面向**无线接入网（RAN）中的人工智能大模型**研究，系统汇编 2024 年以来公开发表的
 **原生无线大模型**与**预训练大模型适配**两类工作，统一给出**发表时间、第一作者单位、
 输入表征、注意力架构、位置编码、训练数据与规模、参数量、下游任务**，并附完整文献出处。
@@ -480,8 +482,8 @@
 # 1.（可选）由原始 Excel 重新生成结构化数据，需自备原表
 python tools/build_data.py 源表.xlsx   # 源表 → data/models.json
 
-# 2. 由结构化数据重新生成前端数据与 README
-python tools/build_site.py            # data/models.json → assets/data.js + README.md
+# 2. 由结构化数据重新生成前端数据与中英文 README
+python tools/build_site.py            # data/models.json → assets/data.js + README.md + README.en.md
 ```
 
 新增或修订条目的最小改动路径：直接在 `data/models.json` 中编辑对应对象，再执行第 2 步；若同时更新了 Excel，则两步都执行。
@@ -508,7 +510,7 @@ python tools/build_site.py            # data/models.json → assets/data.js + RE
 
 | 范围 | 文件 | 许可 |
 |---|---|---|
-| 数据与文档 | `data/models.json`、`data/i18n/*.json`、`assets/data.js`、`README.md` 及文内各表 | [CC BY 4.0](LICENSE) |
+| 数据与文档 | `data/models.json`、`data/i18n/*.json`、`assets/data.js`、`README.md`、`README.en.md` 及文内各表 | [CC BY 4.0](LICENSE) |
 | 站点代码 | `index.html`、`assets/app.js`、`assets/style.css`、`tools/*.py` | [MIT](LICENSE-CODE) |
 
 **CC BY 4.0** 允许复制、再分发、改编，并可用于商业目的，条件是**署名**（给出作者、来源链接与许可链接）并**注明是否作出修改**。建议署名格式：
