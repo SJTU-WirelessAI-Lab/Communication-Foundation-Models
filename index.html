@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>无线通信基座模型索引 | Wireless Foundation Models</title>
 <meta name="description" content="面向无线接入网的基座模型索引：汇编 2024–2026 年 190 篇文献，涵盖原生无线大模型与预训练大模型适配，统一给出输入表征、注意力架构、位置编码、训练数据、参数量与下游任务。">
-<link rel="stylesheet" href="assets/style.css?v=20261129c">
+<link rel="stylesheet" href="assets/style.css?v=20261130">
 </head>
 <body>
 
@@ -58,21 +58,14 @@
   <div class="wrap">
     <div class="section-head">
       <h2><span class="idx">01</span><span data-i18n="sec.models.h">模型清单</span></h2>
-      <p data-i18n="sec.models.p">点击卡片标题直达论文（DOI）页面；「训练数据与出处」展开可见完整单位、训练数据量与出版信息。搜索支持模型名、编号、单位、输入、任务与数据集关键词。</p>
+      <p data-i18n="sec.models.p">点击卡片标题直达论文（DOI）页面；「训练数据与出处」展开可见完整单位、训练数据量与出版信息。搜索支持模型名、作者、单位、出处、编号、任务与数据集，多个关键词以空格分隔、需同时出现；下方可按类别、年份、输入表征、注意力骨架、异构 CSI、适配类别、基座系列、国家/地区逐维筛选。</p>
     </div>
 
     <div class="toolbar">
       <div class="toolbar-row">
         <label class="search-box">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
-          <input id="search" type="search" data-i18n-ph="ph.models" placeholder="搜索模型、编号（如 N001 / P087）、单位、关键词…" autocomplete="off">
-        </label>
-        <label class="field"><span data-i18n="tool.kind">类别</span>
-          <select id="kind">
-            <option value="" data-i18n="tool.kindAll">全部</option>
-            <option value="native" data-i18n="tool.kindNative">原生无线大模型</option>
-            <option value="adapted" data-i18n="tool.kindAdapted">预训练大模型适配</option>
-          </select>
+          <input id="search" type="search" data-i18n-ph="ph.models" placeholder="搜索模型、作者、单位、出处、编号、任务…（空格分隔多词）" autocomplete="off">
         </label>
         <label class="field"><span data-i18n="tool.sort">排序</span>
           <select id="sort">
@@ -85,17 +78,11 @@
         </label>
         <button class="btn" id="reset" type="button" style="padding:9px 14px" data-i18n="tool.reset">重置</button>
       </div>
-      <div class="toolbar-row" id="chips-row">
-        <span class="filter-label" data-i18n="tool.input">输入表征</span>
-        <div class="chips" id="chips"></div>
-        <span class="chips-hint" data-i18n="tool.chipsHint">（仅作用于原生无线大模型）</span>
-      </div>
-      <div class="toolbar-row">
-        <label class="switch">
-          <input id="het-only" type="checkbox">
-          <span class="track"></span>
-          <span data-i18n="tool.het">仅看支持异构 CSI 的原生模型</span>
-        </label>
+      <div class="facets" id="facets"></div>
+      <div class="toolbar-foot">
+        <span class="chips-hint" data-i18n="tool.hint">同一行内可多选（或），行与行之间为「与」；搜索词用空格分隔表示需同时出现。再次点击标签取消选中。</span>
+        <span class="active-count" id="active-count"></span>
+        <button class="clear-facets" id="clear-facets" type="button" hidden data-i18n="tool.clearFacets">清除筛选</button>
       </div>
     </div>
 
@@ -275,7 +262,7 @@
   </div>
 </footer>
 
-<script src="assets/data.js?v=20261129c"></script>
-<script src="assets/app.js?v=20261129c"></script>
+<script src="assets/data.js?v=20261130"></script>
+<script src="assets/app.js?v=20261130"></script>
 </body>
 </html>

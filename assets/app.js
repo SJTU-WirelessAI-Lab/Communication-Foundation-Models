@@ -16,13 +16,51 @@
   var ZH_TITLE = document.title, ZH_DESC = '';
   var abbrQ = '';
 
+  // ---------------------------------------------------------------- 筛选维度
+  // get(m) 返回条目在该维度上的取值数组（可多值，行内取「或」）；scope 表示只对某一类生效
+  var FACETS = [
+    { key: 'kind', label: 'facet.kind', scope: null, order: ['native', 'adapted'],
+      get: function (m) { return [m.kind]; },
+      tag: function (v) { return v === 'native' ? U('facet.native') : U('facet.adapted'); } },
+    { key: 'year', label: 'facet.year', scope: null, order: ['2026', '2025', '2024'],
+      get: function (m) { return [String(m.date || '').slice(0, 4)]; },
+      tag: function (v) { return v; } },
+    { key: 'inp', label: 'facet.inp', scope: 'native',
+      order: ['CSI', 'CIR', 'IQ/频谱', '视觉/多模态', '时序', '其他'],
+      get: function (m) { return m.input_tags || []; },
+      tag: function (v) { return tr('tags', v); } },
+    { key: 'attn', label: 'facet.attn', scope: 'native',
+      get: function (m) { return m.attn_family ? [m.attn_family] : []; },
+      tag: function (v) { return tr('attn_family', v); } },
+    { key: 'het', label: 'facet.het', scope: 'native', order: ['yes', 'no', 'na'],
+      get: function (m) { return m.hetero && m.kind === 'native' ? [m.hetero] : []; },
+      tag: function (v) { return U('facet.het.' + v); } },
+    { key: 'cat', label: 'facet.cat', scope: 'adapted', noScope: true,
+      get: function (m) { return m.category ? [m.category] : []; },
+      tag: function (v) { return tr('category', v); } },
+    { key: 'base', label: 'facet.base', scope: 'adapted', noScope: true,
+      get: function (m) { return m.base_family ? [m.base_family] : []; },
+      tag: function (v) { return v === '—' ? U('facet.na') : tr('base_family', v); } },
+    { key: 'country', label: 'facet.country', scope: null,
+      get: function (m) { return m.country_label && m.country_label !== '未标注' ? [m.country_label] : []; },
+      tag: function (v) { return tr('country_label', v); } }
+  ];
+
+  function blankFacets() {
+    var o = {};
+    FACETS.forEach(function (f) { o[f.key] = []; });
+    return o;
+  }
+
   var state = {
     q: '',
-    kind: '',
     sort: 'date-desc',
-    tags: [],
-    hetOnly: false
+    f: blankFacets()
   };
+
+  var FACET_ORDER = {};   // 各维度取值顺序：给定 order 优先，否则按全量条目计数降序固定下来
+  var EXPAND = {};        // 长列表展开状态
+  var hayCache = {};
 
   // ---------------------------------------------------------------- 文案表 [中文, English]
   var UI = {
@@ -61,8 +99,26 @@
 
     'res.empty': ['没有匹配的条目，试试放宽筛选条件或清空搜索词。',
       'No matching entries. Try relaxing the filters or clearing the search.'],
-    'res.tagWarn': ['输入表征筛选仅作用于原生无线大模型',
-      'Input-representation filters apply to native models only'],
+    'facet.kind': ['类别', 'Category'],
+    'facet.year': ['年份', 'Year'],
+    'facet.inp': ['输入表征', 'Input'],
+    'facet.attn': ['注意力骨架', 'Attention'],
+    'facet.het': ['异构 CSI', 'Hetero. CSI'],
+    'facet.cat': ['适配类别', 'Adaptation'],
+    'facet.base': ['基座系列', 'Base family'],
+    'facet.country': ['国家/地区', 'Country'],
+    'facet.native': ['原生无线大模型', 'Native wireless FM'],
+    'facet.adapted': ['预训练大模型适配', 'Adapted large model'],
+    'facet.het.yes': ['支持', 'Yes'],
+    'facet.het.no': ['不支持', 'No'],
+    'facet.het.na': ['未标注', 'Not stated'],
+    'facet.na': ['未标注', 'Not stated'],
+    'facet.more': ['展开', 'More'],
+    'facet.less': ['收起', 'Less'],
+    'facet.scopeNative': ['原生', 'native'],
+    'facet.scopeAdapted': ['适配', 'adapted'],
+    'facet.off': ['当前结果中无此类模型', 'No models of this kind in the current results'],
+    'facet.empty': ['无匹配取值', 'No matching values'],
 
     'mx.model': ['模型', 'Model'],
     'mx.input': ['输入表征', 'Input representation'],
@@ -114,8 +170,8 @@
     'hero.btn3': 'Download data (models.json)',
 
     'sec.models.h': 'Model index',
-    'sec.models.p': 'Click a card title to open the paper (DOI); “Training data &amp; source” reveals the full affiliation, data volume and publication details. Search covers model names, IDs, organizations, inputs, tasks and datasets.',
-    'ph.models': 'Search models, IDs (e.g. N001 / P087), organizations, keywords…',
+    'sec.models.p': 'Click a card title to open the paper (DOI); “Training data &amp; source” reveals the full affiliation, data volume and publication details. Search covers model names, authors, organizations, venues, IDs, tasks and datasets; several terms separated by spaces must all appear. The rows below filter by category, year, input representation, attention backbone, heterogeneous CSI, adaptation type, base family and country / region.',
+    'ph.models': 'Search models, authors, organizations, venues, IDs, tasks… (space-separated)',
     'tool.kind': 'Category',
     'tool.kindAll': 'All',
     'tool.kindNative': 'Native wireless models',
@@ -127,9 +183,8 @@
     'sort.paramAsc': 'Parameters (low → high)',
     'sort.name': 'Name (A → Z)',
     'tool.reset': 'Reset',
-    'tool.input': 'Input',
-    'tool.chipsHint': '(native models only)',
-    'tool.het': 'Only native models supporting heterogeneous CSI',
+    'tool.hint': 'Multiple tags in a row are OR-ed, rows are AND-ed; spaces separate search terms that must all appear. Click a selected tag again to clear it.',
+    'tool.clearFacets': 'Clear filters',
 
     'sec.matrix.h': 'Technical roadmap matrix',
     'sec.matrix.p': 'Two routes side by side. Native models are compared along <strong>input representation / attention backbone / heterogeneous CSI</strong>; adapted models along <strong>base family / scale / downstream task</strong>. <strong>&#10003;</strong> yes, <strong>&#215;</strong> no, <strong>&#8212;</strong> not stated in the source table. Cell shading follows the same convention: <strong>light teal</strong> for yes, <strong>light grey</strong> for no or not stated. Hover over a cell to see the original wording.',
@@ -244,31 +299,47 @@
   }
 
   // ---------------------------------------------------------------- 筛选
+  /** 搜索用文本：中英文取值都拼进去，便于双语检索；按条目缓存 */
   function haystack(m) {
+    if (hayCache[m.code]) return hayCache[m.code];
     var extra = LANG === 'en' ? [
       tr('org', m.org), tr('input', m.input), tr('tasks', m.tasks), tr('dataset', m.dataset),
       tr('category', m.category), tr('backbone', m.backbone), tr('base_family', m.base_family),
+      tr('country_label', m.country_label),
       (m.input_tags || []).map(function (t) { return tr('tags', t); }).join(' ')
     ] : [];
-    return [
-      tr('name', m.name), m.name, m.code, m.org, m.affiliation, m.input, m.attn, m.pe, m.dataset,
-      m.data_size, m.params_raw, m.params_M_text, m.tasks, m.backbone, m.category, m.base_family,
-      m.title, m.authors, m.venue, m.country_label, (m.input_tags || []).join(' ')
+    hayCache[m.code] = [
+      tr('name', m.name), m.name, m.code, m.orig_code, m.org, m.affiliation, m.first_author,
+      m.authors, m.input, m.attn, m.attn_family, m.pe, m.dataset, m.data_size, m.params_raw,
+      m.params_M_text, m.tasks, m.backbone, m.category, m.base_family, m.title, m.venue,
+      m.country_label, m.date, m.month, (m.input_tags || []).join(' ')
     ].concat(extra).join(' ').toLowerCase();
+    return hayCache[m.code];
   }
 
-  function matches(m) {
-    if (state.kind && m.kind !== state.kind) return false;
-    if (state.hetOnly && !(m.kind === 'native' && m.hetero === 'yes')) return false;
-    if (state.tags.length) {
-      if (m.kind !== 'native') return false;
-      var tags = m.input_tags || [];
-      var ok = state.tags.some(function (t) { return tags.indexOf(t) >= 0; });
-      if (!ok) return false;
-    }
+  /**
+   * 条目是否命中当前条件。
+   * except 用于分维度统计：统计某一维度的候选数时，忽略该维度自身的选择。
+   */
+  function matches(m, except) {
     if (state.q) {
-      var q = state.q.toLowerCase();
-      if (haystack(m).indexOf(q) < 0) return false;
+      var hay = haystack(m);
+      var toks = state.q.toLowerCase().split(/[\s\u3000]+/);
+      for (var i = 0; i < toks.length; i++) {
+        if (toks[i] && hay.indexOf(toks[i]) < 0) return false;
+      }
+    }
+    for (var j = 0; j < FACETS.length; j++) {
+      var f = FACETS[j];
+      if (except && f.key === except) continue;
+      var sel = state.f[f.key];
+      if (!sel || !sel.length) continue;
+      if (f.scope && m.kind !== f.scope) return false;
+      var vals = f.get(m), hit = false;
+      for (var k = 0; k < sel.length; k++) {
+        if (vals.indexOf(sel[k]) >= 0) { hit = true; break; }
+      }
+      if (!hit) return false;
     }
     return true;
   }
@@ -379,7 +450,6 @@
     var line = LANG === 'en'
       ? '<b>' + hit.length + '</b> entries · native <b>' + nat.length + '</b> · adapted <b>' + adp.length + '</b>'
       : '共 <b>' + hit.length + '</b> 条 · 原生 <b>' + nat.length + '</b> · 适配 <b>' + adp.length + '</b>';
-    if (state.tags.length) line += '　<span style="color:var(--warn)">' + esc(U('res.tagWarn')) + '</span>';
     $('result-line').innerHTML = line;
 
     if (!hit.length) {
@@ -478,29 +548,85 @@
       : '共 ' + hit.length + ' / ' + list.length + ' 条';
   }
 
-  // ---------------------------------------------------------------- chips
-  function renderChips() {
-    var counts = {};
-    MODELS.forEach(function (m) {
-      if (m.kind !== 'native') return;
-      (m.input_tags || []).forEach(function (t) { counts[t] = (counts[t] || 0) + 1; });
-    });
-    var order = ['CSI', 'CIR', 'IQ/频谱', '视觉/多模态', '时序', '其他'];
-    var host = $('chips');
-    host.innerHTML = order.filter(function (k) { return counts[k]; }).map(function (k) {
-      return '<button class="chip' + (state.tags.indexOf(k) >= 0 ? ' on' : '') + '" data-tag="' + esc(k) + '">' +
-        esc(tr('tags', k)) + ' <small>' + counts[k] + '</small></button>';
-    }).join('');
-
-    host.querySelectorAll('.chip').forEach(function (b) {
-      b.addEventListener('click', function () {
-        var t = b.getAttribute('data-tag');
-        var i = state.tags.indexOf(t);
-        if (i >= 0) state.tags.splice(i, 1); else state.tags.push(t);
-        b.classList.toggle('on');
-        renderGrid();
+  // ---------------------------------------------------------------- 维度标签
+  /** 固定各维度取值顺序，避免筛选时标签位置跳动 */
+  function buildFacetOrder() {
+    FACETS.forEach(function (f) {
+      if (f.order) { FACET_ORDER[f.key] = f.order.slice(); return; }
+      var c = {};
+      MODELS.forEach(function (m) {
+        f.get(m).forEach(function (v) { if (v) c[v] = (c[v] || 0) + 1; });
+      });
+      FACET_ORDER[f.key] = Object.keys(c).sort(function (a, b) {
+        return (c[b] - c[a]) || String(a).localeCompare(String(b), 'zh');
       });
     });
+  }
+
+  var FACET_MAX = 9;   // 单行最多显示数量，超出折叠
+
+  function renderFacets() {
+    var host = $('facets');
+    if (!host) return;
+
+    host.innerHTML = FACETS.map(function (f) {
+      var sel = state.f[f.key] || [];
+      var pool = MODELS.filter(function (m) { return matches(m, f.key); });
+      var counts = {};
+      pool.forEach(function (m) {
+        if (f.scope && m.kind !== f.scope) return;
+        f.get(m).forEach(function (v) { if (v) counts[v] = (counts[v] || 0) + 1; });
+      });
+
+      // 候选值：优先给定顺序，其次全量计数顺序；已选但当前 0 条的也保留，便于取消
+      var vals = (FACET_ORDER[f.key] || []).filter(function (v) { return counts[v] > 0; });
+      sel.forEach(function (v) { if (vals.indexOf(v) < 0) vals.push(v); });
+
+      var shown = vals, folded = vals.length > FACET_MAX && !EXPAND[f.key];
+      if (folded) {
+        shown = vals.slice(0, FACET_MAX);
+        sel.forEach(function (v) { if (shown.indexOf(v) < 0) shown.push(v); });
+      }
+
+      var off = f.scope ? !pool.some(function (m) { return m.kind === f.scope; }) : false;
+      var scopeTag = f.scope && !f.noScope
+        ? '<em class="scope">' + esc(f.scope === 'native' ? U('facet.scopeNative') : U('facet.scopeAdapted')) + '</em>'
+        : '';
+
+      var pills = (off || !vals.length)
+        ? '<span class="facet-off">' + esc(U(off ? 'facet.off' : 'facet.empty')) + '</span>'
+        : shown.map(function (v) {
+          var on = sel.indexOf(v) >= 0;
+          var n = counts[v] || 0;
+          var dis = !on && n === 0;   // 已选中的即使当前 0 条也保留可点，便于取消
+          return '<button type="button" class="chip' + (on ? ' on' : '') + (dis ? ' zero' : '') +
+            '" data-f="' + esc(f.key) + '" data-v="' + esc(v) + '"' + (dis ? ' disabled' : '') + '>' +
+            esc(f.tag(v)) + '<i class="n">' + n + '</i></button>';
+        }).join('');
+
+      if (!off && vals.length > FACET_MAX) {
+        pills += '<button type="button" class="chip chip-more" data-more="' + esc(f.key) + '">' +
+          esc(EXPAND[f.key] ? U('facet.less') : U('facet.more') + ' +' + (vals.length - FACET_MAX)) + '</button>';
+      }
+
+      return '<div class="facet-row' + (off ? ' is-off' : '') + '">' +
+        '<span class="facet-label">' + esc(U(f.label)) + scopeTag + '</span>' +
+        '<div class="chips">' + pills + '</div>' +
+        '</div>';
+    }).join('');
+  }
+
+  /** 底部「已选 N 项 / 清除筛选」 */
+  function renderFoot() {
+    var n = 0;
+    FACETS.forEach(function (f) { n += (state.f[f.key] || []).length; });
+    var cnt = $('active-count'), clr = $('clear-facets');
+    if (cnt) {
+      cnt.innerHTML = n
+        ? (LANG === 'en' ? '<b>' + n + '</b> selected' : '已选 <b>' + n + '</b> 项')
+        : '';
+    }
+    if (clr) clr.hidden = !n;
   }
 
   // ---------------------------------------------------------------- 语言
@@ -552,7 +678,8 @@
 
   function renderAll() {
     renderStats();
-    renderChips();
+    renderFacets();
+    renderFoot();
     renderGrid();
     renderMatrixNative();
     renderMatrixAdapted();
@@ -561,6 +688,7 @@
 
   function setLang(lang, remember) {
     LANG = lang === 'en' ? 'en' : 'zh';
+    hayCache = {};
     applyStatic();
     renderAll();
     if (remember) {
@@ -583,23 +711,58 @@
   }
 
   // ---------------------------------------------------------------- 交互
+  function clearFacets() {
+    state.f = blankFacets();
+    EXPAND = {};
+    renderFacets();
+    renderFoot();
+    renderGrid();
+  }
+
+  /** 选中某一类后，清掉另一类专属维度的选择，避免出现空集 */
+  function pruneFacets(key, sel) {
+    if (key !== 'kind' || sel.length !== 1) return;
+    FACETS.forEach(function (f) {
+      if (f.scope && f.scope !== sel[0]) state.f[f.key] = [];
+    });
+  }
+
   function bind() {
-    $('search').addEventListener('input', function () { state.q = this.value.trim(); renderGrid(); });
-    $('kind').addEventListener('change', function () {
-      state.kind = this.value;
-      $('chips-row').classList.toggle('is-off', state.kind === 'adapted');
+    $('search').addEventListener('input', function () {
+      state.q = this.value.trim();
+      renderFacets();
+      renderFoot();
       renderGrid();
     });
     $('sort').addEventListener('change', function () { state.sort = this.value; renderGrid(); });
-    $('het-only').addEventListener('change', function () { state.hetOnly = this.checked; renderGrid(); });
+
+    $('facets').addEventListener('click', function (e) {
+      var b = e.target.closest ? e.target.closest('.chip') : null;
+      if (!b) return;
+
+      var more = b.getAttribute('data-more');
+      if (more) { EXPAND[more] = !EXPAND[more]; renderFacets(); return; }
+
+      var key = b.getAttribute('data-f'), v = b.getAttribute('data-v');
+      if (!key) return;
+      var arr = state.f[key];
+      var i = arr.indexOf(v);
+      if (i >= 0) arr.splice(i, 1); else arr.push(v);
+      pruneFacets(key, arr);
+      renderFacets();
+      renderFoot();
+      renderGrid();
+    });
+
+    $('clear-facets').addEventListener('click', clearFacets);
+
     $('reset').addEventListener('click', function () {
-      state = { q: '', kind: '', sort: 'date-desc', tags: [], hetOnly: false };
+      state = { q: '', sort: 'date-desc', f: blankFacets() };
+      EXPAND = {};
       $('search').value = '';
-      $('kind').value = '';
       $('sort').value = 'date-desc';
-      $('het-only').checked = false;
-      $('chips-row').classList.remove('is-off');
-      renderChips();
+      renderFacets();
+      renderFoot();
       renderGrid();
     });
 
@@ -624,6 +787,7 @@
   // ---------------------------------------------------------------- 启动
   function boot() {
     collectStatic();
+    buildFacetOrder();
     bind();
     setLang(initialLang(), false);
   }

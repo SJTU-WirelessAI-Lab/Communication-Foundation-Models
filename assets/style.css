@@ -169,14 +169,19 @@ section { padding: 52px 0; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 
 .chip {
-  display: inline-flex; align-items: center; gap: 6px;
-  padding: 6px 10px; border-radius: 999px; font-size: 13px; font-weight: 550;
-  border: 1px solid var(--border-strong); background: var(--surface-2); color: var(--text-2);
-  cursor: pointer; user-select: none; transition: all .14s;
+  display: inline-flex; align-items: baseline; gap: 5px;
+  padding: 4px 10px 5px; border-radius: 999px; font-size: 12.5px; font-weight: 550;
+  border: 1px solid var(--border-strong); background: var(--surface); color: var(--text-2);
+  cursor: pointer; user-select: none; transition: all .13s; font-family: var(--sans); line-height: 1.5;
 }
 .chip:hover { border-color: var(--accent); color: var(--accent); background: #fff; }
-.chip.on { background: var(--accent); border-color: var(--accent); color: #fff; box-shadow: 0 2px 6px rgba(29, 78, 216, .22); }
-.chip small { font-size: 11px; opacity: .72; }
+.chip.on { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 650; }
+.chip .n { font-style: normal; font-size: 11px; font-weight: 500; color: var(--text-3); font-variant-numeric: tabular-nums; }
+.chip.on .n { color: var(--accent); opacity: .75; }
+.chip.zero { opacity: .38; cursor: default; }
+.chip.zero:hover { border-color: var(--border-strong); color: var(--text-2); background: var(--surface); }
+.chip-more { border-style: dashed; color: var(--text-3); background: transparent; }
+.chip-more:hover { color: var(--accent); }
 
 .switch { display: inline-flex; align-items: center; gap: 9px; cursor: pointer; user-select: none; font-size: 13.5px; font-weight: 550; color: var(--text-2); }
 .switch input { display: none; }
@@ -599,4 +604,43 @@ html[lang="en"] table.abbr td:first-child { width: 190px; }
 @media (max-width: 720px) {
   .lang-btn { margin-left: auto; }
   html[lang="en"] .kv-row { grid-template-columns: 86px 1fr; }
+}
+
+/* ==========================================================================
+   多维标签筛选（2026-11）
+   ========================================================================== */
+.facets { margin-top: 12px; border-top: 1px dashed var(--border); padding-top: 3px; }
+.facet-row { display: flex; align-items: flex-start; gap: 12px; padding: 6px 0; }
+.facet-row + .facet-row { border-top: 1px dashed var(--border); }
+.facet-row.is-off { opacity: .38; pointer-events: none; }
+.facet-label {
+  flex: 0 0 104px; padding-top: 4px; font-size: 12px; font-weight: 650;
+  color: var(--text-3); letter-spacing: .01em; white-space: nowrap;
+}
+.facet-off { font-size: 12px; color: var(--text-3); padding-top: 4px; }
+.facet-label .scope {
+  display: inline-block; margin-left: 5px; padding: 0 4px; border-radius: 4px;
+  font-style: normal; font-size: 10px; font-weight: 600; color: var(--text-3); background: var(--bg-alt);
+}
+.facet-row .chips { flex: 1 1 auto; min-width: 0; }
+
+.toolbar-foot { display: flex; align-items: center; gap: 10px; margin-top: 10px; flex-wrap: wrap; }
+.active-count { margin-left: auto; font-size: 11.5px; color: var(--text-3); }
+.active-count b { color: var(--accent); font-weight: 700; }
+.clear-facets {
+  border: 0; background: none; padding: 0; font-family: var(--sans); font-size: 11.5px;
+  font-weight: 600; color: var(--accent); cursor: pointer;
+}
+.clear-facets:hover { text-decoration: underline; }
+.clear-facets[hidden] { display: none; }
+
+html[lang="en"] .facet-label { flex-basis: 118px; }
+html[lang="en"] .facet-label .scope {
+  text-transform: uppercase; letter-spacing: .05em; font-size: 9.5px;
+}
+
+@media (max-width: 720px) {
+  .facet-row { flex-direction: column; gap: 6px; }
+  .facet-label { flex: none; padding-top: 0; }
+  .active-count { margin-left: 0; }
 }
