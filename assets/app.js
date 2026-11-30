@@ -43,7 +43,10 @@
       tag: function (v) { return v === '—' ? U('facet.na') : tr('base_family', v); } },
     { key: 'country', label: 'facet.country', scope: null,
       get: function (m) { return m.country_label && m.country_label !== '未标注' ? [m.country_label] : []; },
-      tag: function (v) { return tr('country_label', v); } }
+      tag: function (v) { return tr('country_label', v); } },
+    { key: 'org', label: 'facet.team', scope: null,
+      get: function (m) { return m.org ? [m.org] : []; },
+      tag: function (v) { return tr('org', v); } }
   ];
 
   function blankFacets() {
@@ -107,6 +110,7 @@
     'facet.cat': ['适配类别', 'Adaptation'],
     'facet.base': ['基座系列', 'Base family'],
     'facet.country': ['国家/地区', 'Country'],
+    'facet.team': ['研究团队', 'Research team'],
     'facet.native': ['原生无线大模型', 'Native wireless FM'],
     'facet.adapted': ['预训练大模型适配', 'Adapted large model'],
     'facet.het.yes': ['支持', 'Yes'],
@@ -170,7 +174,7 @@
     'hero.btn3': 'Download data (models.json)',
 
     'sec.models.h': 'Model index',
-    'sec.models.p': 'Click a card title to open the paper (DOI); “Training data &amp; source” reveals the full affiliation, data volume and publication details. Search covers model names, authors, organizations, venues, IDs, tasks and datasets; several terms separated by spaces must all appear. The rows below filter by category, year, input representation, attention backbone, heterogeneous CSI, adaptation type, base family and country / region.',
+    'sec.models.p': 'Click a card title to open the paper (DOI); “Training data &amp; source” reveals the full affiliation, data volume and publication details. Search covers model names, authors, organizations, venues, IDs, tasks and datasets; several terms separated by spaces must all appear. The rows below filter by category, year, input representation, attention backbone, heterogeneous CSI, adaptation type, base family, country / region and research team.',
     'ph.models': 'Search models, authors, organizations, venues, IDs, tasks… (space-separated)',
     'tool.kind': 'Category',
     'tool.kindAll': 'All',
