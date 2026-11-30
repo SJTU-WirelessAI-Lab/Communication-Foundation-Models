@@ -16,6 +16,49 @@
   var ZH_TITLE = document.title, ZH_DESC = '';
   var abbrQ = '';
 
+  // ---------------------------------------------------------------- 作者名规范化
+  // 数据里的 authors 是 "A, B, C" 形式的完整作者表。同一人存在异体拼写
+  // （如 Mérouane Debbah / Merouane Debbah / MérouaneDebbah），需合并为同一个取值，
+  // 否则会被当成三个不同作者分别计数。
+  function normName(s) {
+    return String(s == null ? '' : s)
+      .normalize('NFD').replace(/[\u0300-\u036f]/g, '')  // 去掉重音符号
+      .replace(/\s+/g, ' ').trim();
+  }
+  function authorKey(s) {                                  // 归并键：去重音 + 去空格 + 小写
+    return normName(s).toLowerCase().replace(/\s+/g, '');
+  }
+  function splitAuthors(m) {
+    var raw = m.authors || m.first_author || '';
+    if (!raw) return [];
+    return String(raw).split(/[;,]/).map(function (s) { return s.trim(); })
+      .filter(function (s) { return s.length > 2; });
+  }
+  /** 全量扫描，为每个作者键选定一个规范显示名（取最高频的原始写法，再去重音） */
+  var AUTH_CANON = (function () {
+    var byKey = {};
+    MODELS.forEach(function (m) {
+      splitAuthors(m).forEach(function (raw) {
+        var k = authorKey(raw);
+        if (!k) return;
+        if (!byKey[k]) byKey[k] = {};
+        byKey[k][raw] = (byKey[k][raw] || 0) + 1;
+      });
+    });
+    var o = {};
+    Object.keys(byKey).forEach(function (k) {
+      var sp = byKey[k], best = null, bestN = -1;
+      Object.keys(sp).forEach(function (s) {
+        // 频次优先；并列时取带空格的写法（更完整）
+        if (sp[s] > bestN || (sp[s] === bestN && s.indexOf(' ') >= 0 && best.indexOf(' ') < 0)) {
+          best = s; bestN = sp[s];
+        }
+      });
+      o[k] = normName(best);
+    });
+    return o;
+  })();
+
   // ---------------------------------------------------------------- 筛选维度
   // get(m) 返回条目在该维度上的取值数组（可多值，行内取「或」）；scope 表示只对某一类生效
   var FACETS = [
@@ -47,8 +90,19 @@
     { key: 'org', label: 'facet.org', scope: null,
       get: function (m) { return m.org ? [m.org] : []; },
       tag: function (v) { return tr('org', v); } },
-    { key: 'author', label: 'facet.author', scope: null, minTotal: 2,
-      get: function (m) { return m.first_author ? [m.first_author] : []; },
+    { key: 'author', label: 'facet.author', scope: null, minTotal: 3,
+      get: function (m) {
+        // 返回全部署名作者（规范化后去重），非第一作者同样计入
+        var seen = {}, out = [];
+        splitAuthors(m).forEach(function (raw) {
+          var k = authorKey(raw);
+          if (!k) return;
+          var v = AUTH_CANON[k] || normName(raw);
+          if (seen[v]) return;
+          seen[v] = 1; out.push(v);
+        });
+        return out;
+      },
       tag: function (v) { return v; } }
   ];
 
@@ -179,7 +233,7 @@
     'hero.btn3': 'Download data (models.json)',
 
     'sec.models.h': 'Model index',
-    'sec.models.p': 'Click a card title to open the paper (DOI); “Training data &amp; source” reveals the full affiliation, data volume and publication details. Search covers model names, authors, organizations, venues, IDs, tasks and datasets; several terms separated by spaces must all appear. The rows below filter by category, year, input representation, attention backbone, heterogeneous CSI, adaptation type, base family, country / region, organization and author (authors with two or more papers).',
+    'sec.models.p': 'Click a card title to open the paper (DOI); “Training data &amp; source” reveals the full affiliation, data volume and publication details. Search covers model names, authors, organizations, venues, IDs, tasks and datasets; several terms separated by spaces must all appear. The rows below filter by category, year, input representation, attention backbone, heterogeneous CSI, adaptation type, base family, country / region, organization and author (any author of three or more papers, including co-authors).',
     'ph.models': 'Search models, authors, organizations, venues, IDs, tasks… (space-separated)',
     'tool.kind': 'Category',
     'tool.kindAll': 'All',
