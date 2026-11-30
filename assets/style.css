@@ -641,6 +641,7 @@ html[lang="en"] .facet-label .scope {
 
 @media (max-width: 720px) {
   .facet-row { flex-direction: column; gap: 6px; }
-  .facet-label { flex: none; padding-top: 0; }
+  /* 英文下 .facet-label 的 flex-basis 会覆盖 flex:none，纵向布局时被当成 118px 高度，需一并重置 */
+  .facet-label, html[lang="en"] .facet-label { flex: none; padding-top: 0; }
   .active-count { margin-left: 0; }
 }

@@ -44,9 +44,12 @@
     { key: 'country', label: 'facet.country', scope: null,
       get: function (m) { return m.country_label && m.country_label !== '未标注' ? [m.country_label] : []; },
       tag: function (v) { return tr('country_label', v); } },
-    { key: 'org', label: 'facet.team', scope: null,
+    { key: 'org', label: 'facet.org', scope: null,
       get: function (m) { return m.org ? [m.org] : []; },
-      tag: function (v) { return tr('org', v); } }
+      tag: function (v) { return tr('org', v); } },
+    { key: 'author', label: 'facet.author', scope: null, minTotal: 2,
+      get: function (m) { return m.first_author ? [m.first_author] : []; },
+      tag: function (v) { return v; } }
   ];
 
   function blankFacets() {
@@ -62,6 +65,7 @@
   };
 
   var FACET_ORDER = {};   // 各维度取值顺序：给定 order 优先，否则按全量条目计数降序固定下来
+  var FACET_TOTAL = {};   // 各维度取值的全量条目计数（用于 minTotal 之类的稳定过滤）
   var EXPAND = {};        // 长列表展开状态
   var hayCache = {};
 
@@ -110,7 +114,8 @@
     'facet.cat': ['适配类别', 'Adaptation'],
     'facet.base': ['基座系列', 'Base family'],
     'facet.country': ['国家/地区', 'Country'],
-    'facet.team': ['研究团队', 'Research team'],
+    'facet.org': ['单位', 'Organization'],
+    'facet.author': ['作者', 'Author'],
     'facet.native': ['原生无线大模型', 'Native wireless FM'],
     'facet.adapted': ['预训练大模型适配', 'Adapted large model'],
     'facet.het.yes': ['支持', 'Yes'],
@@ -174,7 +179,7 @@
     'hero.btn3': 'Download data (models.json)',
 
     'sec.models.h': 'Model index',
-    'sec.models.p': 'Click a card title to open the paper (DOI); “Training data &amp; source” reveals the full affiliation, data volume and publication details. Search covers model names, authors, organizations, venues, IDs, tasks and datasets; several terms separated by spaces must all appear. The rows below filter by category, year, input representation, attention backbone, heterogeneous CSI, adaptation type, base family, country / region and research team.',
+    'sec.models.p': 'Click a card title to open the paper (DOI); “Training data &amp; source” reveals the full affiliation, data volume and publication details. Search covers model names, authors, organizations, venues, IDs, tasks and datasets; several terms separated by spaces must all appear. The rows below filter by category, year, input representation, attention backbone, heterogeneous CSI, adaptation type, base family, country / region, organization and author (authors with two or more papers).',
     'ph.models': 'Search models, authors, organizations, venues, IDs, tasks… (space-separated)',
     'tool.kind': 'Category',
     'tool.kindAll': 'All',
@@ -561,6 +566,7 @@
       MODELS.forEach(function (m) {
         f.get(m).forEach(function (v) { if (v) c[v] = (c[v] || 0) + 1; });
       });
+      FACET_TOTAL[f.key] = c;
       FACET_ORDER[f.key] = Object.keys(c).sort(function (a, b) {
         return (c[b] - c[a]) || String(a).localeCompare(String(b), 'zh');
       });
@@ -582,8 +588,13 @@
         f.get(m).forEach(function (v) { if (v) counts[v] = (counts[v] || 0) + 1; });
       });
 
-      // 候选值：优先给定顺序，其次全量计数顺序；已选但当前 0 条的也保留，便于取消
-      var vals = (FACET_ORDER[f.key] || []).filter(function (v) { return counts[v] > 0; });
+      // 候选值：优先给定顺序，其次全量计数顺序；已选但当前 0 条的也保留，便于取消。
+      // minTotal 按全量计数过滤（如作者只列发表 ≥2 篇的），不受当前筛选池影响，避免标签跳动。
+      var totals = FACET_TOTAL[f.key] || {};
+      var vals = (FACET_ORDER[f.key] || []).filter(function (v) {
+        if (counts[v] <= 0) return false;
+        return !f.minTotal || (totals[v] || 0) >= f.minTotal;
+      });
       sel.forEach(function (v) { if (vals.indexOf(v) < 0) vals.push(v); });
 
       var shown = vals, folded = vals.length > FACET_MAX && !EXPAND[f.key];
