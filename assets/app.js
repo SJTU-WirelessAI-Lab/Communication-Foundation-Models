@@ -487,7 +487,7 @@
           '<div class="org">' + esc(dash(tr('org', m.org))) + country + '</div>' +
         '</div>' +
         '<div class="badges">' +
-          '<span class="badge-year">' + esc(m.month || m.date) + '</span>' +
+          '<span class="badge-year">' + esc(String(m.month || m.date || '').slice(0, 7)) + '</span>' +
           '<span class="badge-code">' + esc(m.code) + '</span>' +
         '</div>' +
       '</div>' +
