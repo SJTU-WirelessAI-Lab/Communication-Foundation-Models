@@ -14,7 +14,7 @@
   },
   "原文编号": {
    "item": "Original codes",
-   "desc": "N001–N108 denote native wireless foundation models and P001–P087 adapted pre-trained models. The two groups are numbered independently, oldest first, starting at 001 with three-digit zero padding; the original code is kept in the orig_code field of the data file for cross-reference with existing tables and report PDFs."
+   "desc": "N001–N110 denote native wireless foundation models and P001–P087 adapted pre-trained models. The two groups are numbered independently, oldest first, starting at 001 with three-digit zero padding; the original code is kept in the orig_code field of the data file for cross-reference with existing tables and report PDFs."
   },
   "含帧结构先验的 PE": {
    "item": "PE with frame-structure priors",

@@ -166,5 +166,7 @@
  "Channels4World（自建10万室外RF场景，3.5/7 GHz）": "Channels4World (100K outdoor RF scenes, 3.5/7 GHz)",
  "SynthSoM（Suburban Fork D1–D8；泛化集D9–D10）": "SynthSoM (Suburban Fork D1–D8; generalization set D9–D10)",
  "DeepMIMO（21场景：预训练15＋下游6）": "DeepMIMO (21 scenes: 15 for pre-training + 6 for downstream)",
- "DeepMIMO（预训练16场景/3基站；下游City 9、City 16）＋便携SDR测试床": "DeepMIMO (16 pre-training scenes / 3 BS; downstream City 9 and City 16) + portable SDR testbed"
+ "DeepMIMO（预训练16场景/3基站；下游City 9、City 16）＋便携SDR测试床": "DeepMIMO (16 pre-training scenes / 3 BS; downstream City 9 and City 16) + portable SDR testbed",
+ "DeepMIMO O1（BS5–BS8；3.4/3.5/28 GHz）": "DeepMIMO O1 (BS5–BS8; 3.4/3.5/28 GHz)",
+ "SpectrumNet（15,300城市地图、11类地形）、RadioMapSeer、PMNet": "SpectrumNet (15,300 urban maps, 11 terrain types), RadioMapSeer, PMNet"
 }

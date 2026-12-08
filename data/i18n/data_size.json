@@ -123,5 +123,7 @@
  "52.43B BS–UE对；104.86B频点评估；29.14 TB；90K/10K场景划分": "52.43B BS–UE pairs; 104.86B frequency-specific evaluations; 29.14 TB; 90K/10K scene split",
  "RT每频段203K；3GPP每频段300K；DeepMIMO 3.5GHz 1,385K、28GHz 1,303K": "RT 203K per band; 3GPP 300K per band; DeepMIMO 1,385K at 3.5 GHz and 1,303K at 28 GHz",
  "预训练390K（312K/78K）；下游12K＋45K": "Pre-training 390K (312K / 78K); downstream 12K + 45K",
- "每场景2,000 BS–UE样本；下游训练比例5%–80%": "2,000 BS–UE samples per scene; downstream training ratio 5%–80%"
+ "每场景2,000 BS–UE样本；下游训练比例5%–80%": "2,000 BS–UE samples per scene; downstream training ratio 5%–80%",
+ "50 MHz带宽；32天线；8子载波；序列长24": "50 MHz bandwidth; 32 antennas; 8 subcarriers; sequence length 24",
+ "SpectrumNet：128×128、10 m分辨率、3高度、5频段（150 MHz–22 GHz）；RadioMapSeer 700；PMNet 11,000+": "SpectrumNet: 128x128, 10 m resolution, 3 heights, 5 bands (150 MHz-22 GHz); RadioMapSeer 700; PMNet 11,000+"
 }

@@ -216,7 +216,7 @@
   // ---------------------------------------------------------------- 静态文案（英文；中文以页面原文为准）
   var EN = {
     'meta.title': 'Wireless Foundation Models | An Index for Radio Access Networks',
-    'meta.desc': 'An index of wireless foundation models for radio access networks: 195 papers from 2024 to 2026 covering native wireless foundation models and adapted pre-trained large models, tabulating input representation, attention architecture, positional encoding, training data, parameter count and downstream tasks.',
+    'meta.desc': 'An index of wireless foundation models for radio access networks: 197 papers from 2024 to 2026 covering native wireless foundation models and adapted pre-trained large models, tabulating input representation, attention architecture, positional encoding, training data, parameter count and downstream tasks.',
 
     'brand.name': 'Wireless Foundation Models',
     'brand.sub': 'for Radio Access Networks',
@@ -287,7 +287,7 @@
     'sec.about.p': 'Scope, counting conventions and how the index is maintained.',
     'about.scope.h': 'Scope',
     'about.scope.p': 'Covers research on <strong>large AI models for wireless access networks (RAN)</strong>, spanning channel estimation / prediction / feedback, beam management and precoding, positioning and sensing, spectrum and interference recognition, resource allocation, receivers and decoding, and semantic or multimodal fusion.',
-    'about.scope.li1': 'January 2024 – December 2026, 195 papers: 108 native wireless foundation models (N001–N108) and 87 adapted pre-trained models (P001–P087)',
+    'about.scope.li1': 'January 2024 – December 2026, 197 papers: 110 native wireless foundation models (N001–N110) and 87 adapted pre-trained models (P001–P087)',
     'about.scope.li2': '76 first-author organizations across 17 countries / regions',
     'about.scope.li3': 'IDs run <strong>from earliest to latest</strong> by publication date (N001 is the earliest, zero-padded to three digits); the original numbering is kept in the <code>orig_code</code> field for cross-checking against existing tables',
     'about.scope.li4': '“—” means not stated in the source or not applicable; nothing is inferred or filled in',

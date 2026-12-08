@@ -191,5 +191,7 @@
  "RGB生成、信道预测、自车轨迹规划": "RGB generation, channel prediction, ego-trajectory planning",
  "无线基座模型预训练与跨环境泛化评测": "Pre-training and cross-environment generalization evaluation of wireless foundation models",
  "信道估计、信道预测、波束预测、定位": "Channel estimation, channel prediction, beam prediction, localization",
- "时域信道预测、频域信道预测、室外定位": "Time-domain channel prediction, frequency-domain channel prediction, outdoor localization"
+ "时域信道预测、频域信道预测、室外定位": "Time-domain channel prediction, frequency-domain channel prediction, outdoor localization",
+ "时序CSI预测、空间/频域CSI重建": "Temporal CSI prediction, spatial/frequency CSI reconstruction",
+ "多频段射频图预测、缺失值补全": "Multi-band radio map prediction and imputation"
 }

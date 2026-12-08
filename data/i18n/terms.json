@@ -99,7 +99,8 @@
   "频谱图（IQ 转时频图）": "Spectrograms (IQ → time–frequency images)",
   "频谱图＋WiFi/5G CSI": "Spectrograms + WiFi / 5G CSI",
   "频谱图／空频域CSI": "Spectrograms / space–frequency-domain CSI",
-  "其他": "Other"
+  "其他": "Other",
+  "射频图＋建筑图＋元数据＋文本提示": "Radio map + building map + metadata + text prompt"
  },
  "attn": {
   "12层Transformer全局注意力＋稀疏MoE": "12-layer Transformer global attention + sparse MoE",
@@ -187,7 +188,9 @@
   "频率引导S-R MoE Transformer": "Frequency-guided S-R MoE Transformer",
   "共享预测状态空间（时空掩码重建＋跨模态对齐）＋低秩适配动力学骨干": "Shared predictive state space (spatio-temporal masked reconstruction + cross-modal alignment) + low-rank adaptation of the dynamics backbone",
   "共享Transformer编码器＋跨注意力解码器": "Shared Transformer encoder + cross-attention decoder",
-  "冻结WFM主干＋路由适配器特征组合": "Frozen WFM backbone + routing adapter for feature composition"
+  "冻结WFM主干＋路由适配器特征组合": "Frozen WFM backbone + routing adapter for feature composition",
+  "DiT全局注意力＋频率感知MoE": "DiT global attention + frequency-aware MoE",
+  "去噪U-Net交叉注意力＋CLIP文本编码器": "Denoising U-Net cross-attention + CLIP text encoder"
  },
  "attn_family": {
   "全局 Transformer 注意力": "Global Transformer attention",
@@ -234,7 +237,9 @@
   "—": "—",
   "✓": "✓",
   "三维正弦位置编码（时/空/频）": "3-D sinusoidal positional encoding (time / space / frequency)",
-  "×（RF元数据条件）": "× (conditioned on RF metadata)"
+  "×（RF元数据条件）": "× (conditioned on RF metadata)",
+  "×（频段正余弦编码）": "× (sinusoidal frequency encoding)",
+  "×（正弦元数据编码）": "× (sinusoidal metadata encoding)"
  },
  "category": {
   "多模态模型": "Multimodal model",
