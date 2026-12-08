@@ -1,40 +1,40 @@
 {
-  "notes": {
-    "发表时间": {
-      "item": "Publication date",
-      "desc": "For formally published papers, the online publication or issue date of the version of record is used. Conference records may use the conference date; preprints use the date on which the first arXiv version was posted. The basis and source link for every entry are given in the full bibliography."
-    },
-    "排序": {
-      "item": "Ordering",
-      "desc": "Tables are ordered by publication date, oldest first, matching the code order; the website defaults to newest first. Where the source gives only a month or a year, the month or year is shown and the first day of that month or year is used as the sort key; entries sharing a sort key keep their original order."
-    },
-    "第一作者单位": {
-      "item": "First-author institution",
-      "desc": "Taken from the first author in the byline; where the first author lists several affiliations, the one listed first is used and the remainder are recorded in the affiliation field of the data file. The institution is taken from the author block and affiliation footnotes on the first page, and cross-checked against the institutional e-mail domain."
-    },
-    "原文编号": {
-      "item": "Original codes",
-      "desc": "N001–N103 denote native wireless foundation models and P001–P087 adapted pre-trained models. The two groups are numbered independently, oldest first, starting at 001 with three-digit zero padding; the original code is kept in the orig_code field of the data file for cross-reference with existing tables and report PDFs."
-    },
-    "含帧结构先验的 PE": {
-      "item": "PE with frame-structure priors",
-      "desc": "Indicates whether the positional encoding exploits the wireless frame structure, such as slots, subcarriers, or antenna layout. The text in parentheses after × gives the positional encoding actually used."
-    },
-    "异构 CSI": {
-      "item": "Heterogeneous CSI",
-      "desc": "Indicates whether the model can handle CSI inputs with different numbers of antennas, bandwidths, or subcarriers. ✓ = yes, × = no."
-    },
-    "预训练模型类别": {
-      "item": "Pre-trained model category",
-      "desc": "Listed by model category: language, vision, vision-language, multimodal, and so on. LLM agents call models through prompting; architecture transfer means reusing a large-model architecture and pre-training it on wireless data."
-    },
-    "参数量": {
-      "item": "Parameter count",
-      "desc": "Native wireless foundation models are reported in M (million); entries originally given in B are converted at 1 B = 1000 M; a slash separates different model sizes within one work. For adapted pre-trained models, backbone, total, and trainable parameter counts are distinguished."
-    },
-    "数量单位与符号": {
-      "item": "Units and symbols",
-      "desc": "Parameter counts are given in M (million); sample sizes keep K = thousand, M = million, B = billion. “—” means not stated in the source or not applicable."
-    }
+ "notes": {
+  "发表时间": {
+   "item": "Publication date",
+   "desc": "For formally published papers, the online publication or issue date of the version of record is used. Conference records may use the conference date; preprints use the date on which the first arXiv version was posted. The basis and source link for every entry are given in the full bibliography."
+  },
+  "排序": {
+   "item": "Ordering",
+   "desc": "Tables are ordered by publication date, oldest first, matching the code order; the website defaults to newest first. Where the source gives only a month or a year, the month or year is shown and the first day of that month or year is used as the sort key; entries sharing a sort key keep their original order."
+  },
+  "第一作者单位": {
+   "item": "First-author institution",
+   "desc": "Taken from the first author in the byline; where the first author lists several affiliations, the one listed first is used and the remainder are recorded in the affiliation field of the data file. The institution is taken from the author block and affiliation footnotes on the first page, and cross-checked against the institutional e-mail domain."
+  },
+  "原文编号": {
+   "item": "Original codes",
+   "desc": "N001–N106 denote native wireless foundation models and P001–P087 adapted pre-trained models. The two groups are numbered independently, oldest first, starting at 001 with three-digit zero padding; the original code is kept in the orig_code field of the data file for cross-reference with existing tables and report PDFs."
+  },
+  "含帧结构先验的 PE": {
+   "item": "PE with frame-structure priors",
+   "desc": "Indicates whether the positional encoding exploits the wireless frame structure, such as slots, subcarriers, or antenna layout. The text in parentheses after × gives the positional encoding actually used."
+  },
+  "异构 CSI": {
+   "item": "Heterogeneous CSI",
+   "desc": "Indicates whether the model can handle CSI inputs with different numbers of antennas, bandwidths, or subcarriers. ✓ = yes, × = no."
+  },
+  "预训练模型类别": {
+   "item": "Pre-trained model category",
+   "desc": "Listed by model category: language, vision, vision-language, multimodal, and so on. LLM agents call models through prompting; architecture transfer means reusing a large-model architecture and pre-training it on wireless data."
+  },
+  "参数量": {
+   "item": "Parameter count",
+   "desc": "Native wireless foundation models are reported in M (million); entries originally given in B are converted at 1 B = 1000 M; a slash separates different model sizes within one work. For adapted pre-trained models, backbone, total, and trainable parameter counts are distinguished."
+  },
+  "数量单位与符号": {
+   "item": "Units and symbols",
+   "desc": "Parameter counts are given in M (million); sample sizes keep K = thousand, M = million, B = billion. “—” means not stated in the source or not applicable."
   }
+ }
 }

@@ -13,9 +13,9 @@ tasks**, together with full bibliographic sources.
 > 📦 **Structured data**: [data/models.json](https://cdn.jsdelivr.net/gh/SJTU-WirelessAI-Lab/Communication-Foundation-Models@main/data/models.json) (jsDelivr CDN, served as `application/json`, ready to fetch)
 > ⚖️ **License**: data and documentation [CC BY 4.0](LICENSE), site code [MIT](LICENSE-CODE) — please retain attribution when reusing or redistributing
 
-The index currently covers **190** papers spanning **2024-01 – 2026-11**, with **76** first-author institutions in **17** countries/regions: **103** native wireless foundation models (N001–N103) and **87** adapted pre-trained models (P001–P087).
+The index currently covers **193** papers spanning **2024-01 – 2026-12**, with **76** first-author institutions in **17** countries/regions: **106** native wireless foundation models (N001–N106) and **87** adapted pre-trained models (P001–P087).
 
-**Parameter scale.** Among entries with a publicly comparable parameter count (73 native, 38 adapted), the median is **38.6 M** for native models and **264.6 M** for adapted models — a gap of about **6.8×**. Native models are mostly lightweight and task-specific, whereas adapted models inherit the hundred-million to billion scale of language and vision backbones.
+**Parameter scale.** Among entries with a publicly comparable parameter count (75 native, 38 adapted), the median is **40.7 M** for native models and **264.6 M** for adapted models — a gap of about **6.5×**. Native models are mostly lightweight and task-specific, whereas adapted models inherit the hundred-million to billion scale of language and vision backbones.
 
 ![Cumulative distribution of parameter counts](assets/fig-params-cdf-en.png)
 
@@ -28,7 +28,7 @@ The index currently covers **190** papers spanning **2024-01 – 2026-11**, with
 ## Contents
 
 - [Overview](#overview)
-- [Native wireless foundation models](#native-wireless-foundation-models-103)
+- [Native wireless foundation models](#native-wireless-foundation-models-106)
 - [Adapted pre-trained models](#adapted-pre-trained-models-87)
 - [Abbreviations](#abbreviations)
 - [Table notes (statistical conventions)](#table-notes-statistical-conventions)
@@ -42,9 +42,9 @@ The index currently covers **190** papers spanning **2024-01 – 2026-11**, with
 
 | Category | Entries | Code range | Time span | Representative route |
 |---|---|---|---|---|
-| Native wireless foundation models | 103 | N001–N103 | 2024-01 – 2026-11 | Dedicated backbones pre-trained from scratch on wireless data (CSI / IQ / multipath) |
+| Native wireless foundation models | 106 | N001–N106 | 2024-01 – 2026-12 | Dedicated backbones pre-trained from scratch on wireless data (CSI / IQ / multipath) |
 | Adapted pre-trained models | 87 | P001–P087 | 2024-05 – 2026-10 | Language / vision / multimodal backbones reused with lightweight fine-tuning or prompt adaptation |
-| **Total** | **190** | — | 2024-01 – 2026-11 | — |
+| **Total** | **193** | — | 2024-01 – 2026-12 | — |
 
 ### Distribution
 
@@ -52,10 +52,10 @@ The index currently covers **190** papers spanning **2024-01 – 2026-11**, with
 
 | Input representation | Entries | Share |
 |---|---|---|
-| CSI | 65 | 63% |
-| Vision / Multimodal | 23 | 22% |
-| IQ / Spectrum | 13 | 13% |
-| Other | 13 | 13% |
+| CSI | 67 | 63% |
+| Vision / Multimodal | 24 | 23% |
+| Other | 14 | 13% |
+| IQ / Spectrum | 13 | 12% |
 | CIR | 4 | 4% |
 | Time Series | 1 | 1% |
 
@@ -63,14 +63,14 @@ The index currently covers **190** papers spanning **2024-01 – 2026-11**, with
 
 | Backbone type | Entries | Share |
 |---|---|---|
-| Global Transformer attention | 60 | 58% |
-| Other | 17 | 17% |
-| Sparse / MoE Transformer | 10 | 10% |
-| Non-attention backbone (CNN / SSM) | 9 | 9% |
+| Global Transformer attention | 61 | 58% |
+| Other | 19 | 18% |
+| Sparse / MoE Transformer | 10 | 9% |
+| Non-attention backbone (CNN / SSM) | 9 | 8% |
 | Local / axial attention | 5 | 5% |
 | Linear / SSM (Mamba) | 2 | 2% |
 
-Of the 103 native models, **39** (38%) state that they can handle heterogeneous CSI (varying numbers of antennas, bandwidths, or subcarriers); 19 explicitly do not, and the remaining 45 are unlabelled.
+Of the 106 native models, **40** (38%) state that they can handle heterogeneous CSI (varying numbers of antennas, bandwidths, or subcarriers); 19 explicitly do not, and the remaining 47 are unlabelled.
 
 **Adapted models · pre-trained backbone family**
 
@@ -106,16 +106,16 @@ Of the 103 native models, **39** (38%) state that they can handle heterogeneous 
 
 | Institution | Entries |
 |---|---|
-| Peking University | 21 |
+| Peking University | 22 |
 | Southeast University | 19 |
 | Tsinghua University | 12 |
 | University of Calgary | 8 |
 | Beijing University of Posts and Telecommunications | 8 |
 | Arizona State University | 5 |
+| Shanghai Jiao Tong University | 5 |
 | Peng Cheng Laboratory | 4 |
 | Beijing Jiaotong University | 4 |
 | Zhejiang University | 4 |
-| Shanghai Jiao Tong University | 4 |
 | Queen Mary University of London | 4 |
 | Xidian University | 4 |
 | Nanjing University of Aeronautics and Astronautics | 3 |
@@ -124,6 +124,7 @@ Of the 103 native models, **39** (38%) state that they can handle heterogeneous 
 | Imperial College London | 3 |
 | Seoul National University | 3 |
 | The Hong Kong University of Science and Technology | 3 |
+| Yonsei University | 3 |
 | Nanjing University | 3 |
 | Huazhong University of Science and Technology | 3 |
 | Nokia Bell Labs | 2 |
@@ -134,7 +135,6 @@ Of the 103 native models, **39** (38%) state that they can handle heterogeneous 
 | Khalifa University | 2 |
 | Xi'an Jiaotong University | 2 |
 | The University of Hong Kong | 2 |
-| Yonsei University | 2 |
 | University of Luxembourg | 2 |
 | KTH Royal Institute of Technology | 2 |
 | Korea University | 2 |
@@ -142,7 +142,7 @@ Of the 103 native models, **39** (38%) state that they can handle heterogeneous 
 
 ---
 
-## Native wireless foundation models (103)
+## Native wireless foundation models (106)
 
 Dedicated backbones that take wireless data (CSI / IQ / multipath) as input and are pre-trained or trained from scratch on wireless data. Ordered by publication date, oldest first, matching the code order.
 
@@ -246,11 +246,14 @@ Dedicated backbones that take wireless data (CSI / IQ / multipath) as input and 
 | N096 | **AWM** | 2026-10-16 | Zhejiang University | CSI | ✓ | 6.38 | Channel acquisition (in-band interpolation, cross-band prediction), wireless positioning |
 | N097 | **ReQuestNet** | 2026-10-19 | Qualcomm AI Research | Time–frequency-domain resource-grid CSI | ✓ | about 1.2 + 0.6 × number of refinement modules | 5G NR channel estimation |
 | N098 | **WiPo** | 2026-11-01 | Peking University | CSI, vision + CSI | ✓ | — | Cooperative sensing, semantic feature transmission |
-| N099 | **AirFM-DDA** | 2026-11-09 | Shanghai Jiao Tong University | Delay–Doppler–angle-domain CSI | ✓ | 62.6–140.5 | Channel estimation, channel prediction, beam prediction, LoS classification |
-| N100 | **ConsisFormer** | 2026-11-11 | Peng Cheng Laboratory | Space–time–frequency-domain CSI | × | 9.6 | Channel prediction, beam prediction, positioning, LoS classification |
-| N101 | **AWF** | 2026-11-12 | Nanyang Technological University | Channel gains / noise / constraint sets | — | — | Adversarial water-filling power / resource allocation |
-| N102 | **WiFo-R** | 2026-11-14 | Peking University | CSI | ✓ | 26.4 | Channel estimation, channel prediction, CSI feedback, LoS/NLoS identification |
-| N103 | **WiFo-D** | 2026-11-19 | Peking University | CSI | ✓ | 16.0 | CSI feedback, channel prediction, beam management, wireless positioning |
+| N099 | **Channels4World** | 2026-11-08 | Yonsei University | Other | — | — | Pre-training and cross-environment generalization evaluation of wireless foundation models |
+| N100 | **AirFM-DDA** | 2026-11-09 | Shanghai Jiao Tong University | Delay–Doppler–angle-domain CSI | ✓ | 62.6–140.5 | Channel estimation, channel prediction, beam prediction, LoS classification |
+| N101 | **ConsisFormer** | 2026-11-11 | Peng Cheng Laboratory | Space–time–frequency-domain CSI | × | 9.6 | Channel prediction, beam prediction, positioning, LoS classification |
+| N102 | **AWF** | 2026-11-12 | Nanyang Technological University | Channel gains / noise / constraint sets | — | — | Adversarial water-filling power / resource allocation |
+| N103 | **WiFo-R** | 2026-11-14 | Peking University | CSI | ✓ | 26.4 | Channel estimation, channel prediction, CSI feedback, LoS/NLoS identification |
+| N104 | **WiFo-D** | 2026-11-19 | Peking University | CSI | ✓ | 16.0 | CSI feedback, channel prediction, beam management, wireless positioning |
+| N105 | **FoCI-UniX** | 2026-12-01 | Shanghai Jiao Tong University | CSI | ✓ | 40.7（B）/7.7（S） | Cross-band CSI reconstruction, multi-rate CSI feedback, target-band beam prediction |
+| N106 | **WiFo-MiWorld** | 2026-12-03 | Peking University | CSI, vision + CSI | — | 115.09 (total) / 13.21 (trainable) | RGB generation, channel prediction, ego-trajectory planning |
 
 > Note: 6G-Oriented CSI-Based Multi-Modal… (N002) — ViT backbone 42.6 M; downstream MLP adapter about 0.5 M.
 > Note: WiFo (N007) — WiFo-Large 86.1 M; the family also has Tiny 0.3 / Little 1.4 / Small 5.5 / Base 21.6 M.
@@ -269,8 +272,10 @@ Dedicated backbones that take wireless data (CSI / IQ / multipath) as input and 
 > Note: LWMa (N095) — Distributed deployment: 0.77 M at the UE + 0.33 M at the BS (Table VI, varies slightly by task).
 > Note: AWM (N096) — 6.38 M in the default configuration; the 15 ResMLP baselines total 32.1 M.
 > Note: WiPo (N098) — Unified backbone; adapting to a new task adds only about 1–2 M parameters.
-> Note: WiFo-R (N102) — 26.40 M with the shared recurrent structure; 87.85 M when stacked without sharing (Table V).
-> Note: WiFo-D (N103) — Large variant 15.999 M; five sizes spanning 0.263–15.999 M.
+> Note: WiFo-R (N103) — 26.40 M with the shared recurrent structure; 87.85 M when stacked without sharing (Table V).
+> Note: WiFo-D (N104) — Large variant 15.999 M; five sizes spanning 0.263–15.999 M.
+> Note: FoCI-UniX (N105) — Default B model 40.7 M; S model 7.7 M; CSI-feedback adaptation 56.45 M.
+> Note: WiFo-MiWorld (N106) — 115.09 M total; 13.21 M trainable (LoRA).
 ---
 
 ## Adapted pre-trained models (87)
@@ -458,7 +463,7 @@ Language / vision / vision-language / multimodal backbones or agents reused for 
 | Publication date | For formally published papers, the online publication or issue date of the version of record is used. Conference records may use the conference date; preprints use the date on which the first arXiv version was posted. The basis and source link for every entry are given in the full bibliography. |
 | Ordering | Tables are ordered by publication date, oldest first, matching the code order; the website defaults to newest first. Where the source gives only a month or a year, the month or year is shown and the first day of that month or year is used as the sort key; entries sharing a sort key keep their original order. |
 | First-author institution | Taken from the first author in the byline; where the first author lists several affiliations, the one listed first is used and the remainder are recorded in the affiliation field of the data file. The institution is taken from the author block and affiliation footnotes on the first page, and cross-checked against the institutional e-mail domain. |
-| Original codes | N001–N103 denote native wireless foundation models and P001–P087 adapted pre-trained models. The two groups are numbered independently, oldest first, starting at 001 with three-digit zero padding; the original code is kept in the orig_code field of the data file for cross-reference with existing tables and report PDFs. |
+| Original codes | N001–N106 denote native wireless foundation models and P001–P087 adapted pre-trained models. The two groups are numbered independently, oldest first, starting at 001 with three-digit zero padding; the original code is kept in the orig_code field of the data file for cross-reference with existing tables and report PDFs. |
 | PE with frame-structure priors | Indicates whether the positional encoding exploits the wireless frame structure, such as slots, subcarriers, or antenna layout. The text in parentheses after × gives the positional encoding actually used. |
 | Heterogeneous CSI | Indicates whether the model can handle CSI inputs with different numbers of antennas, bandwidths, or subcarriers. ✓ = yes, × = no. |
 | Pre-trained model category | Listed by model category: language, vision, vision-language, multimodal, and so on. LLM agents call models through prompting; architecture transfer means reusing a large-model architecture and pre-training it on wireless data. |
@@ -473,7 +478,7 @@ Language / vision / vision-language / multimodal backbones or agents reused for 
 - **Data sources**: Entry information is taken from the papers themselves and from publisher records; fields are normalised and released as [`data/models.json`](data/models.json), ready for citation or further processing.
 - **Verification**: For every entry, the publication date and first-author institution are backed by a source link, using publisher records, OpenAlex DOI records, and institutional e-mail domains.
 - **Deduplication**: Where a work exists as both a preprint and a version of record, or as both a conference and a journal paper, only the formally published version is kept, in the order journal > conference > arXiv. Two distinct papers on the same model (for example an IEEE Network letter and a JSAC paper) are kept as separate entries, with parameter counts and tasks checked against each paper; follow-up work with a different technical route (such as WiFo-2 or CSI-CLIP++) is likewise retained.
-- **Codes**: N001–N103 are native wireless foundation models and P001–P087 adapted pre-trained models, numbered independently in each group. Codes follow **publication date, oldest first**, starting at 001 with three-digit zero padding (N001, P001, …); dates known only to the month or year are sorted by the first day of that month or year, and entries sharing a sort key keep their original order. Original codes are preserved in the `orig_code` field for cross-reference with existing tables and report PDFs.
+- **Codes**: N001–N106 are native wireless foundation models and P001–P087 adapted pre-trained models, numbered independently in each group. Codes follow **publication date, oldest first**, starting at 001 with three-digit zero padding (N001, P001, …); dates known only to the month or year are sorted by the first day of that month or year, and entries sharing a sort key keep their original order. Original codes are preserved in the `orig_code` field for cross-reference with existing tables and report PDFs.
 - **Units**: Parameter counts are converted to **M (million)**; entries given in B are converted at 1 B = 1000 M (for example 2.4 B → 2400 M), and the unit is not repeated in the tables.
 - **Missing values**: Fields not disclosed in the source are shown as “—” and are not estimated; disclosed parameter counts enter the scale statistics and figures at their stated values, and all figures follow the abstracts, tables, and experimental sections of the original papers.
 
@@ -526,4 +531,4 @@ This repository uses a **split license** for data and code:
 
 ---
 
-© 2026 SJTU-WirelessAI-Lab · Data current as of 2026-11
+© 2026 SJTU-WirelessAI-Lab · Data current as of 2026-12

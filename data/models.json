@@ -2,14 +2,14 @@
  "meta": {
   "title": "无线通信基座模型索引",
   "subtitle": "Wireless Foundation Models",
-  "total": 190,
-  "native": 103,
+  "total": 193,
+  "native": 106,
   "adapted": 87,
   "first_month": "2024-01",
-  "last_month": "2026-11",
+  "last_month": "2026-12",
   "org_count": 76,
   "country_count": 17,
-  "supplement_count": 51
+  "supplement_count": 54
  },
  "models": [
   {
@@ -3478,7 +3478,7 @@
    "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
-   "code": "N099",
+   "code": "N100",
    "orig_code": "N20",
    "name": "AirFM-DDA",
    "kind": "native",
@@ -3512,7 +3512,7 @@
    "url": "https://doi.org/10.1109/tnse.2026.3751509"
   },
   {
-   "code": "N100",
+   "code": "N101",
    "orig_code": "N12",
    "name": "ConsisFormer",
    "kind": "native",
@@ -3546,7 +3546,7 @@
    "url": "https://doi.org/10.1109/jstsp.2026.3753091"
   },
   {
-   "code": "N101",
+   "code": "N102",
    "orig_code": "N18",
    "name": "AWF",
    "kind": "native",
@@ -3580,7 +3580,7 @@
    "url": "https://doi.org/10.1109/jstsp.2026.3753083"
   },
   {
-   "code": "N102",
+   "code": "N103",
    "orig_code": "N104",
    "name": "WiFo-R",
    "kind": "native",
@@ -3619,7 +3619,7 @@
    "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
-   "code": "N103",
+   "code": "N104",
    "orig_code": "N83",
    "name": "WiFo-D",
    "kind": "native",
@@ -6350,6 +6350,123 @@
    "first_author": "Pranshav Gajjar",
    "venue": "IEEE Transactions on Machine Learning in Communications and Networking. 2026. vol. 4. pp. 1761-1775. DOI: 10.1109/tmlcn.2026.3748056.",
    "url": "https://doi.org/10.1109/tmlcn.2026.3748056"
+  },
+  {
+   "code": "N105",
+   "orig_code": "NEW1",
+   "name": "FoCI-UniX",
+   "kind": "native",
+   "date": "2026-12-01",
+   "month": "2026-12",
+   "affiliation": "School of Information Science and Electronic Engineering, Shanghai Jiao Tong University, Shanghai, China",
+   "org": "上海交通大学",
+   "country": "CN",
+   "country_label": "中国",
+   "input": "CSI",
+   "input_tags": [
+    "CSI"
+   ],
+   "attn": "共享Transformer编码器＋跨注意力解码器",
+   "attn_family": "全局 Transformer 注意力",
+   "pe": "×（RF元数据条件）",
+   "pe_prior": "no",
+   "dataset": "Sionna RT（LA、BME/D4/EMB）、3GPP QuaDRiGa（UMa/RMa/InH/InF/UMi）、DeepMIMO（City 0–19、ASU campus）",
+   "data_size": "RT每频段203K；3GPP每频段300K；DeepMIMO 3.5GHz 1,385K、28GHz 1,303K",
+   "params_raw": "40.7（默认B）/7.7（S）；反馈适配56.45",
+   "params_M": 40.7,
+   "params_min_M": 7.7,
+   "params_M_text": "40.7（B）/7.7（S）",
+   "tasks": "跨频段CSI重建、多码率CSI反馈、目标频段波束预测",
+   "hetero": "yes",
+   "hetero_raw": "✓",
+   "title": "FoCI-UniX: A Unified Foundation Model for Cross-Band CSI Reconstruction",
+   "authors": "Zihang Zeng, Hongpu Zhang, Shu Sun, Ruifeng Gao, Tongjia Zhang, Feng Yang",
+   "first_author": "Zihang Zeng",
+   "venue": "arXiv:2612.01592, 2026.",
+   "url": "https://arxiv.org/abs/2612.01592",
+   "supplement": true,
+   "zotero": "F36KAZXK",
+   "params_note": "默认B模型40.7 M；S模型7.7 M；CSI反馈适配56.45 M",
+   "verified": "full-text",
+   "verified_note": "2026-12-08 依据 arXiv HTML 全文核对，含第一作者单位与参数量"
+  },
+  {
+   "code": "N106",
+   "orig_code": "NEW2",
+   "name": "WiFo-MiWorld",
+   "kind": "native",
+   "date": "2026-12-03",
+   "month": "2026-12",
+   "affiliation": "State Key Laboratory of Photonics and Communications, School of Electronics, Peking University, Beijing, China",
+   "org": "北京大学",
+   "country": "CN",
+   "country_label": "中国",
+   "input": "CSI、视觉+CSI",
+   "input_tags": [
+    "CSI",
+    "视觉/多模态"
+   ],
+   "attn": "共享预测状态空间（时空掩码重建＋跨模态对齐）＋低秩适配动力学骨干",
+   "attn_family": "其他",
+   "pe": "—",
+   "pe_prior": "na",
+   "dataset": "SynthSoM（Suburban Fork D1–D8；泛化集D9–D10）",
+   "data_size": "D1–D8各12,000对RGB–CSI帧；D9–D10各9,000适配＋2,000测试",
+   "params_raw": "115.09（总）/13.21（可训练）",
+   "params_M": 115.09,
+   "params_min_M": 13.21,
+   "params_M_text": "115.09（总）/13.21（可训练）",
+   "tasks": "RGB生成、信道预测、自车轨迹规划",
+   "hetero": "na",
+   "hetero_raw": "—",
+   "title": "WiFo-MiWorld: Multimodal Sensing and Communication World Model with Wireless Foundation Model",
+   "authors": "Xuanyu Liu, Xiang Cheng",
+   "first_author": "Xuanyu Liu",
+   "venue": "arXiv:2612.04901, 2026.",
+   "url": "https://arxiv.org/abs/2612.04901",
+   "supplement": true,
+   "zotero": "TPAM9578",
+   "params_note": "总参数115.09 M；可训练13.21 M（LoRA）",
+   "verified": "full-text",
+   "verified_note": "2026-12-08 依据 arXiv HTML 全文核对，含第一作者单位与参数量"
+  },
+  {
+   "code": "N099",
+   "orig_code": "NEW3",
+   "name": "Channels4World",
+   "kind": "native",
+   "date": "2026-11-08",
+   "month": "2026-11",
+   "affiliation": "School of Integrated Technology, Yonsei University, Seoul, Korea",
+   "org": "延世大学",
+   "country": "KR",
+   "country_label": "韩国",
+   "input": "其他",
+   "input_tags": [
+    "其他"
+   ],
+   "attn": "—",
+   "attn_family": "其他",
+   "pe": "—",
+   "pe_prior": "na",
+   "dataset": "Channels4World（自建10万室外RF场景，3.5/7 GHz）",
+   "data_size": "52.43B BS–UE对；104.86B频点评估；29.14 TB；90K/10K场景划分",
+   "params_raw": "—",
+   "params_M": null,
+   "params_min_M": null,
+   "params_M_text": "—",
+   "tasks": "无线基座模型预训练与跨环境泛化评测",
+   "hetero": "na",
+   "hetero_raw": "—",
+   "title": "CHANNELS4WORLD: An Environment-Scale Dataset for Wireless Foundation Models",
+   "authors": "Joonkyu Jang, Hyung-Joo Moon, Kwang Soon Kim, Seong-Lyun Kim, Jakob Hoydis, Robert W. Heath Jr., Chan-Byoung Chae",
+   "first_author": "Joonkyu Jang",
+   "venue": "arXiv:2611.11428, 2026.",
+   "url": "https://arxiv.org/abs/2611.11428",
+   "supplement": true,
+   "zotero": "SP6SL5ZX",
+   "verified": "abstract",
+   "verified_note": "2026-12-08 依据 arXiv 摘要核对；数据集类工作"
   }
  ],
  "abbreviations": [
@@ -6669,7 +6786,7 @@
   },
   {
    "item": "原文编号",
-   "desc": "N001–N103 对应原生无线大模型，P001–P087 对应预训练大模型适配。两组各自独立编号，按发表时间从旧到新编排，最早的一条为 001，统一三位补零；原始编号见数据文件的 orig_code 字段，便于与既有表格、报告 PDF 对照。"
+   "desc": "N001–N106 对应原生无线大模型，P001–P087 对应预训练大模型适配。两组各自独立编号，按发表时间从旧到新编排，最早的一条为 001，统一三位补零；原始编号见数据文件的 orig_code 字段，便于与既有表格、报告 PDF 对照。"
   },
   {
    "item": "含帧结构先验的 PE",
