@@ -813,12 +813,12 @@
    "title": "Filter-and-Attend: Wireless Channel Foundation Model with Noise-Plus-Interference Suppression Structure",
    "authors": "Yuwei Wang, Li Sun, Tingting Yang, Yuxuan Shi, Maged Elkashlan, Xiao Tang",
    "first_author": "Yuwei Wang",
-   "venue": "arXiv:2509.15993, 2026 (v2; v1 2025).",
+   "venue": "arXiv:2509.15993, 2025 (v2 revised 2026-01).",
    "url": "https://arxiv.org/abs/2509.15993",
    "supplement": true,
    "zotero": "",
    "verified": "full-text",
-   "verified_note": "2026-12-08 依据 arXiv HTML 全文核对，含作者单位、21场景与下游任务；未披露主干参数量"
+   "verified_note": "2026-12-08 依据 arXiv 元数据与全文核对：无 journal_ref、无正式 DOI，仅 arXiv 预印本；v1 2025-09-19，v2 2026-01-08；含作者单位、21场景与下游任务，未披露主干参数量"
   },
   {
    "code": "N024",
