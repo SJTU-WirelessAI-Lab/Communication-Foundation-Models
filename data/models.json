@@ -2,14 +2,14 @@
  "meta": {
   "title": "无线通信基座模型索引",
   "subtitle": "Wireless Foundation Models",
-  "total": 193,
-  "native": 106,
+  "total": 195,
+  "native": 108,
   "adapted": 87,
   "first_month": "2024-01",
   "last_month": "2026-12",
   "org_count": 76,
   "country_count": 17,
-  "supplement_count": 54
+  "supplement_count": 56
  },
  "models": [
   {
@@ -784,6 +784,44 @@
   },
   {
    "code": "N023",
+   "orig_code": "NEW-A",
+   "name": "Filter-and-Attend",
+   "kind": "native",
+   "date": "2025-09-19",
+   "month": "2025-09",
+   "affiliation": "Pengcheng Laboratory, Shenzhen, China",
+   "org": "鹏城实验室",
+   "country": "CN",
+   "country_label": "中国",
+   "input": "空时频域CSI",
+   "input_tags": [
+    "CSI"
+   ],
+   "attn": "全局注意力",
+   "attn_family": "全局 Transformer 注意力",
+   "pe": "×",
+   "pe_prior": "no",
+   "dataset": "DeepMIMO（21场景：预训练15＋下游6）",
+   "data_size": "每场景2,000 BS–UE样本；下游训练比例5%–80%",
+   "params_raw": "—",
+   "params_M": null,
+   "params_min_M": null,
+   "params_M_text": "—",
+   "tasks": "时域信道预测、频域信道预测、室外定位",
+   "hetero": "no",
+   "hetero_raw": "×",
+   "title": "Filter-and-Attend: Wireless Channel Foundation Model with Noise-Plus-Interference Suppression Structure",
+   "authors": "Yuwei Wang, Li Sun, Tingting Yang, Yuxuan Shi, Maged Elkashlan, Xiao Tang",
+   "first_author": "Yuwei Wang",
+   "venue": "arXiv:2509.15993, 2026 (v2; v1 2025).",
+   "url": "https://arxiv.org/abs/2509.15993",
+   "supplement": true,
+   "zotero": "",
+   "verified": "full-text",
+   "verified_note": "2026-12-08 依据 arXiv HTML 全文核对，含作者单位、21场景与下游任务；未披露主干参数量"
+  },
+  {
+   "code": "N024",
    "orig_code": "N44",
    "name": "掩码预训练定位模型",
    "kind": "native",
@@ -817,7 +855,7 @@
    "url": "https://doi.org/10.1088/1742-6596/3135/1/012037"
   },
   {
-   "code": "N024",
+   "code": "N025",
    "orig_code": "N45",
    "name": "WMLM",
    "kind": "native",
@@ -851,7 +889,7 @@
    "url": "https://arxiv.org/abs/2511.21707"
   },
   {
-   "code": "N025",
+   "code": "N026",
    "orig_code": "N47",
    "name": "WiCo-PG",
    "kind": "native",
@@ -885,7 +923,7 @@
    "url": "https://arxiv.org/abs/2511.15030"
   },
   {
-   "code": "N026",
+   "code": "N027",
    "orig_code": "N63",
    "name": "WTR",
    "kind": "native",
@@ -920,7 +958,7 @@
    "url": "https://doi.org/10.1109/ojcoms.2025.3636436"
   },
   {
-   "code": "N027",
+   "code": "N028",
    "orig_code": "N46",
    "name": "FM Wi-Fi Sensing",
    "kind": "native",
@@ -954,7 +992,7 @@
    "url": "https://arxiv.org/abs/2511.18792"
   },
   {
-   "code": "N028",
+   "code": "N029",
    "orig_code": "N79",
    "name": "WirelessGPT",
    "kind": "native",
@@ -993,7 +1031,7 @@
    "verified_note": "2026-11-27 依据本地全文 PDF 核对"
   },
   {
-   "code": "N029",
+   "code": "N030",
    "orig_code": "N70",
    "name": "Prompt-Enabled LAM",
    "kind": "native",
@@ -1027,7 +1065,7 @@
    "url": "https://doi.org/10.1109/jsac.2025.3643823"
   },
   {
-   "code": "N030",
+   "code": "N031",
    "orig_code": "N41",
    "name": "WMFM",
    "kind": "native",
@@ -1062,7 +1100,7 @@
    "url": "https://arxiv.org/abs/2512.23897"
   },
   {
-   "code": "N031",
+   "code": "N032",
    "orig_code": "N105",
    "name": "SoM",
    "kind": "native",
@@ -1100,7 +1138,7 @@
    "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
-   "code": "N032",
+   "code": "N033",
    "orig_code": "N98",
    "name": "Explainable Cross-Modal Foundation…",
    "kind": "native",
@@ -1139,7 +1177,7 @@
    "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
-   "code": "N033",
+   "code": "N034",
    "orig_code": "N81",
    "name": "Digital Twin-Based Channel Generat…",
    "kind": "native",
@@ -1178,7 +1216,7 @@
    "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
-   "code": "N034",
+   "code": "N035",
    "orig_code": "N39",
    "name": "WiFo-MUD",
    "kind": "native",
@@ -1212,7 +1250,7 @@
    "url": "https://arxiv.org/abs/2601.00612"
   },
   {
-   "code": "N035",
+   "code": "N036",
    "orig_code": "N38",
    "name": "CSI-MAE",
    "kind": "native",
@@ -1246,7 +1284,7 @@
    "url": "https://arxiv.org/abs/2601.03789"
   },
   {
-   "code": "N036",
+   "code": "N037",
    "orig_code": "N35",
    "name": "WiFo-E",
    "kind": "native",
@@ -1280,7 +1318,7 @@
    "url": "https://arxiv.org/abs/2601.09186"
   },
   {
-   "code": "N037",
+   "code": "N038",
    "orig_code": "N59",
    "name": "ICWLM",
    "kind": "native",
@@ -1314,7 +1352,7 @@
    "url": "https://doi.org/10.1109/tcomm.2026.3655778"
   },
   {
-   "code": "N038",
+   "code": "N039",
    "orig_code": "N32",
    "name": "HeterCSI",
    "kind": "native",
@@ -1348,7 +1386,7 @@
    "url": "https://arxiv.org/abs/2601.18200"
   },
   {
-   "code": "N039",
+   "code": "N040",
    "orig_code": "N34",
    "name": "WirelessJEPA",
    "kind": "native",
@@ -1382,7 +1420,7 @@
    "url": "https://arxiv.org/abs/2601.20190"
   },
   {
-   "code": "N040",
+   "code": "N041",
    "orig_code": "N33",
    "name": "RF-MatID",
    "kind": "native",
@@ -1416,7 +1454,7 @@
    "url": "https://arxiv.org/abs/2601.20377"
   },
   {
-   "code": "N041",
+   "code": "N042",
    "orig_code": "N30",
    "name": "MMFM4WCS",
    "kind": "native",
@@ -1450,7 +1488,7 @@
    "url": "https://arxiv.org/abs/2602.04016"
   },
   {
-   "code": "N042",
+   "code": "N043",
    "orig_code": "N29",
    "name": "AM-FM",
    "kind": "native",
@@ -1484,7 +1522,7 @@
    "url": "https://arxiv.org/abs/2602.11200"
   },
   {
-   "code": "N043",
+   "code": "N044",
    "orig_code": "N62",
    "name": "IQFM",
    "kind": "native",
@@ -1518,7 +1556,7 @@
    "url": "https://doi.org/10.1109/ojcoms.2026.3661435"
   },
   {
-   "code": "N044",
+   "code": "N045",
    "orig_code": "N50",
    "name": "Tiny-WiFo",
    "kind": "native",
@@ -1552,7 +1590,7 @@
    "url": "https://doi.org/10.1109/lwc.2026.3664439"
   },
   {
-   "code": "N045",
+   "code": "N046",
    "orig_code": "N93",
    "name": "RF-GPT",
    "kind": "native",
@@ -1592,7 +1630,7 @@
    "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
-   "code": "N046",
+   "code": "N047",
    "orig_code": "N25",
    "name": "WWM",
    "kind": "native",
@@ -1627,7 +1665,7 @@
    "url": "https://arxiv.org/abs/2603.25216"
   },
   {
-   "code": "N047",
+   "code": "N048",
    "orig_code": "N24",
    "name": "MCM",
    "kind": "native",
@@ -1661,7 +1699,7 @@
    "url": "https://doi.org/10.1109/mcom.001.2500406"
   },
   {
-   "code": "N048",
+   "code": "N049",
    "orig_code": "N23",
    "name": "WiMamba",
    "kind": "native",
@@ -1695,7 +1733,7 @@
    "url": "https://arxiv.org/abs/2603.26367"
   },
   {
-   "code": "N049",
+   "code": "N050",
    "orig_code": "N22",
    "name": "JEPA-MSAC",
    "kind": "native",
@@ -1729,7 +1767,7 @@
    "url": "https://arxiv.org/abs/2603.29796"
   },
   {
-   "code": "N050",
+   "code": "N051",
    "orig_code": "N21",
    "name": "GFM",
    "kind": "native",
@@ -1763,7 +1801,7 @@
    "url": "https://arxiv.org/abs/2604.07390"
   },
   {
-   "code": "N051",
+   "code": "N052",
    "orig_code": "N56",
    "name": "WiFo-CF",
    "kind": "native",
@@ -1797,7 +1835,7 @@
    "url": "https://doi.org/10.1109/twc.2026.3681311"
   },
   {
-   "code": "N052",
+   "code": "N053",
    "orig_code": "N89",
    "name": "FARM",
    "kind": "native",
@@ -1836,7 +1874,7 @@
    "params_note": "FARM-base 63.93 M（表 6）；另设 FARM-large"
   },
   {
-   "code": "N053",
+   "code": "N054",
    "orig_code": "N100",
    "name": "WiFo-MiSAC",
    "kind": "native",
@@ -1875,7 +1913,7 @@
    "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
-   "code": "N054",
+   "code": "N055",
    "orig_code": "N19",
    "name": "3D-RoPE",
    "kind": "native",
@@ -1909,7 +1947,7 @@
    "url": "https://arxiv.org/abs/2605.00968"
   },
   {
-   "code": "N055",
+   "code": "N056",
    "orig_code": "N17",
    "name": "Foundation Model（规模研究）",
    "kind": "native",
@@ -1943,7 +1981,7 @@
    "url": "https://arxiv.org/abs/2605.07266"
   },
   {
-   "code": "N056",
+   "code": "N057",
    "orig_code": "N92",
    "name": "SiFo",
    "kind": "native",
@@ -1981,7 +2019,7 @@
    "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
-   "code": "N057",
+   "code": "N058",
    "orig_code": "N90",
    "name": "PilotWiMAE",
    "kind": "native",
@@ -2020,7 +2058,7 @@
    "params_note": "编码器 1,594,658 参数（表 III/IV）"
   },
   {
-   "code": "N058",
+   "code": "N059",
    "orig_code": "N51",
    "name": "CSI-4CAST",
    "kind": "native",
@@ -2054,7 +2092,7 @@
    "url": "https://doi.org/10.1109/tmlcn.2026.3694830"
   },
   {
-   "code": "N059",
+   "code": "N060",
    "orig_code": "N85",
    "name": "LWM-CDE",
    "kind": "native",
@@ -2092,7 +2130,7 @@
    "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
-   "code": "N060",
+   "code": "N061",
    "orig_code": "N16",
    "name": "ComHymba",
    "kind": "native",
@@ -2126,7 +2164,7 @@
    "url": "https://arxiv.org/abs/2605.23468"
   },
   {
-   "code": "N061",
+   "code": "N062",
    "orig_code": "N49",
    "name": "Multimodal-WFMs",
    "kind": "native",
@@ -2161,7 +2199,7 @@
    "url": "https://doi.org/10.1109/icc59461.2026.11587642"
   },
   {
-   "code": "N062",
+   "code": "N063",
    "orig_code": "N37",
    "name": "LWM-Spectro",
    "kind": "native",
@@ -2195,7 +2233,7 @@
    "url": "https://doi.org/10.1109/icc59461.2026.11587404"
   },
   {
-   "code": "N063",
+   "code": "N064",
    "orig_code": "N28",
    "name": "FM-RME",
    "kind": "native",
@@ -2229,7 +2267,7 @@
    "url": "https://doi.org/10.1109/icc59461.2026.11586874"
   },
   {
-   "code": "N064",
+   "code": "N065",
    "orig_code": "N26",
    "name": "LWM-Temporal",
    "kind": "native",
@@ -2263,7 +2301,7 @@
    "url": "https://doi.org/10.1109/icc59461.2026.11586824"
   },
   {
-   "code": "N065",
+   "code": "N066",
    "orig_code": "N15",
    "name": "SpikeWFM",
    "kind": "native",
@@ -2297,7 +2335,7 @@
    "url": "https://arxiv.org/abs/2606.00120"
   },
   {
-   "code": "N066",
+   "code": "N067",
    "orig_code": "N40",
    "name": "PFM",
    "kind": "native",
@@ -2331,7 +2369,7 @@
    "url": "https://doi.org/10.1109/tcomm.2026.3698937"
   },
   {
-   "code": "N067",
+   "code": "N068",
    "orig_code": "N14",
    "name": "RA-LWLM",
    "kind": "native",
@@ -2365,7 +2403,7 @@
    "url": "https://arxiv.org/abs/2606.01899"
   },
   {
-   "code": "N068",
+   "code": "N069",
    "orig_code": "N13",
    "name": "LatentWave",
    "kind": "native",
@@ -2400,7 +2438,46 @@
    "url": "https://arxiv.org/abs/2606.06373"
   },
   {
-   "code": "N069",
+   "code": "N070",
+   "orig_code": "NEW-B",
+   "name": "RAFC（轻量自适应特征组合）",
+   "kind": "native",
+   "date": "2026-06-09",
+   "month": "2026-06",
+   "affiliation": "Pengcheng Laboratory, Shenzhen, China",
+   "org": "鹏城实验室",
+   "country": "CN",
+   "country_label": "中国",
+   "input": "空时频域CSI",
+   "input_tags": [
+    "CSI"
+   ],
+   "attn": "冻结WFM主干＋路由适配器特征组合",
+   "attn_family": "其他",
+   "pe": "×",
+   "pe_prior": "na",
+   "dataset": "DeepMIMO（预训练16场景/3基站；下游City 9、City 16）＋便携SDR测试床",
+   "data_size": "预训练390K（312K/78K）；下游12K＋45K",
+   "params_raw": "主干0.57–6.80；RAFC 0.003–0.049",
+   "params_M": 6.8,
+   "params_min_M": 0.003,
+   "params_M_text": "主干0.57–6.80；RAFC 0.003–0.049",
+   "tasks": "信道估计、信道预测、波束预测、定位",
+   "hetero": "no",
+   "hetero_raw": "×",
+   "title": "Lightweight Adaptive Feature Composition for Heterogeneous Downstream Adaptation of Wireless Foundation Models",
+   "authors": "Yuxuan Shi, Tingting Yang, Li Sun, Liwen Jing, Kangning Ma, Yuwei Wang, Mengfan Zheng",
+   "first_author": "Yuxuan Shi",
+   "venue": "arXiv:2606.10277, 2026.",
+   "url": "https://arxiv.org/abs/2606.10277",
+   "supplement": true,
+   "zotero": "YSWTNJXB",
+   "params_note": "WGPT主干6.80 M＋RAFC 0.049 M；LWM v1.1主干2.47 M＋RAFC 0.012 M；ContraWiMAE主干0.57 M＋RAFC 0.003 M",
+   "verified": "full-text",
+   "verified_note": "2026-12-08 依据 arXiv HTML 全文核对，含三种backbone参数量、DeepMIMO规模与SDR测试床"
+  },
+  {
+   "code": "N071",
    "orig_code": "N8",
    "name": "HS-PINNnet",
    "kind": "native",
@@ -2434,7 +2511,7 @@
    "url": "https://arxiv.org/abs/2606.23730"
   },
   {
-   "code": "N070",
+   "code": "N072",
    "orig_code": "N10",
    "name": "CSI-CLIP++",
    "kind": "native",
@@ -2469,7 +2546,7 @@
    "url": "https://arxiv.org/abs/2606.25714"
   },
   {
-   "code": "N071",
+   "code": "N073",
    "orig_code": "N48",
    "name": "WiCo-MG",
    "kind": "native",
@@ -2503,7 +2580,7 @@
    "url": "https://doi.org/10.1038/s44459-026-00046-x"
   },
   {
-   "code": "N072",
+   "code": "N074",
    "orig_code": "N9",
    "name": "Foundation Models（早退机制）",
    "kind": "native",
@@ -2537,7 +2614,7 @@
    "url": "https://doi.org/10.1109/lcomm.2026.3710677"
   },
   {
-   "code": "N073",
+   "code": "N075",
    "orig_code": "N54",
    "name": "MUSE-FM",
    "kind": "native",
@@ -2571,7 +2648,7 @@
    "url": "https://doi.org/10.1109/twc.2026.3708709"
   },
   {
-   "code": "N074",
+   "code": "N076",
    "orig_code": "N6",
    "name": "FM-Receiver",
    "kind": "native",
@@ -2605,7 +2682,7 @@
    "url": "https://arxiv.org/abs/2607.12555"
   },
   {
-   "code": "N075",
+   "code": "N077",
    "orig_code": "N5",
    "name": "M3F-UAV",
    "kind": "native",
@@ -2640,7 +2717,7 @@
    "url": "https://arxiv.org/abs/2607.13678"
   },
   {
-   "code": "N076",
+   "code": "N078",
    "orig_code": "N4",
    "name": "WFM",
    "kind": "native",
@@ -2674,7 +2751,7 @@
    "url": "https://arxiv.org/abs/2607.16877"
   },
   {
-   "code": "N077",
+   "code": "N079",
    "orig_code": "N7",
    "name": "LMM-EMM",
    "kind": "native",
@@ -2708,7 +2785,7 @@
    "url": "https://doi.org/10.1109/twc.2026.3712362"
   },
   {
-   "code": "N078",
+   "code": "N080",
    "orig_code": "N2",
    "name": "JEPA-CFM",
    "kind": "native",
@@ -2742,7 +2819,7 @@
    "url": "https://arxiv.org/abs/2607.20202"
   },
   {
-   "code": "N079",
+   "code": "N081",
    "orig_code": "N1",
    "name": "FM（跨频段CSI重建）",
    "kind": "native",
@@ -2776,7 +2853,7 @@
    "url": "https://arxiv.org/abs/2607.22204"
   },
   {
-   "code": "N080",
+   "code": "N082",
    "orig_code": "N36",
    "name": "WiFo-M²",
    "kind": "native",
@@ -2811,7 +2888,7 @@
    "url": "https://doi.org/10.1109/tccn.2026.3717927"
   },
   {
-   "code": "N081",
+   "code": "N083",
    "orig_code": "N96",
    "name": "Point2Radio",
    "kind": "native",
@@ -2849,7 +2926,7 @@
    "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
-   "code": "N082",
+   "code": "N084",
    "orig_code": "N84",
    "name": "MultiPathFormer",
    "kind": "native",
@@ -2888,7 +2965,7 @@
    "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
-   "code": "N083",
+   "code": "N085",
    "orig_code": "N103",
    "name": "WiFo-INR",
    "kind": "native",
@@ -2927,7 +3004,7 @@
    "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
-   "code": "N084",
+   "code": "N086",
    "orig_code": "N80",
    "name": "A JEPA-Based Field-Layer World Mod…",
    "kind": "native",
@@ -2965,7 +3042,7 @@
    "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
-   "code": "N085",
+   "code": "N087",
    "orig_code": "N43",
    "name": "WiFo-2",
    "kind": "native",
@@ -2999,7 +3076,7 @@
    "url": "https://doi.org/10.1093/nsr/nwag500"
   },
   {
-   "code": "N086",
+   "code": "N088",
    "orig_code": "N87",
    "name": "Channel2World",
    "kind": "native",
@@ -3039,7 +3116,7 @@
    "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
-   "code": "N087",
+   "code": "N089",
    "orig_code": "N42",
    "name": "LASCO",
    "kind": "native",
@@ -3073,7 +3150,7 @@
    "url": "https://doi.org/10.1109/twc.2026.3726599"
   },
   {
-   "code": "N088",
+   "code": "N090",
    "orig_code": "N3",
    "name": "WMFM-OOD",
    "kind": "native",
@@ -3108,7 +3185,7 @@
    "url": "https://doi.org/10.1109/vtc2026-fall68024.2026.11758459"
   },
   {
-   "code": "N089",
+   "code": "N091",
    "orig_code": "N78",
    "name": "A Graph Foundation Model for Large…",
    "kind": "native",
@@ -3147,7 +3224,7 @@
    "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
-   "code": "N090",
+   "code": "N092",
    "orig_code": "N27",
    "name": "TokenCom",
    "kind": "native",
@@ -3181,7 +3258,7 @@
    "url": "https://doi.org/10.1007/s11432-026-5166-3"
   },
   {
-   "code": "N091",
+   "code": "N093",
    "orig_code": "N94",
    "name": "WM4ISAC",
    "kind": "native",
@@ -3219,7 +3296,7 @@
    "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
-   "code": "N092",
+   "code": "N094",
    "orig_code": "N11",
    "name": "CMLP",
    "kind": "native",
@@ -3253,7 +3330,7 @@
    "url": "https://doi.org/10.1016/j.eng.2026.09.010"
   },
   {
-   "code": "N093",
+   "code": "N095",
    "orig_code": "N31",
    "name": "FPM",
    "kind": "native",
@@ -3287,7 +3364,7 @@
    "url": "https://doi.org/10.1109/tccn.2026.3739531"
   },
   {
-   "code": "N094",
+   "code": "N096",
    "orig_code": "N82",
    "name": "LWM-TF",
    "kind": "native",
@@ -3326,7 +3403,7 @@
    "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
-   "code": "N095",
+   "code": "N097",
    "orig_code": "N91",
    "name": "LWMa",
    "kind": "native",
@@ -3365,7 +3442,7 @@
    "params_note": "分布式部署：UE 侧 0.77 M ＋ BS 侧 0.33 M（表 VI，随任务略变）"
   },
   {
-   "code": "N096",
+   "code": "N098",
    "orig_code": "N77",
    "name": "AWM",
    "kind": "native",
@@ -3404,7 +3481,7 @@
    "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
-   "code": "N097",
+   "code": "N099",
    "orig_code": "N55",
    "name": "ReQuestNet",
    "kind": "native",
@@ -3438,7 +3515,7 @@
    "url": "https://doi.org/10.1109/tmlcn.2026.3744637"
   },
   {
-   "code": "N098",
+   "code": "N100",
    "orig_code": "N95",
    "name": "WiPo",
    "kind": "native",
@@ -3478,7 +3555,45 @@
    "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
-   "code": "N100",
+   "code": "N101",
+   "orig_code": "NEW3",
+   "name": "Channels4World",
+   "kind": "native",
+   "date": "2026-11-08",
+   "month": "2026-11",
+   "affiliation": "School of Integrated Technology, Yonsei University, Seoul, Korea",
+   "org": "延世大学",
+   "country": "KR",
+   "country_label": "韩国",
+   "input": "其他",
+   "input_tags": [
+    "其他"
+   ],
+   "attn": "—",
+   "attn_family": "其他",
+   "pe": "—",
+   "pe_prior": "na",
+   "dataset": "Channels4World（自建10万室外RF场景，3.5/7 GHz）",
+   "data_size": "52.43B BS–UE对；104.86B频点评估；29.14 TB；90K/10K场景划分",
+   "params_raw": "—",
+   "params_M": null,
+   "params_min_M": null,
+   "params_M_text": "—",
+   "tasks": "无线基座模型预训练与跨环境泛化评测",
+   "hetero": "na",
+   "hetero_raw": "—",
+   "title": "CHANNELS4WORLD: An Environment-Scale Dataset for Wireless Foundation Models",
+   "authors": "Joonkyu Jang, Hyung-Joo Moon, Kwang Soon Kim, Seong-Lyun Kim, Jakob Hoydis, Robert W. Heath Jr., Chan-Byoung Chae",
+   "first_author": "Joonkyu Jang",
+   "venue": "arXiv:2611.11428, 2026.",
+   "url": "https://arxiv.org/abs/2611.11428",
+   "supplement": true,
+   "zotero": "SP6SL5ZX",
+   "verified": "abstract",
+   "verified_note": "2026-12-08 依据 arXiv 摘要核对；数据集类工作"
+  },
+  {
+   "code": "N102",
    "orig_code": "N20",
    "name": "AirFM-DDA",
    "kind": "native",
@@ -3512,7 +3627,7 @@
    "url": "https://doi.org/10.1109/tnse.2026.3751509"
   },
   {
-   "code": "N101",
+   "code": "N103",
    "orig_code": "N12",
    "name": "ConsisFormer",
    "kind": "native",
@@ -3546,7 +3661,7 @@
    "url": "https://doi.org/10.1109/jstsp.2026.3753091"
   },
   {
-   "code": "N102",
+   "code": "N104",
    "orig_code": "N18",
    "name": "AWF",
    "kind": "native",
@@ -3580,7 +3695,7 @@
    "url": "https://doi.org/10.1109/jstsp.2026.3753083"
   },
   {
-   "code": "N103",
+   "code": "N105",
    "orig_code": "N104",
    "name": "WiFo-R",
    "kind": "native",
@@ -3619,7 +3734,7 @@
    "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
-   "code": "N104",
+   "code": "N106",
    "orig_code": "N83",
    "name": "WiFo-D",
    "kind": "native",
@@ -3656,6 +3771,85 @@
    "params_note": "Large 变体 15.999 M；五档变体 0.263–15.999 M",
    "verified": "full-text",
    "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
+  },
+  {
+   "code": "N107",
+   "orig_code": "NEW1",
+   "name": "FoCI-UniX",
+   "kind": "native",
+   "date": "2026-12-01",
+   "month": "2026-12",
+   "affiliation": "School of Information Science and Electronic Engineering, Shanghai Jiao Tong University, Shanghai, China",
+   "org": "上海交通大学",
+   "country": "CN",
+   "country_label": "中国",
+   "input": "CSI",
+   "input_tags": [
+    "CSI"
+   ],
+   "attn": "共享Transformer编码器＋跨注意力解码器",
+   "attn_family": "全局 Transformer 注意力",
+   "pe": "×（RF元数据条件）",
+   "pe_prior": "no",
+   "dataset": "Sionna RT（LA、BME/D4/EMB）、3GPP QuaDRiGa（UMa/RMa/InH/InF/UMi）、DeepMIMO（City 0–19、ASU campus）",
+   "data_size": "RT每频段203K；3GPP每频段300K；DeepMIMO 3.5GHz 1,385K、28GHz 1,303K",
+   "params_raw": "40.7（默认B）/7.7（S）；反馈适配56.45",
+   "params_M": 40.7,
+   "params_min_M": 7.7,
+   "params_M_text": "40.7（B）/7.7（S）",
+   "tasks": "跨频段CSI重建、多码率CSI反馈、目标频段波束预测",
+   "hetero": "yes",
+   "hetero_raw": "✓",
+   "title": "FoCI-UniX: A Unified Foundation Model for Cross-Band CSI Reconstruction",
+   "authors": "Zihang Zeng, Hongpu Zhang, Shu Sun, Ruifeng Gao, Tongjia Zhang, Feng Yang",
+   "first_author": "Zihang Zeng",
+   "venue": "arXiv:2612.01592, 2026.",
+   "url": "https://arxiv.org/abs/2612.01592",
+   "supplement": true,
+   "zotero": "F36KAZXK",
+   "params_note": "默认B模型40.7 M；S模型7.7 M；CSI反馈适配56.45 M",
+   "verified": "full-text",
+   "verified_note": "2026-12-08 依据 arXiv HTML 全文核对，含第一作者单位与参数量"
+  },
+  {
+   "code": "N108",
+   "orig_code": "NEW2",
+   "name": "WiFo-MiWorld",
+   "kind": "native",
+   "date": "2026-12-03",
+   "month": "2026-12",
+   "affiliation": "State Key Laboratory of Photonics and Communications, School of Electronics, Peking University, Beijing, China",
+   "org": "北京大学",
+   "country": "CN",
+   "country_label": "中国",
+   "input": "CSI、视觉+CSI",
+   "input_tags": [
+    "CSI",
+    "视觉/多模态"
+   ],
+   "attn": "共享预测状态空间（时空掩码重建＋跨模态对齐）＋低秩适配动力学骨干",
+   "attn_family": "其他",
+   "pe": "—",
+   "pe_prior": "na",
+   "dataset": "SynthSoM（Suburban Fork D1–D8；泛化集D9–D10）",
+   "data_size": "D1–D8各12,000对RGB–CSI帧；D9–D10各9,000适配＋2,000测试",
+   "params_raw": "115.09（总）/13.21（可训练）",
+   "params_M": 115.09,
+   "params_min_M": 13.21,
+   "params_M_text": "115.09（总）/13.21（可训练）",
+   "tasks": "RGB生成、信道预测、自车轨迹规划",
+   "hetero": "na",
+   "hetero_raw": "—",
+   "title": "WiFo-MiWorld: Multimodal Sensing and Communication World Model with Wireless Foundation Model",
+   "authors": "Xuanyu Liu, Xiang Cheng",
+   "first_author": "Xuanyu Liu",
+   "venue": "arXiv:2612.04901, 2026.",
+   "url": "https://arxiv.org/abs/2612.04901",
+   "supplement": true,
+   "zotero": "TPAM9578",
+   "params_note": "总参数115.09 M；可训练13.21 M（LoRA）",
+   "verified": "full-text",
+   "verified_note": "2026-12-08 依据 arXiv HTML 全文核对，含第一作者单位与参数量"
   },
   {
    "code": "P001",
@@ -6350,123 +6544,6 @@
    "first_author": "Pranshav Gajjar",
    "venue": "IEEE Transactions on Machine Learning in Communications and Networking. 2026. vol. 4. pp. 1761-1775. DOI: 10.1109/tmlcn.2026.3748056.",
    "url": "https://doi.org/10.1109/tmlcn.2026.3748056"
-  },
-  {
-   "code": "N105",
-   "orig_code": "NEW1",
-   "name": "FoCI-UniX",
-   "kind": "native",
-   "date": "2026-12-01",
-   "month": "2026-12",
-   "affiliation": "School of Information Science and Electronic Engineering, Shanghai Jiao Tong University, Shanghai, China",
-   "org": "上海交通大学",
-   "country": "CN",
-   "country_label": "中国",
-   "input": "CSI",
-   "input_tags": [
-    "CSI"
-   ],
-   "attn": "共享Transformer编码器＋跨注意力解码器",
-   "attn_family": "全局 Transformer 注意力",
-   "pe": "×（RF元数据条件）",
-   "pe_prior": "no",
-   "dataset": "Sionna RT（LA、BME/D4/EMB）、3GPP QuaDRiGa（UMa/RMa/InH/InF/UMi）、DeepMIMO（City 0–19、ASU campus）",
-   "data_size": "RT每频段203K；3GPP每频段300K；DeepMIMO 3.5GHz 1,385K、28GHz 1,303K",
-   "params_raw": "40.7（默认B）/7.7（S）；反馈适配56.45",
-   "params_M": 40.7,
-   "params_min_M": 7.7,
-   "params_M_text": "40.7（B）/7.7（S）",
-   "tasks": "跨频段CSI重建、多码率CSI反馈、目标频段波束预测",
-   "hetero": "yes",
-   "hetero_raw": "✓",
-   "title": "FoCI-UniX: A Unified Foundation Model for Cross-Band CSI Reconstruction",
-   "authors": "Zihang Zeng, Hongpu Zhang, Shu Sun, Ruifeng Gao, Tongjia Zhang, Feng Yang",
-   "first_author": "Zihang Zeng",
-   "venue": "arXiv:2612.01592, 2026.",
-   "url": "https://arxiv.org/abs/2612.01592",
-   "supplement": true,
-   "zotero": "F36KAZXK",
-   "params_note": "默认B模型40.7 M；S模型7.7 M；CSI反馈适配56.45 M",
-   "verified": "full-text",
-   "verified_note": "2026-12-08 依据 arXiv HTML 全文核对，含第一作者单位与参数量"
-  },
-  {
-   "code": "N106",
-   "orig_code": "NEW2",
-   "name": "WiFo-MiWorld",
-   "kind": "native",
-   "date": "2026-12-03",
-   "month": "2026-12",
-   "affiliation": "State Key Laboratory of Photonics and Communications, School of Electronics, Peking University, Beijing, China",
-   "org": "北京大学",
-   "country": "CN",
-   "country_label": "中国",
-   "input": "CSI、视觉+CSI",
-   "input_tags": [
-    "CSI",
-    "视觉/多模态"
-   ],
-   "attn": "共享预测状态空间（时空掩码重建＋跨模态对齐）＋低秩适配动力学骨干",
-   "attn_family": "其他",
-   "pe": "—",
-   "pe_prior": "na",
-   "dataset": "SynthSoM（Suburban Fork D1–D8；泛化集D9–D10）",
-   "data_size": "D1–D8各12,000对RGB–CSI帧；D9–D10各9,000适配＋2,000测试",
-   "params_raw": "115.09（总）/13.21（可训练）",
-   "params_M": 115.09,
-   "params_min_M": 13.21,
-   "params_M_text": "115.09（总）/13.21（可训练）",
-   "tasks": "RGB生成、信道预测、自车轨迹规划",
-   "hetero": "na",
-   "hetero_raw": "—",
-   "title": "WiFo-MiWorld: Multimodal Sensing and Communication World Model with Wireless Foundation Model",
-   "authors": "Xuanyu Liu, Xiang Cheng",
-   "first_author": "Xuanyu Liu",
-   "venue": "arXiv:2612.04901, 2026.",
-   "url": "https://arxiv.org/abs/2612.04901",
-   "supplement": true,
-   "zotero": "TPAM9578",
-   "params_note": "总参数115.09 M；可训练13.21 M（LoRA）",
-   "verified": "full-text",
-   "verified_note": "2026-12-08 依据 arXiv HTML 全文核对，含第一作者单位与参数量"
-  },
-  {
-   "code": "N099",
-   "orig_code": "NEW3",
-   "name": "Channels4World",
-   "kind": "native",
-   "date": "2026-11-08",
-   "month": "2026-11",
-   "affiliation": "School of Integrated Technology, Yonsei University, Seoul, Korea",
-   "org": "延世大学",
-   "country": "KR",
-   "country_label": "韩国",
-   "input": "其他",
-   "input_tags": [
-    "其他"
-   ],
-   "attn": "—",
-   "attn_family": "其他",
-   "pe": "—",
-   "pe_prior": "na",
-   "dataset": "Channels4World（自建10万室外RF场景，3.5/7 GHz）",
-   "data_size": "52.43B BS–UE对；104.86B频点评估；29.14 TB；90K/10K场景划分",
-   "params_raw": "—",
-   "params_M": null,
-   "params_min_M": null,
-   "params_M_text": "—",
-   "tasks": "无线基座模型预训练与跨环境泛化评测",
-   "hetero": "na",
-   "hetero_raw": "—",
-   "title": "CHANNELS4WORLD: An Environment-Scale Dataset for Wireless Foundation Models",
-   "authors": "Joonkyu Jang, Hyung-Joo Moon, Kwang Soon Kim, Seong-Lyun Kim, Jakob Hoydis, Robert W. Heath Jr., Chan-Byoung Chae",
-   "first_author": "Joonkyu Jang",
-   "venue": "arXiv:2611.11428, 2026.",
-   "url": "https://arxiv.org/abs/2611.11428",
-   "supplement": true,
-   "zotero": "SP6SL5ZX",
-   "verified": "abstract",
-   "verified_note": "2026-12-08 依据 arXiv 摘要核对；数据集类工作"
   }
  ],
  "abbreviations": [
@@ -6786,7 +6863,7 @@
   },
   {
    "item": "原文编号",
-   "desc": "N001–N106 对应原生无线大模型，P001–P087 对应预训练大模型适配。两组各自独立编号，按发表时间从旧到新编排，最早的一条为 001，统一三位补零；原始编号见数据文件的 orig_code 字段，便于与既有表格、报告 PDF 对照。"
+   "desc": "N001–N108 对应原生无线大模型，P001–P087 对应预训练大模型适配。两组各自独立编号，按发表时间从旧到新编排，最早的一条为 001，统一三位补零；原始编号见数据文件的 orig_code 字段，便于与既有表格、报告 PDF 对照。"
   },
   {
    "item": "含帧结构先验的 PE",

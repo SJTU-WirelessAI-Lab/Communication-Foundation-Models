@@ -121,5 +121,7 @@
  "预训练80K；每新条件微调20K": "80 K for pre-training; 20 K for fine-tuning per new condition",
  "D1–D8各12,000对RGB–CSI帧；D9–D10各9,000适配＋2,000测试": "12,000 RGB–CSI frame pairs each for D1–D8; 9,000 adaptation + 2,000 test each for D9–D10",
  "52.43B BS–UE对；104.86B频点评估；29.14 TB；90K/10K场景划分": "52.43B BS–UE pairs; 104.86B frequency-specific evaluations; 29.14 TB; 90K/10K scene split",
- "RT每频段203K；3GPP每频段300K；DeepMIMO 3.5GHz 1,385K、28GHz 1,303K": "RT 203K per band; 3GPP 300K per band; DeepMIMO 1,385K at 3.5 GHz and 1,303K at 28 GHz"
+ "RT每频段203K；3GPP每频段300K；DeepMIMO 3.5GHz 1,385K、28GHz 1,303K": "RT 203K per band; 3GPP 300K per band; DeepMIMO 1,385K at 3.5 GHz and 1,303K at 28 GHz",
+ "预训练390K（312K/78K）；下游12K＋45K": "Pre-training 390K (312K / 78K); downstream 12K + 45K",
+ "每场景2,000 BS–UE样本；下游训练比例5%–80%": "2,000 BS–UE samples per scene; downstream training ratio 5%–80%"
 }

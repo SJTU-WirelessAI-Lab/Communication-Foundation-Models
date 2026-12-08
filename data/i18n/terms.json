@@ -186,7 +186,8 @@
   "预训练语言模型（LoRA 微调）": "Pre-trained language model (LoRA-tuned)",
   "频率引导S-R MoE Transformer": "Frequency-guided S-R MoE Transformer",
   "共享预测状态空间（时空掩码重建＋跨模态对齐）＋低秩适配动力学骨干": "Shared predictive state space (spatio-temporal masked reconstruction + cross-modal alignment) + low-rank adaptation of the dynamics backbone",
-  "共享Transformer编码器＋跨注意力解码器": "Shared Transformer encoder + cross-attention decoder"
+  "共享Transformer编码器＋跨注意力解码器": "Shared Transformer encoder + cross-attention decoder",
+  "冻结WFM主干＋路由适配器特征组合": "Frozen WFM backbone + routing adapter for feature composition"
  },
  "attn_family": {
   "全局 Transformer 注意力": "Global Transformer attention",
@@ -350,7 +351,8 @@
   "骨干 79.5 M ＋ 下游适配 2.1 M（表 III）；正文概述称 80 M": "Backbone 79.5 M + 2.1 M downstream adaptation (Table III); the text overview quotes 80 M",
   "默认配置 6.38 M；对比的 15 个 ResMLP 基线合计 32.1 M": "6.38 M in the default configuration; the 15 ResMLP baselines total 32.1 M",
   "默认B模型40.7 M；S模型7.7 M；CSI反馈适配56.45 M": "Default B model 40.7 M; S model 7.7 M; CSI-feedback adaptation 56.45 M",
-  "总参数115.09 M；可训练13.21 M（LoRA）": "115.09 M total; 13.21 M trainable (LoRA)"
+  "总参数115.09 M；可训练13.21 M（LoRA）": "115.09 M total; 13.21 M trainable (LoRA)",
+  "WGPT主干6.80 M＋RAFC 0.049 M；LWM v1.1主干2.47 M＋RAFC 0.012 M；ContraWiMAE主干0.57 M＋RAFC 0.003 M": "WGPT backbone 6.80 M + RAFC 0.049 M; LWM v1.1 backbone 2.47 M + RAFC 0.012 M; ContraWiMAE backbone 0.57 M + RAFC 0.003 M"
  },
  "params_text": {
   "0.07（LiDAR）/ 9.62（图像）": "0.07 (LiDAR) / 9.62 (image)",
@@ -408,7 +410,8 @@
   "约7000": "about 7,000",
   "闭源，未公开": "Proprietary, not disclosed",
   "隐藏维度64，5个注意力块": "Hidden dimension 64, 5 attention blocks",
-  "115.09（总）/13.21（可训练）": "115.09 (total) / 13.21 (trainable)"
+  "115.09（总）/13.21（可训练）": "115.09 (total) / 13.21 (trainable)",
+  "主干0.57–6.80；RAFC 0.003–0.049": "Backbone 0.57–6.80; RAFC 0.003–0.049"
  },
  "name": {
   "FoundationModel（通信系统）": "FoundationModel (communication systems)",
@@ -420,6 +423,7 @@
   "FM（跨频段CSI重建）": "FM (cross-band CSI reconstruction)",
   "LLM联合用户关联与波束赋形": "LLM for joint user association and beamforming",
   "LLM（感知辅助通信）": "LLM (sensing-aided communication)",
-  "LLM（CSI预测）": "LLM (CSI prediction)"
+  "LLM（CSI预测）": "LLM (CSI prediction)",
+  "RAFC（轻量自适应特征组合）": "RAFC (lightweight adaptive feature composition)"
  }
 }

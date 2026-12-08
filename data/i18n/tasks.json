@@ -189,5 +189,7 @@
  "鲁棒信道预测": "Robust channel prediction",
  "跨频段CSI重建、多码率CSI反馈、目标频段波束预测": "Cross-band CSI reconstruction, multi-rate CSI feedback, target-band beam prediction",
  "RGB生成、信道预测、自车轨迹规划": "RGB generation, channel prediction, ego-trajectory planning",
- "无线基座模型预训练与跨环境泛化评测": "Pre-training and cross-environment generalization evaluation of wireless foundation models"
+ "无线基座模型预训练与跨环境泛化评测": "Pre-training and cross-environment generalization evaluation of wireless foundation models",
+ "信道估计、信道预测、波束预测、定位": "Channel estimation, channel prediction, beam prediction, localization",
+ "时域信道预测、频域信道预测、室外定位": "Time-domain channel prediction, frequency-domain channel prediction, outdoor localization"
 }

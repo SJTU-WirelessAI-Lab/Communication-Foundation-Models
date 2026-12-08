@@ -13,9 +13,9 @@ tasks**, together with full bibliographic sources.
 > 📦 **Structured data**: [data/models.json](https://cdn.jsdelivr.net/gh/SJTU-WirelessAI-Lab/Communication-Foundation-Models@main/data/models.json) (jsDelivr CDN, served as `application/json`, ready to fetch)
 > ⚖️ **License**: data and documentation [CC BY 4.0](LICENSE), site code [MIT](LICENSE-CODE) — please retain attribution when reusing or redistributing
 
-The index currently covers **193** papers spanning **2024-01 – 2026-12**, with **76** first-author institutions in **17** countries/regions: **106** native wireless foundation models (N001–N106) and **87** adapted pre-trained models (P001–P087).
+The index currently covers **195** papers spanning **2024-01 – 2026-12**, with **76** first-author institutions in **17** countries/regions: **108** native wireless foundation models (N001–N108) and **87** adapted pre-trained models (P001–P087).
 
-**Parameter scale.** Among entries with a publicly comparable parameter count (75 native, 38 adapted), the median is **40.7 M** for native models and **264.6 M** for adapted models — a gap of about **6.5×**. Native models are mostly lightweight and task-specific, whereas adapted models inherit the hundred-million to billion scale of language and vision backbones.
+**Parameter scale.** Among entries with a publicly comparable parameter count (76 native, 38 adapted), the median is **39.7 M** for native models and **264.6 M** for adapted models — a gap of about **6.7×**. Native models are mostly lightweight and task-specific, whereas adapted models inherit the hundred-million to billion scale of language and vision backbones.
 
 ![Cumulative distribution of parameter counts](assets/fig-params-cdf-en.png)
 
@@ -28,7 +28,7 @@ The index currently covers **193** papers spanning **2024-01 – 2026-12**, with
 ## Contents
 
 - [Overview](#overview)
-- [Native wireless foundation models](#native-wireless-foundation-models-106)
+- [Native wireless foundation models](#native-wireless-foundation-models-108)
 - [Adapted pre-trained models](#adapted-pre-trained-models-87)
 - [Abbreviations](#abbreviations)
 - [Table notes (statistical conventions)](#table-notes-statistical-conventions)
@@ -42,9 +42,9 @@ The index currently covers **193** papers spanning **2024-01 – 2026-12**, with
 
 | Category | Entries | Code range | Time span | Representative route |
 |---|---|---|---|---|
-| Native wireless foundation models | 106 | N001–N106 | 2024-01 – 2026-12 | Dedicated backbones pre-trained from scratch on wireless data (CSI / IQ / multipath) |
+| Native wireless foundation models | 108 | N001–N108 | 2024-01 – 2026-12 | Dedicated backbones pre-trained from scratch on wireless data (CSI / IQ / multipath) |
 | Adapted pre-trained models | 87 | P001–P087 | 2024-05 – 2026-10 | Language / vision / multimodal backbones reused with lightweight fine-tuning or prompt adaptation |
-| **Total** | **193** | — | 2024-01 – 2026-12 | — |
+| **Total** | **195** | — | 2024-01 – 2026-12 | — |
 
 ### Distribution
 
@@ -52,8 +52,8 @@ The index currently covers **193** papers spanning **2024-01 – 2026-12**, with
 
 | Input representation | Entries | Share |
 |---|---|---|
-| CSI | 67 | 63% |
-| Vision / Multimodal | 24 | 23% |
+| CSI | 69 | 64% |
+| Vision / Multimodal | 24 | 22% |
 | Other | 14 | 13% |
 | IQ / Spectrum | 13 | 12% |
 | CIR | 4 | 4% |
@@ -63,14 +63,14 @@ The index currently covers **193** papers spanning **2024-01 – 2026-12**, with
 
 | Backbone type | Entries | Share |
 |---|---|---|
-| Global Transformer attention | 61 | 58% |
-| Other | 19 | 18% |
+| Global Transformer attention | 62 | 57% |
+| Other | 20 | 19% |
 | Sparse / MoE Transformer | 10 | 9% |
 | Non-attention backbone (CNN / SSM) | 9 | 8% |
 | Local / axial attention | 5 | 5% |
 | Linear / SSM (Mamba) | 2 | 2% |
 
-Of the 106 native models, **40** (38%) state that they can handle heterogeneous CSI (varying numbers of antennas, bandwidths, or subcarriers); 19 explicitly do not, and the remaining 47 are unlabelled.
+Of the 108 native models, **40** (37%) state that they can handle heterogeneous CSI (varying numbers of antennas, bandwidths, or subcarriers); 21 explicitly do not, and the remaining 47 are unlabelled.
 
 **Adapted models · pre-trained backbone family**
 
@@ -111,9 +111,9 @@ Of the 106 native models, **40** (38%) state that they can handle heterogeneous 
 | Tsinghua University | 12 |
 | University of Calgary | 8 |
 | Beijing University of Posts and Telecommunications | 8 |
+| Peng Cheng Laboratory | 6 |
 | Arizona State University | 5 |
 | Shanghai Jiao Tong University | 5 |
-| Peng Cheng Laboratory | 4 |
 | Beijing Jiaotong University | 4 |
 | Zhejiang University | 4 |
 | Queen Mary University of London | 4 |
@@ -142,7 +142,7 @@ Of the 106 native models, **40** (38%) state that they can handle heterogeneous 
 
 ---
 
-## Native wireless foundation models (106)
+## Native wireless foundation models (108)
 
 Dedicated backbones that take wireless data (CSI / IQ / multipath) as input and are pre-trained or trained from scratch on wireless data. Ordered by publication date, oldest first, matching the code order.
 
@@ -170,112 +170,115 @@ Dedicated backbones that take wireless data (CSI / IQ / multipath) as input and 
 | N020 | **Foundation Model (MIMO precoding)** | 2025-09-01 | Polytechnique Montréal | Spatial-domain CSI (multi-user MIMO) | × | — | User-level rate–power trade-off in massive MIMO precoding |
 | N021 | **BERT4beam** | 2025-09-14 | Beijing Jiaotong University | Spatial-domain CSI (user × antenna channel matrices) | ✓ | — | Energy-efficiency, sum-rate and max-min-rate beamforming |
 | N022 | **MobiGPT** | 2025-09-17 | Tsinghua University | Cell traffic / application traffic / RSRP time series | — | 3–200 (about 50 at best) | Base-station traffic, application usage and RSRP prediction |
-| N023 | **Masked pre-training localization model** | 2025-11-01 | China Mobile Shaanxi | Spatial-domain CSI (antennas × subcarriers) | × | — | Indoor positioning |
-| N024 | **WMLM** | 2025-11-17 | Beijing University of Posts and Telecommunications | Images / GPS / beam sequences | — | about 2,400 | Multimodal beam prediction |
-| N025 | **WiCo-PG** | 2025-11-19 | Peking University | RGB → path-loss maps | — | 169.7（Base） | Cross-band / altitude path-loss map generation |
-| N026 | **WTR** | 2025-11-21 | Ghent University | IQ + UWB CIR | — | — | Radio-standard recognition, UWB positioning, LoS/NLoS identification |
-| N027 | **FM Wi-Fi Sensing** | 2025-11-24 | University of New South Wales | Time–frequency-domain heterogeneous WiFi CSI amplitude | ✓ | — | Human activity recognition, gesture recognition, user identification |
-| N028 | **WirelessGPT** | 2025-12-04 | Peng Cheng Laboratory | Space–time–frequency-domain CSI (CIR / CFR) | ✓ | 79.5 | Channel estimation, channel prediction, human activity / identity recognition, environment reconstruction, target tracking |
-| N029 | **Prompt-Enabled LAM** | 2025-12-12 | Southeast University | Angle–delay-domain CSI | × | 2.464–2.530 | CSI feedback / reconstruction (scene-distribution prompting) |
-| N030 | **WMFM** | 2025-12-29 | University of Ottawa | Space–frequency-domain CSI + RGB | × | about 28.2 | LoS/NLoS classification, 3-D positioning |
-| N031 | **SoM** | 2026 | Peking University | Vision + CSI | — | — | Path-loss prediction, integrated sensing-and-communication multimodal generation |
-| N032 | **Explainable Cross-Modal Foundation…** | 2026 | Nanjing University of Aeronautics and Astronautics | Vision + CSI | ✓ | 126 | ISAC channel estimation |
-| N033 | **Digital Twin-Based Channel Generat…** | 2026 | Southeast University | — | — | 44.19 | Channel extrapolation and estimation, wireless positioning, scene classification |
-| N034 | **WiFo-MUD** | 2026-01-02 | Peking University | Received signals + estimated CSI (multi-user) | ✓ | 1.29 / 3.92 / 5.83 | Heterogeneous multi-user demodulation |
-| N035 | **CSI-MAE** | 2026-01-07 | Shanghai University | Space–frequency-domain CSI | ✓ | 85.8 / 303.3 | Channel prediction, CSI feedback, user positioning |
-| N036 | **WiFo-E** | 2026-01-14 | Peking University | Space–frequency-domain CSI (heterogeneous FDD channel matrices) | ✓ | 11.20 | End-to-end FDD precoding |
-| N037 | **ICWLM** | 2026-01-19 | Zhejiang University | Spatial-domain CSI or space–time-domain CSI | ✓ | 10.6 | Multi-user precoding, channel prediction |
-| N038 | **HeterCSI** | 2026-01-26 | Beijing University of Posts and Telecommunications | Space–time–frequency-domain CSI | ✓ | 69.9 | Channel reconstruction, channel prediction |
-| N039 | **WirelessJEPA** | 2026-01-28 | University of Calgary | Multi-antenna raw IQ | — | about 0.342 (encoder) | Modulation / AoA recognition, RF fingerprinting, GNSS interference, WiFi protocol and 5G interference recognition |
-| N040 | **RF-MatID** | 2026-01-28 | Nanyang Technological University | VNA time-/frequency-domain RF measurements | — | — | RF material recognition (16 subclasses / 5 superclasses) |
-| N041 | **MMFM4WCS** | 2026-02-03 | Princeton University | Spatial-domain CSI + scene geometry + receiver positions | × | — | Positioning, MU-MIMO precoding / beams, SU-MIMO transmit-receive beams |
-| N042 | **AM-FM** | 2026-02-04 | ADT Research | Time–frequency-domain WiFi CSI amplitude | ✓ | 2 / 5 / 12 | Nine environmental sensing tasks including presence, activity and location |
-| N043 | **IQFM** | 2026-02-06 | University of Calgary | Multi-antenna raw IQ | — | 0.342 | Modulation / AoA recognition, RF fingerprinting, beam prediction |
-| N044 | **Tiny-WiFo** | 2026-02-12 | Peking University | Space–time–frequency-domain CSI | ✓ | 5.5 | Time- / frequency-domain channel prediction |
-| N045 | **RF-GPT** | 2026-02-16 | Khalifa University | Spectrograms (IQ → time–frequency images) | — | 7000 | Modulation recognition, spectrum and interference recognition, waveform generation |
-| N046 | **WWM** | 2026-03-26 | China Mobile Research Institute | Space–time–frequency-domain CSI + point cloud + trajectories | ✓ | — | CSI time-domain prediction, feedback, frequency-domain prediction, beam prediction, positioning |
-| N047 | **MCM** | 2026-03-27 | Xi'an Jiaotong University | Partially missing CSI | — | 5–1000 | CSI feedback, prediction, estimation |
-| N048 | **WiMamba** | 2026-03-27 | Ben-Gurion University of the Negev | Space–frequency-domain CSI | ✓ | 2.5 | LoS/NLoS identification, beam prediction, channel interpolation, positioning |
-| N049 | **JEPA-MSAC** | 2026-03-31 | Great Bay University | Images / radar / LiDAR / GPS / beams | — | — | Position tracking, beam prediction, RSSI prediction |
-| N050 | **GFM** | 2026-04-08 | Southeast University | Wireless interference maps | — | 6.3–50.3 | Multi-objective power control / radio resource allocation |
-| N051 | **WiFo-CF** | 2026-04-10 | Peking University | Space–frequency-domain CSI (heterogeneous users / antennas / subcarriers) | ✓ | 0.10–3.89 active / 1.73–14.18 total | CSI feedback |
-| N052 | **FARM** | 2026-04-19 | The Hong Kong University of Science and Technology (Guangzhou) | — | — | 63.93 | Aerial radio map estimation |
-| N053 | **WiFo-MiSAC** | 2026-04-20 | Peking University | Vision + CSI | ✓ | 27.72 | Channel estimation, channel prediction, beam prediction, range and AoA estimation |
-| N054 | **3D-RoPE** | 2026-05-01 | Beijing University of Posts and Telecommunications | Space–time–frequency-domain CSI | ✓ | 71.3 | CSI reconstruction, channel prediction |
-| N055 | **Foundation Model (scaling study)** | 2026-05-08 | National Taiwan University | Space–frequency-domain CSI matrices | × | 0.104–150 | Channel reconstruction / estimation with pilot-aided test-time training |
-| N056 | **SiFo** | 2026-05-15 | The University of Hong Kong | CSI | — | — | Site-specific CSI feedback |
-| N057 | **PilotWiMAE** | 2026-05-19 | University of California, Irvine | CSI | — | 1.59 | Channel estimation |
-| N058 | **CSI-4CAST** | 2026-05-19 | Georgia Institute of Technology | Space–time–frequency-domain CSI | ✓ | 21.914（TDD）/ 38.636（FDD） | Robustness and generalization evaluation of TDD / FDD channel prediction |
-| N059 | **LWM-CDE** | 2026-05-22 | Arizona State University | — | — | — | Channel representation and dataset transferability assessment |
-| N060 | **ComHymba** | 2026-05-22 | Beijing Jiaotong University | Space–time–frequency-domain CSI | ✓ | 100–800 | Prediction, estimation, UL-DL inference, positioning, path loss, LoS, scene, beam management |
-| N061 | **Multimodal-WFMs** | 2026-05-24 | University of Calgary | Spectrograms / CSI + raw IQ | — | 6.32 (encoder) / 7.11 (with decoder) | RF fingerprinting, interference detection / classification, human sensing, signal classification, 5G positioning |
-| N062 | **LWM-Spectro** | 2026-05-24 | Arizona State University | Baseband IQ spectrograms | — | — | Modulation classification, joint SNR / Doppler classification |
-| N063 | **FM-RME** | 2026-05-24 | Georgia State University | Space–time–frequency radio maps | — | — | Space / time / spectrum radio map estimation, zero-shot transfer |
-| N064 | **LWM-Temporal** | 2026-05-24 | Arizona State University | Angle–delay–time-domain CSI | × | — | Channel prediction |
-| N065 | **SpikeWFM** | 2026-05-28 | Peng Cheng Laboratory | Space–time–frequency-domain CSI | × | 3.5 / 20 / 80 | Robust channel prediction |
-| N066 | **PFM** | 2026-06-01 | Southeast University | Space–time–frequency-domain CSI | ✓ | 24.0 (estimator); about 200 for the original PFM | Predictive channel estimation / channel prediction |
-| N067 | **RA-LWLM** | 2026-06-01 | Chalmers University of Technology | Space–frequency-domain CSI (with angle–delay fingerprints) | ✓ | — | Retrieval-augmented in-context positioning |
-| N068 | **LatentWave** | 2026-06-04 | University of Calgary | Spectrograms / space–frequency-domain CSI | ✓ | 6.4 (encoder) | RF classification, 5G positioning, beam prediction, LoS/NLoS identification |
-| N069 | **HS-PINNnet** | 2026-06-20 | Southeast University | Space–frequency-domain CSI → angle–delay-domain CSI | × | — | CSI feedback / reconstruction, multipath parameter estimation |
-| N070 | **CSI-CLIP++** | 2026-06-24 | Xi'an Jiaotong-Liverpool University | Space–frequency-domain CSI + delay-domain CIR | × | 23.5 / 86.6 / 304.3 | LoS/NLoS identification, beam prediction, positioning |
-| N071 | **WiCo-MG** | 2026-07-03 | Peking University | RGB → multipath parameter maps | — | 13.15–887.52 | Generation of multipath parameters such as power, delay, AoD / AoA |
-| N072 | **Foundation Models (early exits)** | 2026-07-06 | University of Calgary | Multi-antenna raw IQ | — | — | Modulation / interference classification, RF fingerprinting, AoA estimation, beam prediction |
-| N073 | **MUSE-FM** | 2026-07-08 | Tsinghua University | Spatial-domain CSI / time–frequency-domain CSI | ✓ | 134.4 | Channel estimation, MIMO detection, decoding, multi-user precoding, positioning |
-| N074 | **FM-Receiver** | 2026-07-14 | Tsinghua University | PUSCH resource grid + LLR | — | 2.84–86.66 (base 38.98) | Channel estimation, equalization, demapping, channel decoding |
-| N075 | **M3F-UAV** | 2026-07-15 | Shanghai Jiao Tong University | Space–frequency-domain CSI + RGB / depth / LiDAR / poses | × | 99.138 | UAV positioning, beam prediction, CSI prediction |
-| N076 | **WFM** | 2026-07-18 | Imperial College London | Space–frequency-domain CSI (user–antenna–subcarrier) | ✓ | 19.08–41.37 | Channel estimation, beamforming, user scheduling, beam selection |
-| N077 | **LMM-EMM** | 2026-07-20 | Seoul National University | Images / trajectories / maps / CKM | — | about 7,000 | Environment-aware mobility management: handover, trajectory / capacity map prediction |
-| N078 | **JEPA-CFM** | 2026-07-22 | Shanghai University | Spatial-domain CSI (FAS ports × BS antennas) | × | — | Spatial channel extrapolation, wireless positioning |
-| N079 | **FM (cross-band CSI reconstruction)** | 2026-07-24 | Shanghai Jiao Tong University | Space–frequency-domain CSI (angle–delay power spectrum) | ✓ | 40.7 | Cross-band CSI reconstruction |
-| N080 | **WiFo-M²** | 2026-07-29 | Peking University | Space–time–frequency-domain CSI (alignment target) + RGB / LiDAR | ✓ | 0.07 (LiDAR) / 9.62 (image) | Beam prediction, channel estimation / interpolation / prediction, positioning |
-| N081 | **Point2Radio** | 2026-08-03 | The Hong Kong University of Science and Technology | Vision + CSI | — | 29.8 | Cross-scenario wireless field prediction, environment reconstruction |
-| N082 | **MultiPathFormer** | 2026-08-05 | Carnegie Mellon University | Multipath parameters (path gain, delay, angle) | — | 35.5 | Channel estimation, beam prediction, wireless positioning, LoS identification |
-| N083 | **WiFo-INR** | 2026-08-08 | Peking University | CSI, vision + CSI | — | — | Channel estimation, channel prediction, CSI feedback |
-| N084 | **A JEPA-Based Field-Layer World Mod…** | 2026-08-10 | Khalifa University | CSI | — | — | Channel prediction, channel estimation, cross-frequency reconstruction |
-| N085 | **WiFo-2** | 2026-08-17 | Peking University | Space–time–frequency-domain CSI | ✓ | 8.3–100.86 (50.86 active in the largest model) | 12 CSI tasks: estimation, prediction, feedback, positioning, beamforming, detection and more |
-| N086 | **Channel2World** | 2026-08-18 | Yonsei University | CSI, IQ / spectrum | — | 9.2 | Wireless positioning, environment-level representation |
-| N087 | **LASCO** | 2026-08-31 | Southeast University | Space–frequency-domain CSI | × | — | CSI feedback / reconstruction for new environments |
-| N088 | **WMFM-OOD** | 2026-09-01 | University of Ottawa | Space–frequency-domain CSI + RGB | × | about 28.2 (23.5 + 4.7) | Out-of-distribution detection for WMFM |
-| N089 | **A Graph Foundation Model for Large…** | 2026-09-06 | Southeast University | Received signals and channel matrices | ✓ | 2.19 | Massive MIMO detection |
-| N090 | **TokenCom** | 2026-09-23 | Hunan Normal University | Vision–language tokens | — | about 2,000 (TaiChi) | VQA, text classification, image / video reconstruction, token-based communication |
-| N091 | **WM4ISAC** | 2026-10-06 | University of Luxembourg | Beam and channel observation sequences | — | — | ISAC beam and blockage prediction |
-| N092 | **CMLP** | 2026-10-06 | Zhejiang Provincial Key Laboratory of Multimodal Communication Networks and Intelligent Information Processing, Zhejiang University | Space–time–frequency-domain CSI | × | 0.313–0.513 | Unified channel inference: estimation, interpolation, prediction, feedback |
-| N093 | **FPM** | 2026-10-07 | Southeast University | CKM map | — | — | Multi-configuration CKM construction / completion |
-| N094 | **LWM-TF** | 2026-10-14 | Arizona State University | — | — | 9.58 | Channel estimation, modulation recognition |
-| N095 | **LWMa** | 2026-10-16 | Tsinghua University | Angle–delay-domain CSI | — | 1.1 | Channel feedback, channel interpolation, LoS/NLoS identification, wireless positioning |
-| N096 | **AWM** | 2026-10-16 | Zhejiang University | CSI | ✓ | 6.38 | Channel acquisition (in-band interpolation, cross-band prediction), wireless positioning |
-| N097 | **ReQuestNet** | 2026-10-19 | Qualcomm AI Research | Time–frequency-domain resource-grid CSI | ✓ | about 1.2 + 0.6 × number of refinement modules | 5G NR channel estimation |
-| N098 | **WiPo** | 2026-11-01 | Peking University | CSI, vision + CSI | ✓ | — | Cooperative sensing, semantic feature transmission |
-| N099 | **Channels4World** | 2026-11-08 | Yonsei University | Other | — | — | Pre-training and cross-environment generalization evaluation of wireless foundation models |
-| N100 | **AirFM-DDA** | 2026-11-09 | Shanghai Jiao Tong University | Delay–Doppler–angle-domain CSI | ✓ | 62.6–140.5 | Channel estimation, channel prediction, beam prediction, LoS classification |
-| N101 | **ConsisFormer** | 2026-11-11 | Peng Cheng Laboratory | Space–time–frequency-domain CSI | × | 9.6 | Channel prediction, beam prediction, positioning, LoS classification |
-| N102 | **AWF** | 2026-11-12 | Nanyang Technological University | Channel gains / noise / constraint sets | — | — | Adversarial water-filling power / resource allocation |
-| N103 | **WiFo-R** | 2026-11-14 | Peking University | CSI | ✓ | 26.4 | Channel estimation, channel prediction, CSI feedback, LoS/NLoS identification |
-| N104 | **WiFo-D** | 2026-11-19 | Peking University | CSI | ✓ | 16.0 | CSI feedback, channel prediction, beam management, wireless positioning |
-| N105 | **FoCI-UniX** | 2026-12-01 | Shanghai Jiao Tong University | CSI | ✓ | 40.7（B）/7.7（S） | Cross-band CSI reconstruction, multi-rate CSI feedback, target-band beam prediction |
-| N106 | **WiFo-MiWorld** | 2026-12-03 | Peking University | CSI, vision + CSI | — | 115.09 (total) / 13.21 (trainable) | RGB generation, channel prediction, ego-trajectory planning |
+| N023 | **Filter-and-Attend** | 2025-09-19 | Peng Cheng Laboratory | Space–time–frequency-domain CSI | × | — | Time-domain channel prediction, frequency-domain channel prediction, outdoor localization |
+| N024 | **Masked pre-training localization model** | 2025-11-01 | China Mobile Shaanxi | Spatial-domain CSI (antennas × subcarriers) | × | — | Indoor positioning |
+| N025 | **WMLM** | 2025-11-17 | Beijing University of Posts and Telecommunications | Images / GPS / beam sequences | — | about 2,400 | Multimodal beam prediction |
+| N026 | **WiCo-PG** | 2025-11-19 | Peking University | RGB → path-loss maps | — | 169.7（Base） | Cross-band / altitude path-loss map generation |
+| N027 | **WTR** | 2025-11-21 | Ghent University | IQ + UWB CIR | — | — | Radio-standard recognition, UWB positioning, LoS/NLoS identification |
+| N028 | **FM Wi-Fi Sensing** | 2025-11-24 | University of New South Wales | Time–frequency-domain heterogeneous WiFi CSI amplitude | ✓ | — | Human activity recognition, gesture recognition, user identification |
+| N029 | **WirelessGPT** | 2025-12-04 | Peng Cheng Laboratory | Space–time–frequency-domain CSI (CIR / CFR) | ✓ | 79.5 | Channel estimation, channel prediction, human activity / identity recognition, environment reconstruction, target tracking |
+| N030 | **Prompt-Enabled LAM** | 2025-12-12 | Southeast University | Angle–delay-domain CSI | × | 2.464–2.530 | CSI feedback / reconstruction (scene-distribution prompting) |
+| N031 | **WMFM** | 2025-12-29 | University of Ottawa | Space–frequency-domain CSI + RGB | × | about 28.2 | LoS/NLoS classification, 3-D positioning |
+| N032 | **SoM** | 2026 | Peking University | Vision + CSI | — | — | Path-loss prediction, integrated sensing-and-communication multimodal generation |
+| N033 | **Explainable Cross-Modal Foundation…** | 2026 | Nanjing University of Aeronautics and Astronautics | Vision + CSI | ✓ | 126 | ISAC channel estimation |
+| N034 | **Digital Twin-Based Channel Generat…** | 2026 | Southeast University | — | — | 44.19 | Channel extrapolation and estimation, wireless positioning, scene classification |
+| N035 | **WiFo-MUD** | 2026-01-02 | Peking University | Received signals + estimated CSI (multi-user) | ✓ | 1.29 / 3.92 / 5.83 | Heterogeneous multi-user demodulation |
+| N036 | **CSI-MAE** | 2026-01-07 | Shanghai University | Space–frequency-domain CSI | ✓ | 85.8 / 303.3 | Channel prediction, CSI feedback, user positioning |
+| N037 | **WiFo-E** | 2026-01-14 | Peking University | Space–frequency-domain CSI (heterogeneous FDD channel matrices) | ✓ | 11.20 | End-to-end FDD precoding |
+| N038 | **ICWLM** | 2026-01-19 | Zhejiang University | Spatial-domain CSI or space–time-domain CSI | ✓ | 10.6 | Multi-user precoding, channel prediction |
+| N039 | **HeterCSI** | 2026-01-26 | Beijing University of Posts and Telecommunications | Space–time–frequency-domain CSI | ✓ | 69.9 | Channel reconstruction, channel prediction |
+| N040 | **WirelessJEPA** | 2026-01-28 | University of Calgary | Multi-antenna raw IQ | — | about 0.342 (encoder) | Modulation / AoA recognition, RF fingerprinting, GNSS interference, WiFi protocol and 5G interference recognition |
+| N041 | **RF-MatID** | 2026-01-28 | Nanyang Technological University | VNA time-/frequency-domain RF measurements | — | — | RF material recognition (16 subclasses / 5 superclasses) |
+| N042 | **MMFM4WCS** | 2026-02-03 | Princeton University | Spatial-domain CSI + scene geometry + receiver positions | × | — | Positioning, MU-MIMO precoding / beams, SU-MIMO transmit-receive beams |
+| N043 | **AM-FM** | 2026-02-04 | ADT Research | Time–frequency-domain WiFi CSI amplitude | ✓ | 2 / 5 / 12 | Nine environmental sensing tasks including presence, activity and location |
+| N044 | **IQFM** | 2026-02-06 | University of Calgary | Multi-antenna raw IQ | — | 0.342 | Modulation / AoA recognition, RF fingerprinting, beam prediction |
+| N045 | **Tiny-WiFo** | 2026-02-12 | Peking University | Space–time–frequency-domain CSI | ✓ | 5.5 | Time- / frequency-domain channel prediction |
+| N046 | **RF-GPT** | 2026-02-16 | Khalifa University | Spectrograms (IQ → time–frequency images) | — | 7000 | Modulation recognition, spectrum and interference recognition, waveform generation |
+| N047 | **WWM** | 2026-03-26 | China Mobile Research Institute | Space–time–frequency-domain CSI + point cloud + trajectories | ✓ | — | CSI time-domain prediction, feedback, frequency-domain prediction, beam prediction, positioning |
+| N048 | **MCM** | 2026-03-27 | Xi'an Jiaotong University | Partially missing CSI | — | 5–1000 | CSI feedback, prediction, estimation |
+| N049 | **WiMamba** | 2026-03-27 | Ben-Gurion University of the Negev | Space–frequency-domain CSI | ✓ | 2.5 | LoS/NLoS identification, beam prediction, channel interpolation, positioning |
+| N050 | **JEPA-MSAC** | 2026-03-31 | Great Bay University | Images / radar / LiDAR / GPS / beams | — | — | Position tracking, beam prediction, RSSI prediction |
+| N051 | **GFM** | 2026-04-08 | Southeast University | Wireless interference maps | — | 6.3–50.3 | Multi-objective power control / radio resource allocation |
+| N052 | **WiFo-CF** | 2026-04-10 | Peking University | Space–frequency-domain CSI (heterogeneous users / antennas / subcarriers) | ✓ | 0.10–3.89 active / 1.73–14.18 total | CSI feedback |
+| N053 | **FARM** | 2026-04-19 | The Hong Kong University of Science and Technology (Guangzhou) | — | — | 63.93 | Aerial radio map estimation |
+| N054 | **WiFo-MiSAC** | 2026-04-20 | Peking University | Vision + CSI | ✓ | 27.72 | Channel estimation, channel prediction, beam prediction, range and AoA estimation |
+| N055 | **3D-RoPE** | 2026-05-01 | Beijing University of Posts and Telecommunications | Space–time–frequency-domain CSI | ✓ | 71.3 | CSI reconstruction, channel prediction |
+| N056 | **Foundation Model (scaling study)** | 2026-05-08 | National Taiwan University | Space–frequency-domain CSI matrices | × | 0.104–150 | Channel reconstruction / estimation with pilot-aided test-time training |
+| N057 | **SiFo** | 2026-05-15 | The University of Hong Kong | CSI | — | — | Site-specific CSI feedback |
+| N058 | **PilotWiMAE** | 2026-05-19 | University of California, Irvine | CSI | — | 1.59 | Channel estimation |
+| N059 | **CSI-4CAST** | 2026-05-19 | Georgia Institute of Technology | Space–time–frequency-domain CSI | ✓ | 21.914（TDD）/ 38.636（FDD） | Robustness and generalization evaluation of TDD / FDD channel prediction |
+| N060 | **LWM-CDE** | 2026-05-22 | Arizona State University | — | — | — | Channel representation and dataset transferability assessment |
+| N061 | **ComHymba** | 2026-05-22 | Beijing Jiaotong University | Space–time–frequency-domain CSI | ✓ | 100–800 | Prediction, estimation, UL-DL inference, positioning, path loss, LoS, scene, beam management |
+| N062 | **Multimodal-WFMs** | 2026-05-24 | University of Calgary | Spectrograms / CSI + raw IQ | — | 6.32 (encoder) / 7.11 (with decoder) | RF fingerprinting, interference detection / classification, human sensing, signal classification, 5G positioning |
+| N063 | **LWM-Spectro** | 2026-05-24 | Arizona State University | Baseband IQ spectrograms | — | — | Modulation classification, joint SNR / Doppler classification |
+| N064 | **FM-RME** | 2026-05-24 | Georgia State University | Space–time–frequency radio maps | — | — | Space / time / spectrum radio map estimation, zero-shot transfer |
+| N065 | **LWM-Temporal** | 2026-05-24 | Arizona State University | Angle–delay–time-domain CSI | × | — | Channel prediction |
+| N066 | **SpikeWFM** | 2026-05-28 | Peng Cheng Laboratory | Space–time–frequency-domain CSI | × | 3.5 / 20 / 80 | Robust channel prediction |
+| N067 | **PFM** | 2026-06-01 | Southeast University | Space–time–frequency-domain CSI | ✓ | 24.0 (estimator); about 200 for the original PFM | Predictive channel estimation / channel prediction |
+| N068 | **RA-LWLM** | 2026-06-01 | Chalmers University of Technology | Space–frequency-domain CSI (with angle–delay fingerprints) | ✓ | — | Retrieval-augmented in-context positioning |
+| N069 | **LatentWave** | 2026-06-04 | University of Calgary | Spectrograms / space–frequency-domain CSI | ✓ | 6.4 (encoder) | RF classification, 5G positioning, beam prediction, LoS/NLoS identification |
+| N070 | **RAFC (lightweight adaptive feature composition)** | 2026-06-09 | Peng Cheng Laboratory | Space–time–frequency-domain CSI | × | Backbone 0.57–6.80; RAFC 0.003–0.049 | Channel estimation, channel prediction, beam prediction, localization |
+| N071 | **HS-PINNnet** | 2026-06-20 | Southeast University | Space–frequency-domain CSI → angle–delay-domain CSI | × | — | CSI feedback / reconstruction, multipath parameter estimation |
+| N072 | **CSI-CLIP++** | 2026-06-24 | Xi'an Jiaotong-Liverpool University | Space–frequency-domain CSI + delay-domain CIR | × | 23.5 / 86.6 / 304.3 | LoS/NLoS identification, beam prediction, positioning |
+| N073 | **WiCo-MG** | 2026-07-03 | Peking University | RGB → multipath parameter maps | — | 13.15–887.52 | Generation of multipath parameters such as power, delay, AoD / AoA |
+| N074 | **Foundation Models (early exits)** | 2026-07-06 | University of Calgary | Multi-antenna raw IQ | — | — | Modulation / interference classification, RF fingerprinting, AoA estimation, beam prediction |
+| N075 | **MUSE-FM** | 2026-07-08 | Tsinghua University | Spatial-domain CSI / time–frequency-domain CSI | ✓ | 134.4 | Channel estimation, MIMO detection, decoding, multi-user precoding, positioning |
+| N076 | **FM-Receiver** | 2026-07-14 | Tsinghua University | PUSCH resource grid + LLR | — | 2.84–86.66 (base 38.98) | Channel estimation, equalization, demapping, channel decoding |
+| N077 | **M3F-UAV** | 2026-07-15 | Shanghai Jiao Tong University | Space–frequency-domain CSI + RGB / depth / LiDAR / poses | × | 99.138 | UAV positioning, beam prediction, CSI prediction |
+| N078 | **WFM** | 2026-07-18 | Imperial College London | Space–frequency-domain CSI (user–antenna–subcarrier) | ✓ | 19.08–41.37 | Channel estimation, beamforming, user scheduling, beam selection |
+| N079 | **LMM-EMM** | 2026-07-20 | Seoul National University | Images / trajectories / maps / CKM | — | about 7,000 | Environment-aware mobility management: handover, trajectory / capacity map prediction |
+| N080 | **JEPA-CFM** | 2026-07-22 | Shanghai University | Spatial-domain CSI (FAS ports × BS antennas) | × | — | Spatial channel extrapolation, wireless positioning |
+| N081 | **FM (cross-band CSI reconstruction)** | 2026-07-24 | Shanghai Jiao Tong University | Space–frequency-domain CSI (angle–delay power spectrum) | ✓ | 40.7 | Cross-band CSI reconstruction |
+| N082 | **WiFo-M²** | 2026-07-29 | Peking University | Space–time–frequency-domain CSI (alignment target) + RGB / LiDAR | ✓ | 0.07 (LiDAR) / 9.62 (image) | Beam prediction, channel estimation / interpolation / prediction, positioning |
+| N083 | **Point2Radio** | 2026-08-03 | The Hong Kong University of Science and Technology | Vision + CSI | — | 29.8 | Cross-scenario wireless field prediction, environment reconstruction |
+| N084 | **MultiPathFormer** | 2026-08-05 | Carnegie Mellon University | Multipath parameters (path gain, delay, angle) | — | 35.5 | Channel estimation, beam prediction, wireless positioning, LoS identification |
+| N085 | **WiFo-INR** | 2026-08-08 | Peking University | CSI, vision + CSI | — | — | Channel estimation, channel prediction, CSI feedback |
+| N086 | **A JEPA-Based Field-Layer World Mod…** | 2026-08-10 | Khalifa University | CSI | — | — | Channel prediction, channel estimation, cross-frequency reconstruction |
+| N087 | **WiFo-2** | 2026-08-17 | Peking University | Space–time–frequency-domain CSI | ✓ | 8.3–100.86 (50.86 active in the largest model) | 12 CSI tasks: estimation, prediction, feedback, positioning, beamforming, detection and more |
+| N088 | **Channel2World** | 2026-08-18 | Yonsei University | CSI, IQ / spectrum | — | 9.2 | Wireless positioning, environment-level representation |
+| N089 | **LASCO** | 2026-08-31 | Southeast University | Space–frequency-domain CSI | × | — | CSI feedback / reconstruction for new environments |
+| N090 | **WMFM-OOD** | 2026-09-01 | University of Ottawa | Space–frequency-domain CSI + RGB | × | about 28.2 (23.5 + 4.7) | Out-of-distribution detection for WMFM |
+| N091 | **A Graph Foundation Model for Large…** | 2026-09-06 | Southeast University | Received signals and channel matrices | ✓ | 2.19 | Massive MIMO detection |
+| N092 | **TokenCom** | 2026-09-23 | Hunan Normal University | Vision–language tokens | — | about 2,000 (TaiChi) | VQA, text classification, image / video reconstruction, token-based communication |
+| N093 | **WM4ISAC** | 2026-10-06 | University of Luxembourg | Beam and channel observation sequences | — | — | ISAC beam and blockage prediction |
+| N094 | **CMLP** | 2026-10-06 | Zhejiang Provincial Key Laboratory of Multimodal Communication Networks and Intelligent Information Processing, Zhejiang University | Space–time–frequency-domain CSI | × | 0.313–0.513 | Unified channel inference: estimation, interpolation, prediction, feedback |
+| N095 | **FPM** | 2026-10-07 | Southeast University | CKM map | — | — | Multi-configuration CKM construction / completion |
+| N096 | **LWM-TF** | 2026-10-14 | Arizona State University | — | — | 9.58 | Channel estimation, modulation recognition |
+| N097 | **LWMa** | 2026-10-16 | Tsinghua University | Angle–delay-domain CSI | — | 1.1 | Channel feedback, channel interpolation, LoS/NLoS identification, wireless positioning |
+| N098 | **AWM** | 2026-10-16 | Zhejiang University | CSI | ✓ | 6.38 | Channel acquisition (in-band interpolation, cross-band prediction), wireless positioning |
+| N099 | **ReQuestNet** | 2026-10-19 | Qualcomm AI Research | Time–frequency-domain resource-grid CSI | ✓ | about 1.2 + 0.6 × number of refinement modules | 5G NR channel estimation |
+| N100 | **WiPo** | 2026-11-01 | Peking University | CSI, vision + CSI | ✓ | — | Cooperative sensing, semantic feature transmission |
+| N101 | **Channels4World** | 2026-11-08 | Yonsei University | Other | — | — | Pre-training and cross-environment generalization evaluation of wireless foundation models |
+| N102 | **AirFM-DDA** | 2026-11-09 | Shanghai Jiao Tong University | Delay–Doppler–angle-domain CSI | ✓ | 62.6–140.5 | Channel estimation, channel prediction, beam prediction, LoS classification |
+| N103 | **ConsisFormer** | 2026-11-11 | Peng Cheng Laboratory | Space–time–frequency-domain CSI | × | 9.6 | Channel prediction, beam prediction, positioning, LoS classification |
+| N104 | **AWF** | 2026-11-12 | Nanyang Technological University | Channel gains / noise / constraint sets | — | — | Adversarial water-filling power / resource allocation |
+| N105 | **WiFo-R** | 2026-11-14 | Peking University | CSI | ✓ | 26.4 | Channel estimation, channel prediction, CSI feedback, LoS/NLoS identification |
+| N106 | **WiFo-D** | 2026-11-19 | Peking University | CSI | ✓ | 16.0 | CSI feedback, channel prediction, beam management, wireless positioning |
+| N107 | **FoCI-UniX** | 2026-12-01 | Shanghai Jiao Tong University | CSI | ✓ | 40.7（B）/7.7（S） | Cross-band CSI reconstruction, multi-rate CSI feedback, target-band beam prediction |
+| N108 | **WiFo-MiWorld** | 2026-12-03 | Peking University | CSI, vision + CSI | — | 115.09 (total) / 13.21 (trainable) | RGB generation, channel prediction, ego-trajectory planning |
 
 > Note: 6G-Oriented CSI-Based Multi-Modal… (N002) — ViT backbone 42.6 M; downstream MLP adapter about 0.5 M.
 > Note: WiFo (N007) — WiFo-Large 86.1 M; the family also has Tiny 0.3 / Little 1.4 / Small 5.5 / Base 21.6 M.
 > Note: LWLM (N010) — LWLM encoder 5.27 M; localization decoder 0.07 M.
-> Note: WirelessGPT (N028) — Backbone 79.5 M + 2.1 M downstream adaptation (Table III); the text overview quotes 80 M.
-> Note: Explainable Cross-Modal Foundation… (N032) — 17 M trainable + 109 M frozen (only the last two Transformer layers are fine-tuned).
-> Note: Digital Twin-Based Channel Generat… (N033) — Base model 44.19 M plus a 10.25 M multi-time fusion module; sizes span 14.78–52.60 M.
-> Note: RF-GPT (N045) — RF-GPT-7B (fine-tuned Qwen2.5-VL); a 3B version is also reported.
-> Note: FARM (N052) — FARM-base 63.93 M (Table 6); a FARM-large variant is also reported.
-> Note: WiFo-MiSAC (N053) — 27.72 M in total; 13.05–17.23 M activated per modality (Table XI).
-> Note: PilotWiMAE (N057) — Encoder with 1,594,658 parameters (Tables III / IV).
-> Note: MultiPathFormer (N082) — 35.5 M with environment RAG; 35.26 M without RAG.
-> Note: Channel2World (N086) — Environment encoder about 9.2 M; downstream fine-tuned model about 1.8 M.
-> Note: A Graph Foundation Model for Large… (N089) — GFM 2.19 M; 2.03 M without the MPNN, 0.11 M without the graph Transformer.
-> Note: LWM-TF (N094) — Encoder 8.46 M + decoder 1.12 M.
-> Note: LWMa (N095) — Distributed deployment: 0.77 M at the UE + 0.33 M at the BS (Table VI, varies slightly by task).
-> Note: AWM (N096) — 6.38 M in the default configuration; the 15 ResMLP baselines total 32.1 M.
-> Note: WiPo (N098) — Unified backbone; adapting to a new task adds only about 1–2 M parameters.
-> Note: WiFo-R (N103) — 26.40 M with the shared recurrent structure; 87.85 M when stacked without sharing (Table V).
-> Note: WiFo-D (N104) — Large variant 15.999 M; five sizes spanning 0.263–15.999 M.
-> Note: FoCI-UniX (N105) — Default B model 40.7 M; S model 7.7 M; CSI-feedback adaptation 56.45 M.
-> Note: WiFo-MiWorld (N106) — 115.09 M total; 13.21 M trainable (LoRA).
+> Note: WirelessGPT (N029) — Backbone 79.5 M + 2.1 M downstream adaptation (Table III); the text overview quotes 80 M.
+> Note: Explainable Cross-Modal Foundation… (N033) — 17 M trainable + 109 M frozen (only the last two Transformer layers are fine-tuned).
+> Note: Digital Twin-Based Channel Generat… (N034) — Base model 44.19 M plus a 10.25 M multi-time fusion module; sizes span 14.78–52.60 M.
+> Note: RF-GPT (N046) — RF-GPT-7B (fine-tuned Qwen2.5-VL); a 3B version is also reported.
+> Note: FARM (N053) — FARM-base 63.93 M (Table 6); a FARM-large variant is also reported.
+> Note: WiFo-MiSAC (N054) — 27.72 M in total; 13.05–17.23 M activated per modality (Table XI).
+> Note: PilotWiMAE (N058) — Encoder with 1,594,658 parameters (Tables III / IV).
+> Note: RAFC (lightweight adaptive feature composition) (N070) — WGPT backbone 6.80 M + RAFC 0.049 M; LWM v1.1 backbone 2.47 M + RAFC 0.012 M; ContraWiMAE backbone 0.57 M + RAFC 0.003 M.
+> Note: MultiPathFormer (N084) — 35.5 M with environment RAG; 35.26 M without RAG.
+> Note: Channel2World (N088) — Environment encoder about 9.2 M; downstream fine-tuned model about 1.8 M.
+> Note: A Graph Foundation Model for Large… (N091) — GFM 2.19 M; 2.03 M without the MPNN, 0.11 M without the graph Transformer.
+> Note: LWM-TF (N096) — Encoder 8.46 M + decoder 1.12 M.
+> Note: LWMa (N097) — Distributed deployment: 0.77 M at the UE + 0.33 M at the BS (Table VI, varies slightly by task).
+> Note: AWM (N098) — 6.38 M in the default configuration; the 15 ResMLP baselines total 32.1 M.
+> Note: WiPo (N100) — Unified backbone; adapting to a new task adds only about 1–2 M parameters.
+> Note: WiFo-R (N105) — 26.40 M with the shared recurrent structure; 87.85 M when stacked without sharing (Table V).
+> Note: WiFo-D (N106) — Large variant 15.999 M; five sizes spanning 0.263–15.999 M.
+> Note: FoCI-UniX (N107) — Default B model 40.7 M; S model 7.7 M; CSI-feedback adaptation 56.45 M.
+> Note: WiFo-MiWorld (N108) — 115.09 M total; 13.21 M trainable (LoRA).
 ---
 
 ## Adapted pre-trained models (87)
@@ -463,7 +466,7 @@ Language / vision / vision-language / multimodal backbones or agents reused for 
 | Publication date | For formally published papers, the online publication or issue date of the version of record is used. Conference records may use the conference date; preprints use the date on which the first arXiv version was posted. The basis and source link for every entry are given in the full bibliography. |
 | Ordering | Tables are ordered by publication date, oldest first, matching the code order; the website defaults to newest first. Where the source gives only a month or a year, the month or year is shown and the first day of that month or year is used as the sort key; entries sharing a sort key keep their original order. |
 | First-author institution | Taken from the first author in the byline; where the first author lists several affiliations, the one listed first is used and the remainder are recorded in the affiliation field of the data file. The institution is taken from the author block and affiliation footnotes on the first page, and cross-checked against the institutional e-mail domain. |
-| Original codes | N001–N106 denote native wireless foundation models and P001–P087 adapted pre-trained models. The two groups are numbered independently, oldest first, starting at 001 with three-digit zero padding; the original code is kept in the orig_code field of the data file for cross-reference with existing tables and report PDFs. |
+| Original codes | N001–N108 denote native wireless foundation models and P001–P087 adapted pre-trained models. The two groups are numbered independently, oldest first, starting at 001 with three-digit zero padding; the original code is kept in the orig_code field of the data file for cross-reference with existing tables and report PDFs. |
 | PE with frame-structure priors | Indicates whether the positional encoding exploits the wireless frame structure, such as slots, subcarriers, or antenna layout. The text in parentheses after × gives the positional encoding actually used. |
 | Heterogeneous CSI | Indicates whether the model can handle CSI inputs with different numbers of antennas, bandwidths, or subcarriers. ✓ = yes, × = no. |
 | Pre-trained model category | Listed by model category: language, vision, vision-language, multimodal, and so on. LLM agents call models through prompting; architecture transfer means reusing a large-model architecture and pre-training it on wireless data. |
@@ -478,7 +481,7 @@ Language / vision / vision-language / multimodal backbones or agents reused for 
 - **Data sources**: Entry information is taken from the papers themselves and from publisher records; fields are normalised and released as [`data/models.json`](data/models.json), ready for citation or further processing.
 - **Verification**: For every entry, the publication date and first-author institution are backed by a source link, using publisher records, OpenAlex DOI records, and institutional e-mail domains.
 - **Deduplication**: Where a work exists as both a preprint and a version of record, or as both a conference and a journal paper, only the formally published version is kept, in the order journal > conference > arXiv. Two distinct papers on the same model (for example an IEEE Network letter and a JSAC paper) are kept as separate entries, with parameter counts and tasks checked against each paper; follow-up work with a different technical route (such as WiFo-2 or CSI-CLIP++) is likewise retained.
-- **Codes**: N001–N106 are native wireless foundation models and P001–P087 adapted pre-trained models, numbered independently in each group. Codes follow **publication date, oldest first**, starting at 001 with three-digit zero padding (N001, P001, …); dates known only to the month or year are sorted by the first day of that month or year, and entries sharing a sort key keep their original order. Original codes are preserved in the `orig_code` field for cross-reference with existing tables and report PDFs.
+- **Codes**: N001–N108 are native wireless foundation models and P001–P087 adapted pre-trained models, numbered independently in each group. Codes follow **publication date, oldest first**, starting at 001 with three-digit zero padding (N001, P001, …); dates known only to the month or year are sorted by the first day of that month or year, and entries sharing a sort key keep their original order. Original codes are preserved in the `orig_code` field for cross-reference with existing tables and report PDFs.
 - **Units**: Parameter counts are converted to **M (million)**; entries given in B are converted at 1 B = 1000 M (for example 2.4 B → 2400 M), and the unit is not repeated in the tables.
 - **Missing values**: Fields not disclosed in the source are shown as “—” and are not estimated; disclosed parameter counts enter the scale statistics and figures at their stated values, and all figures follow the abstracts, tables, and experimental sections of the original papers.
 
