@@ -175,14 +175,19 @@ def main():
 
     A("# 无线通信基座模型索引 · Wireless Foundation Models")
     A("")
+    A("> [!IMPORTANT]")
+    A("> 🌐 **在线浏览**")
+    A(">")
+    A("> **[sjtu-wirelessai-lab.github.io/Communication-Foundation-Models](https://sjtu-wirelessai-lab.github.io/Communication-Foundation-Models/)**")
+    A(">")
+    A("> 可搜索、可筛选、可排序，含技术路线对比矩阵，右上角可切换中文 / English；下文 Markdown 表格为静态版本。")
+    A("")
     A("**中文** ｜ [English](README.en.md)")
     A("")
     A("面向**无线接入网（RAN）中的人工智能大模型**研究，系统汇编 2024 年以来公开发表的")
     A("**原生无线大模型**与**预训练大模型适配**两类工作，统一给出**发表时间、第一作者单位、")
     A("输入表征、注意力架构、位置编码、训练数据与规模、参数量、下游任务**，并附完整文献出处。")
     A("")
-    A(f"> 🌐 **在线浏览**：[sjtu-wirelessai-lab.github.io/Communication-Foundation-Models](https://sjtu-wirelessai-lab.github.io/Communication-Foundation-Models/)"
-      "（可搜索、可筛选、含技术路线对比矩阵；右上角可切换中文 / English）")
     A(f"> 📦 **结构化数据**：[data/models.json]"
       f"(https://cdn.jsdelivr.net/gh/{REPO}@main/data/models.json)（jsDelivr CDN，返回 `application/json`，可直接 fetch）")
     A(f"> ⚖️ **许可**：数据与文档 [CC BY 4.0](LICENSE)，站点代码 [MIT](LICENSE-CODE)——转载或再分发请保留署名")
@@ -400,6 +405,13 @@ def main():
 
     B("# Wireless Foundation Models · An Index")
     B("")
+    B("> [!IMPORTANT]")
+    B("> 🌐 **Browse online**")
+    B(">")
+    B("> **[sjtu-wirelessai-lab.github.io/Communication-Foundation-Models](https://sjtu-wirelessai-lab.github.io/Communication-Foundation-Models/)**")
+    B(">")
+    B("> Searchable, filterable and sortable, with a technical-route comparison matrix and a 中文 / English switch; the Markdown tables below are the static version.")
+    B("")
     B("[中文](README.md) ｜ **English**")
     B("")
     B("A systematic compilation of publicly released work on **artificial-intelligence foundation")
@@ -409,9 +421,6 @@ def main():
     B("architecture, positional encoding, training data and scale, parameter count, and downstream")
     B("tasks**, together with full bibliographic sources.")
     B("")
-    B("> 🌐 **Browse online**: [sjtu-wirelessai-lab.github.io/Communication-Foundation-Models]"
-      "(https://sjtu-wirelessai-lab.github.io/Communication-Foundation-Models/)"
-      " (searchable, filterable, with a technical-route comparison matrix; switch between 中文 / English at the top right)")
     B("> 📦 **Structured data**: [data/models.json]"
       f"(https://cdn.jsdelivr.net/gh/{REPO}@main/data/models.json)"
       " (jsDelivr CDN, served as `application/json`, ready to fetch)")

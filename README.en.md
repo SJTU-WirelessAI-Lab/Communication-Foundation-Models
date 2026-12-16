@@ -1,5 +1,12 @@
 # Wireless Foundation Models · An Index
 
+> [!IMPORTANT]
+> 🌐 **Browse online**
+>
+> **[sjtu-wirelessai-lab.github.io/Communication-Foundation-Models](https://sjtu-wirelessai-lab.github.io/Communication-Foundation-Models/)**
+>
+> Searchable, filterable and sortable, with a technical-route comparison matrix and a 中文 / English switch; the Markdown tables below are the static version.
+
 [中文](README.md) ｜ **English**
 
 A systematic compilation of publicly released work on **artificial-intelligence foundation
@@ -9,7 +16,6 @@ for **publication date, first-author institution, input representation, attentio
 architecture, positional encoding, training data and scale, parameter count, and downstream
 tasks**, together with full bibliographic sources.
 
-> 🌐 **Browse online**: [sjtu-wirelessai-lab.github.io/Communication-Foundation-Models](https://sjtu-wirelessai-lab.github.io/Communication-Foundation-Models/) (searchable, filterable, with a technical-route comparison matrix; switch between 中文 / English at the top right)
 > 📦 **Structured data**: [data/models.json](https://cdn.jsdelivr.net/gh/SJTU-WirelessAI-Lab/Communication-Foundation-Models@main/data/models.json) (jsDelivr CDN, served as `application/json`, ready to fetch)
 > ⚖️ **License**: data and documentation [CC BY 4.0](LICENSE), site code [MIT](LICENSE-CODE) — please retain attribution when reusing or redistributing
 
