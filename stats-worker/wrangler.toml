@@ -5,7 +5,7 @@ compatibility_date = "2026-12-16"
 [[d1_databases]]
 binding = "DB"
 database_name = "cfm-stats"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "3a1df3b8-22d7-4d57-8263-892113a777f0"
 
 # 通过以下命令写入密钥（不要写进仓库）：
 #   npx wrangler secret put IP_SALT
