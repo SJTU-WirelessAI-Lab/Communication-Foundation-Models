@@ -125,5 +125,11 @@
  "预训练390K（312K/78K）；下游12K＋45K": "Pre-training 390K (312K / 78K); downstream 12K + 45K",
  "每场景2,000 BS–UE样本；下游训练比例5%–80%": "2,000 BS–UE samples per scene; downstream training ratio 5%–80%",
  "50 MHz带宽；32天线；8子载波；序列长24": "50 MHz bandwidth; 32 antennas; 8 subcarriers; sequence length 24",
- "SpectrumNet：128×128、10 m分辨率、3高度、5频段（150 MHz–22 GHz）；RadioMapSeer 700；PMNet 11,000+": "SpectrumNet: 128x128, 10 m resolution, 3 heights, 5 bands (150 MHz-22 GHz); RadioMapSeer 700; PMNet 11,000+"
+ "SpectrumNet：128×128、10 m分辨率、3高度、5频段（150 MHz–22 GHz）；RadioMapSeer 700；PMNet 11,000+": "SpectrumNet: 128x128, 10 m resolution, 3 heights, 5 bands (150 MHz-22 GHz); RadioMapSeer 700; PMNet 11,000+",
+ "300场景×133 Rx位置＝39,900信道样本；0.5 GHz带宽、512子载波": "300 scenes × 133 Rx locations = 39,900 channel samples; 0.5 GHz bandwidth, 512 subcarriers",
+ "训练163,499；Singapore 23,955适配；Frankfurt 8,314零样本；留出40/80 km/h与2.6/6.0 GHz": "163,499 pretraining; 23,955 Singapore adaptation; 8,314 Frankfurt zero-shot; 40/80 km/h and 2.6/6.0 GHz held out",
+ "QuaDRiGa 19子集（D1–D16预训练、D17–D19下游）；DICHASUS 四AP室内工厂": "19 QuaDRiGa subsets (D1–D16 pretraining, D17–D19 downstream); DICHASUS indoor factory with four APs",
+ "94,458张射频图；128×128（10 m）；高度1.5/30/200 m；150 MHz–22 GHz": "94,458 radio maps; 128×128 (10 m); heights 1.5/30/200 m; 150 MHz–22 GHz",
+ "3,584训练＋512验证（按场景划分）；测试1,024名义场景＋512双径场景": "3,584 training + 512 dev (split by scene); test 1,024 nominal scenes + 512 two-path scenes",
+ "14项任务；决策头以36,000个新生成场景拟合；实测17频点×5类": "14 tasks; decision head fitted on 36,000 freshly generated scenes; 17 tuning frequencies × 5 classes"
 }

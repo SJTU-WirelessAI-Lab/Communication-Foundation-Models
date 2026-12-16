@@ -100,7 +100,10 @@
   "频谱图＋WiFi/5G CSI": "Spectrograms + WiFi / 5G CSI",
   "频谱图／空频域CSI": "Spectrograms / space–frequency-domain CSI",
   "其他": "Other",
-  "射频图＋建筑图＋元数据＋文本提示": "Radio map + building map + metadata + text prompt"
+  "射频图＋建筑图＋元数据＋文本提示": "Radio map + building map + metadata + text prompt",
+  "坐标辐射图＋材质点云＋收发位置": "Coordinate radiation maps + material-aware point clouds + Tx/Rx locations",
+  "CSI＋UE轨迹＋3D点云": "CSI + UE trajectories + 3-D point clouds",
+  "稀疏测量＋建筑布局＋频段/高度提示": "Sparse measurements + building layouts + band/altitude prompts"
  },
  "attn": {
   "12层Transformer全局注意力＋稀疏MoE": "12-layer Transformer global attention + sparse MoE",
@@ -190,7 +193,11 @@
   "共享Transformer编码器＋跨注意力解码器": "Shared Transformer encoder + cross-attention decoder",
   "冻结WFM主干＋路由适配器特征组合": "Frozen WFM backbone + routing adapter for feature composition",
   "DiT全局注意力＋频率感知MoE": "DiT global attention + frequency-aware MoE",
-  "去噪U-Net交叉注意力＋CLIP文本编码器": "Denoising U-Net cross-attention + CLIP text encoder"
+  "去噪U-Net交叉注意力＋CLIP文本编码器": "Denoising U-Net cross-attention + CLIP text encoder",
+  "双端生成式 Transformer（Tx/Rx 独立解码＋跨模态融合＋匈牙利匹配）": "Dual-side generative Transformer (independent Tx/Rx decoding + cross-modal fusion + Hungarian matching)",
+  "多模态 MoE Transformer 编码器＋JEPA 潜在预测（MMoE）": "Multimodal MoE Transformer encoder + JEPA latent prediction (MMoE)",
+  "MAE（6层编码器＋4层解码器）＋低秩掩码（Gumbel-Sigmoid＋Log-Det）": "MAE (6-layer encoder + 4-layer decoder) + low-rank masking (Gumbel-Sigmoid + Log-Det)",
+  "UNet 编码器–解码器（残差块＋自注意力）＋提示学习": "UNet encoder–decoder (residual blocks + self-attention) + prompt learning"
  },
  "attn_family": {
   "全局 Transformer 注意力": "Global Transformer attention",
@@ -239,7 +246,8 @@
   "三维正弦位置编码（时/空/频）": "3-D sinusoidal positional encoding (time / space / frequency)",
   "×（RF元数据条件）": "× (conditioned on RF metadata)",
   "×（频段正余弦编码）": "× (sinusoidal frequency encoding)",
-  "×（正弦元数据编码）": "× (sinusoidal metadata encoding)"
+  "×（正弦元数据编码）": "× (sinusoidal metadata encoding)",
+  "×（三维正余弦编码）": "× (3-D sinusoidal encoding)"
  },
  "category": {
   "多模态模型": "Multimodal model",
@@ -324,7 +332,9 @@
   "基于LLM的接收机": "LLM-based receiver",
   "基于LLaMA的视觉骨干": "LLaMA-based vision backbone",
   "沿用Gemma-2B、GPT-2、LLaMA-7B、Mistral-7B、Phi-1等架构，以RF数据预训练": "Gemma-2B, GPT-2, LLaMA-7B, Mistral-7B and Phi-1 architectures pre-trained on RF data",
-  "蒸馏GPT-2（对比BERT）；多传感器编码前端": "Distilled GPT-2 (vs. BERT); multi-sensor encoding front-end"
+  "蒸馏GPT-2（对比BERT）；多传感器编码前端": "Distilled GPT-2 (vs. BERT); multi-sensor encoding front-end",
+  "Florence-2（任务条件编码器–解码器，多任务联合微调）": "Florence-2 (task-conditioned encoder–decoder, jointly fine-tuned on multiple tasks)",
+  "Qwen2.5-VL-3B（默认）/LFM2.5-VL-1.6B；两阶段转换＋共享概率决策头": "Qwen2.5-VL-3B (default) / LFM2.5-VL-1.6B; two-stage conversion + shared probabilistic decision head"
  },
  "params_note": {
   "17 M 可训练 ＋ 109 M 冻结（仅微调最后两层 Transformer）": "17 M trainable + 109 M frozen (only the last two Transformer layers are fine-tuned)",
@@ -357,7 +367,9 @@
   "默认配置 6.38 M；对比的 15 个 ResMLP 基线合计 32.1 M": "6.38 M in the default configuration; the 15 ResMLP baselines total 32.1 M",
   "默认B模型40.7 M；S模型7.7 M；CSI反馈适配56.45 M": "Default B model 40.7 M; S model 7.7 M; CSI-feedback adaptation 56.45 M",
   "总参数115.09 M；可训练13.21 M（LoRA）": "115.09 M total; 13.21 M trainable (LoRA)",
-  "WGPT主干6.80 M＋RAFC 0.049 M；LWM v1.1主干2.47 M＋RAFC 0.012 M；ContraWiMAE主干0.57 M＋RAFC 0.003 M": "WGPT backbone 6.80 M + RAFC 0.049 M; LWM v1.1 backbone 2.47 M + RAFC 0.012 M; ContraWiMAE backbone 0.57 M + RAFC 0.003 M"
+  "WGPT主干6.80 M＋RAFC 0.049 M；LWM v1.1主干2.47 M＋RAFC 0.012 M；ContraWiMAE主干0.57 M＋RAFC 0.003 M": "WGPT backbone 6.80 M + RAFC 0.049 M; LWM v1.1 backbone 2.47 M + RAFC 0.012 M; ContraWiMAE backbone 0.57 M + RAFC 0.003 M",
+  "21.43 M（3.42 GFLOPs，单批推理 14.46 ms）": "21.43 M (3.42 GFLOPs, 14.46 ms per batch)",
+  "默认 Qwen2.5-VL-3B（3.75B/3750 M），另有 LFM2.5-VL-1.6B（1600 M）": "Default Qwen2.5-VL-3B (3.75 B / 3750 M); also LFM2.5-VL-1.6B (1600 M)"
  },
  "params_text": {
   "0.07（LiDAR）/ 9.62（图像）": "0.07 (LiDAR) / 9.62 (image)",

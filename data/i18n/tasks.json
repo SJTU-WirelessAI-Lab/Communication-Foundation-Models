@@ -193,5 +193,11 @@
  "信道估计、信道预测、波束预测、定位": "Channel estimation, channel prediction, beam prediction, localization",
  "时域信道预测、频域信道预测、室外定位": "Time-domain channel prediction, frequency-domain channel prediction, outdoor localization",
  "时序CSI预测、空间/频域CSI重建": "Temporal CSI prediction, spatial/frequency CSI reconstruction",
- "多频段射频图预测、缺失值补全": "Multi-band radio map prediction and imputation"
+ "多频段射频图预测、缺失值补全": "Multi-band radio map prediction and imputation",
+ "多径参数预测、宽带信道重建、未见场景泛化": "Multipath parameter prediction, wideband channel reconstruction, unseen-scene generalization",
+ "CSI预测、CSI反馈、波束预测、定位、无线环境重建": "CSI prediction, CSI feedback, beam prediction, localization, wireless environment reconstruction",
+ "信道重建、信道预测、无线定位": "Channel reconstruction, channel prediction, wireless localization",
+ "多频段3D射频图构建、跨环境零样本泛化": "Multiband 3-D radio map construction, cross-environment zero-shot generalization",
+ "全场景射频检测、物理属性 grounding、指定区域识别": "Full-scene RF detection, physical grounding, supplied-region identification",
+ "无线制式识别、宽带重叠检测、宽带调制分类、WLAN用户计数、NR信息抽取": "Wireless technology recognition, wideband overlap detection, wideband modulation classification, WLAN user counting, NR information extraction"
 }

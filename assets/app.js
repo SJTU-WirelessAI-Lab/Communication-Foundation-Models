@@ -216,7 +216,7 @@
   // ---------------------------------------------------------------- 静态文案（英文；中文以页面原文为准）
   var EN = {
     'meta.title': 'Wireless Foundation Models | An Index for Radio Access Networks',
-    'meta.desc': 'An index of wireless foundation models for radio access networks: 197 papers from 2024 to 2026 covering native wireless foundation models and adapted pre-trained large models, tabulating input representation, attention architecture, positional encoding, training data, parameter count and downstream tasks.',
+    'meta.desc': 'An index of wireless foundation models for radio access networks: 203 papers from 2024 to 2026 covering native wireless foundation models and adapted pre-trained large models, tabulating input representation, attention architecture, positional encoding, training data, parameter count and downstream tasks.',
 
     'brand.name': 'Wireless Foundation Models',
     'brand.sub': 'for Radio Access Networks',
@@ -267,15 +267,15 @@
     'mx.note': 'Matrix values come directly from the source fields without second-hand inference; the full wording is given in each card.',
 
     'sec.stats.h': 'Scale and growth',
-    'sec.stats.p': 'Based on publicly verifiable parameter counts (73 native, 38 adapted) and publication months; every entry is counted at the parameter count disclosed in its paper, consistent with the README.',
+    'sec.stats.p': 'Based on publicly verifiable parameter counts (79 native, 39 adapted) and publication months; every entry is counted at the parameter count disclosed in its paper, consistent with the README.',
     'f1.h': 'CSI still dominates the input representation',
-    'f1.p': '65 native models take CSI as input (63%), 23 use vision / multimodal data and 13 use IQ / spectrum; CIR and time series remain marginal.',
+    'f1.p': '72 native models take CSI as input (63%), 28 use vision / multimodal data and 13 use IQ / spectrum; CIR and time series remain marginal.',
     'f2.h': 'Heterogeneous CSI has become an expected capability',
-    'f2.p': '39 native models declare that they handle inputs with different antenna counts, bandwidths or subcarrier counts (38%); 19 state that they do not, and 45 leave it unstated.',
-    'f3.h': 'The two routes differ by a factor of 6.8 in scale',
-    'f3.p': 'The median native model has 38.6 M parameters; the median adapted model has 264.6 M, inheriting 100 M to 1 B class language / vision backbones.',
+    'f2.p': '40 native models declare that they handle inputs with different antenna counts, bandwidths or subcarrier counts (35%); 23 state that they do not, and 51 leave it unstated.',
+    'f3.h': 'The two routes differ by a factor of 7.4 in scale',
+    'f3.p': 'The median native model has 40.7 M parameters; the median adapted model has 300.0 M, inheriting 100 M to 1 B class language / vision backbones.',
     'fig1.alt': 'Cumulative distribution of parameter counts for native wireless foundation models and adapted pre-trained models',
-    'fig1.cap': '<b>Figure 1　Parameter distribution.</b> Each model is counted at its largest publicly released size; B is converted at 1 B = 1000 M; records marked “—” or described only as proprietary / not applicable are excluded (73 native, 38 adapted).',
+    'fig1.cap': '<b>Figure 1　Parameter distribution.</b> Each model is counted at its largest publicly released size; B is converted at 1 B = 1000 M; records marked “—” or described only as proprietary / not applicable are excluded (79 native, 39 adapted).',
     'fig2.alt': 'Cumulative number of models of both routes by publication month',
     'fig2.cap': '<b>Figure 2　Cumulative number of models over time.</b> The vertical axis gives the cumulative count of models proposed up to that point (by publication year and month); several models from the same month accumulate at a single point. Within the scope of this index, the native cumulative count overtakes the adapted one in 2026-07.',
 
@@ -287,8 +287,8 @@
     'sec.about.p': 'Scope, counting conventions and how the index is maintained.',
     'about.scope.h': 'Scope',
     'about.scope.p': 'Covers research on <strong>large AI models for wireless access networks (RAN)</strong>, spanning channel estimation / prediction / feedback, beam management and precoding, positioning and sensing, spectrum and interference recognition, resource allocation, receivers and decoding, and semantic or multimodal fusion.',
-    'about.scope.li1': 'January 2024 – December 2026, 197 papers: 110 native wireless foundation models (N001–N110) and 87 adapted pre-trained models (P001–P087)',
-    'about.scope.li2': '76 first-author organizations across 17 countries / regions',
+    'about.scope.li1': 'January 2024 – December 2026, 203 papers: 114 native wireless foundation models (N001–N114) and 89 adapted pre-trained models (P001–P089)',
+    'about.scope.li2': '78 first-author organizations across 17 countries / regions',
     'about.scope.li3': 'IDs run <strong>from earliest to latest</strong> by publication date (N001 is the earliest, zero-padded to three digits); the original numbering is kept in the <code>orig_code</code> field for cross-checking against existing tables',
     'about.scope.li4': '“—” means not stated in the source or not applicable; nothing is inferred or filled in',
     'about.fields.h': 'Field conventions',

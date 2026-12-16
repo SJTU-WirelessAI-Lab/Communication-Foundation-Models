@@ -168,5 +168,11 @@
  "DeepMIMO（21场景：预训练15＋下游6）": "DeepMIMO (21 scenes: 15 for pre-training + 6 for downstream)",
  "DeepMIMO（预训练16场景/3基站；下游City 9、City 16）＋便携SDR测试床": "DeepMIMO (16 pre-training scenes / 3 BS; downstream City 9 and City 16) + portable SDR testbed",
  "DeepMIMO O1（BS5–BS8；3.4/3.5/28 GHz）": "DeepMIMO O1 (BS5–BS8; 3.4/3.5/28 GHz)",
- "SpectrumNet（15,300城市地图、11类地形）、RadioMapSeer、PMNet": "SpectrumNet (15,300 urban maps, 11 terrain types), RadioMapSeer, PMNet"
+ "SpectrumNet（15,300城市地图、11类地形）、RadioMapSeer、PMNet": "SpectrumNet (15,300 urban maps, 11 terrain types), RadioMapSeer, PMNet",
+ "Blender 室内办公场景＋Wireless InSite 射线追踪（28 GHz）": "Blender indoor office scenes + Wireless InSite ray tracing (28 GHz)",
+ "Sionna RT 城市射线追踪（8城区、3.5 GHz）": "Sionna RT urban ray tracing (8 districts, 3.5 GHz)",
+ "QuaDRiGa 仿真 D1–D19；DICHASUS 实测定位": "QuaDRiGa simulation D1–D19; DICHASUS measured localization",
+ "SpectrumNet（15,300区域、11类场景、3高度、5频段）": "SpectrumNet (15,300 areas, 11 scenario types, 3 heights, 5 bands)",
+ "合成射频场景（OFDM/QPSK/FSK 混合，随机功率与位置）": "Synthetic RF scenes (mixed OFDM/QPSK/FSK, randomized power and placement)",
+ "RF-GPT 五个基准（合成 RF 数据）；SDR 实测 17 调谐频点": "Five RF-GPT benchmarks (synthetic RF data); SDR measurements at 17 tuning frequencies"
 }
