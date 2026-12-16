@@ -1,0 +1,44 @@
+/* 访问统计：每次页面加载上报一次页面浏览，并读取累计访问量。
+   配置方式：在 index.html 中设置 window.CFM_STATS_ENDPOINT = 'https://<worker>.workers.dev'; */
+(function () {
+  'use strict';
+
+  var STATS_HOSTS = { 'sjtu-wirelessai-lab.github.io': true };
+  var endpoint = String(window.CFM_STATS_ENDPOINT || '').replace(/\/+$/, '');
+  var state = window.CFM_STATS = window.CFM_STATS || {};
+  state.endpoint = endpoint;
+  if (typeof state.total !== 'number') state.total = null;
+  if (!endpoint || !STATS_HOSTS[location.hostname]) return;
+
+  var visitUrl = endpoint + '/api/visit';
+  var payload = JSON.stringify({ path: location.pathname, ref: document.referrer });
+
+  // 每次页面加载上报一次；sendBeacon 在页面关闭时也能可靠发出
+  var sent = false;
+  try {
+    if (navigator.sendBeacon) sent = navigator.sendBeacon(visitUrl, payload);
+  } catch (e) { sent = false; }
+  if (!sent) {
+    try {
+      fetch(visitUrl, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
+        body: payload,
+        keepalive: true
+      }).catch(function () {});
+    } catch (e) { /* ignore */ }
+  }
+
+  // 读取公开的累计访问量（接口不返回 IP 明细）
+  fetch(endpoint + '/api/public', { cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      var n = d && Number(d.total);
+      if (typeof n !== 'number' || !isFinite(n)) return;
+      state.total = Math.max(0, Math.round(n));
+      try {
+        window.dispatchEvent(new CustomEvent('cfm:visits', { detail: state }));
+      } catch (e) { /* ignore */ }
+    })
+    .catch(function () {});
+})();

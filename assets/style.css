@@ -334,6 +334,8 @@ table.matrix td.cell-n { background: transparent; }
 .site-footer .wrap { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; }
 .site-footer p { margin: 0; font-size: 13px; color: var(--text-3); }
 .site-footer .links { display: flex; gap: 16px; font-size: 13px; }
+.site-footer .visit-count { white-space: nowrap; }
+.site-footer .visit-count b { color: var(--text); font-weight: 650; }
 
 /* ---------- responsive ---------- */
 @media (max-width: 720px) {

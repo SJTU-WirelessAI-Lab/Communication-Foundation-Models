@@ -1,0 +1,12 @@
+name = "cfm-stats"
+main = "src/index.js"
+compatibility_date = "2026-12-16"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cfm-stats"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+# 通过以下命令写入密钥（不要写进仓库）：
+#   npx wrangler secret put IP_SALT
+#   npx wrangler secret put STATS_TOKEN

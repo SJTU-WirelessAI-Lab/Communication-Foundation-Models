@@ -682,6 +682,24 @@
     if (clr) clr.hidden = !n;
   }
 
+  /** 页脚累计访问量：每次页面加载统计一次页面浏览量；未配置统计接口时不显示 */
+  function renderVisitCount() {
+    var el = $('visit-count');
+    if (!el) return;
+    var st = window.CFM_STATS;
+    var n = st && typeof st.total === 'number' && isFinite(st.total) ? st.total : null;
+    if (n === null) {
+      el.hidden = true;
+      el.textContent = '';
+      return;
+    }
+    el.hidden = false;
+    var num = Math.max(0, Math.round(n)).toLocaleString(LANG === 'en' ? 'en-US' : 'zh-CN');
+    el.innerHTML = LANG === 'en'
+      ? ' · <b>' + num + '</b> visits'
+      : ' · 累计访问 <b>' + num + '</b> 次';
+  }
+
   // ---------------------------------------------------------------- 语言
   function collectStatic() {
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
@@ -737,6 +755,7 @@
     renderMatrixNative();
     renderMatrixAdapted();
     paintAbbr();
+    renderVisitCount();
   }
 
   function setLang(lang, remember) {
@@ -781,6 +800,8 @@
   }
 
   function bind() {
+    window.addEventListener('cfm:visits', renderVisitCount);
+
     $('search').addEventListener('input', function () {
       state.q = this.value.trim();
       renderFacets();

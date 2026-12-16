@@ -25,3 +25,7 @@ data/source.xlsx
 # Python 缓存
 __pycache__/
 *.pyc
+
+# Cloudflare Worker 本地状态与密钥
+stats-worker/.wrangler/
+stats-worker/.dev.vars
