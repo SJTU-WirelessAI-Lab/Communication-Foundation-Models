@@ -307,6 +307,9 @@
     'about.cite.p3': 'Data and documentation are licensed under <a href="LICENSE" target="_blank" rel="noopener">CC BY 4.0</a> and may be freely copied, adapted and redistributed with attribution and an indication of changes; the site code is under <a href="LICENSE-CODE" target="_blank" rel="noopener">MIT</a>.',
     'about.cite.p4': '<a href="https://github.com/SJTU-WirelessAI-Lab/Communication-Foundation-Models/issues" target="_blank" rel="noopener">Open an issue &#8599;</a>',
 
+    'legend.native': 'Native wireless foundation models',
+    'legend.adapted': 'Adapted pre-trained large models',
+
     'footer.copy': 'Wireless Foundation Models Index · maintained by SJTU-WirelessAI-Lab · Maintainer: Jianhua Mo (School of Integrated Circuits, Shanghai Jiao Tong University)',
     'footer.data': 'Data (JSON)',
     'footer.license': 'License (CC BY 4.0)'
@@ -482,7 +485,7 @@
     var country = m.country_label && m.country_label !== '未标注'
       ? ' · ' + esc(tr('country_label', m.country_label)) : '';
 
-    return '<article class="card">' +
+    return '<article class="card kind-' + (isN ? 'native' : 'adapted') + '">' +
       '<div class="card-top">' +
         '<div class="card-title">' + title +
           '<div class="org">' + esc(dash(tr('org', m.org))) + country + '</div>' +

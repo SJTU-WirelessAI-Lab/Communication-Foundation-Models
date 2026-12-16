@@ -209,7 +209,7 @@ section { padding: 52px 0; }
   transition: transform .16s, box-shadow .18s, border-color .18s;
 }
 .card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); border-color: var(--border-strong); }
-.card.is-self { border-color: #b8c8ff; background: linear-gradient(180deg, #f7f9ff 0%, #fff 42%); }
+.card.is-self { box-shadow: 0 0 0 2px rgba(37, 99, 235, .28), var(--shadow-sm); }
 
 .card-top { display: flex; align-items: flex-start; gap: 12px; }
 .card-title { flex: 1; min-width: 0; }
@@ -648,3 +648,51 @@ html[lang="en"] .facet-label .scope {
   .facet-label, html[lang="en"] .facet-label { flex: none; padding-top: 0; }
   .active-count { margin-left: 0; }
 }
+
+/* ==========================================================================
+   卡片类别配色（2026-12）：原生 = 蓝，适配 = 琥珀橙
+   左侧色条 + 顶部浅色渐变 + 同色系边框 + 编号徽章着色，颜色之外保留 N/P 前缀与图例
+   ========================================================================== */
+:root {
+  --native: #1d4ed8;
+  --native-soft: #e8eeff;
+  --native-border: #c7d5fb;
+  --adapted: #b45309;
+  --adapted-soft: #fdf1de;
+  --adapted-border: #f0d2a2;
+}
+
+.card.kind-native,
+.card.kind-adapted {
+  overflow: hidden;
+  border-color: var(--k-border);
+  background: linear-gradient(180deg, var(--k-soft) 0%, var(--surface) 46%);
+}
+.card.kind-native { --k: var(--native); --k-soft: var(--native-soft); --k-border: var(--native-border); }
+.card.kind-adapted { --k: var(--adapted); --k-soft: var(--adapted-soft); --k-border: var(--adapted-border); }
+
+.card.kind-native::before,
+.card.kind-adapted::before {
+  content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px;
+  background: var(--k);
+}
+.card.kind-native:hover { border-color: var(--native); }
+.card.kind-adapted:hover { border-color: var(--adapted); }
+
+/* 年份徽章改为中性灰，避免蓝色与「原生」语义冲突 */
+.badge-year { color: var(--text-2); background: var(--bg-alt); }
+
+/* 编号徽章按类别着色：N 蓝、P 橙 */
+.card.kind-native .badge-code,
+.card.kind-adapted .badge-code {
+  color: #fff; font-weight: 700; padding: 3px 8px;
+}
+.card.kind-native .badge-code { background: var(--native); }
+.card.kind-adapted .badge-code { background: var(--adapted); }
+
+/* 类别图例 */
+.kind-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; margin: -6px 0 16px; font-size: 12.5px; color: var(--text-2); }
+.kind-legend-item { display: inline-flex; align-items: center; gap: 6px; }
+.kind-legend-item i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; }
+.kind-legend-item.kind-native i { background: var(--native); }
+.kind-legend-item.kind-adapted i { background: var(--adapted); }
