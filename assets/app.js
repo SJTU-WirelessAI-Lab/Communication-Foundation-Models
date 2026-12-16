@@ -498,21 +498,14 @@
     '</article>';
   }
 
-  function gridHead(kind, n, desc) {
-    return '<div class="grid-head' + (kind === 'adapted' ? ' gen' : '') + '">' +
-      '<h3>' + esc(kind === 'native' ? U('grid.native') : U('grid.adapted')) + ' ' + n + '</h3>' +
-      '<span>' + esc(desc) + '</span></div>';
-  }
-
   function renderGrid() {
     var host = $('grid-host');
+    // 原生与适配模型混合为一张列表，统一按当前排序（默认发表时间新→旧）排列，不再分组
     var hit = sortModels(MODELS.filter(matches));
-    var nat = hit.filter(function (m) { return m.kind === 'native'; });
-    var adp = hit.filter(function (m) { return m.kind === 'adapted'; });
 
     var line = LANG === 'en'
-      ? '<b>' + hit.length + '</b> entries · native <b>' + nat.length + '</b> · adapted <b>' + adp.length + '</b>'
-      : '共 <b>' + hit.length + '</b> 条 · 原生 <b>' + nat.length + '</b> · 适配 <b>' + adp.length + '</b>';
+      ? '<b>' + hit.length + '</b> entries'
+      : '共 <b>' + hit.length + '</b> 条';
     $('result-line').innerHTML = line;
 
     if (!hit.length) {
@@ -520,16 +513,7 @@
       return;
     }
 
-    var html = '';
-    if (nat.length) {
-      html += gridHead('native', nat.length, U('grid.nativeDesc'));
-      html += '<div class="grid">' + nat.map(card).join('') + '</div>';
-    }
-    if (adp.length) {
-      html += gridHead('adapted', adp.length, U('grid.adaptedDesc'));
-      html += '<div class="grid">' + adp.map(card).join('') + '</div>';
-    }
-    host.innerHTML = html;
+    host.innerHTML = '<div class="grid">' + hit.map(card).join('') + '</div>';
   }
 
   // ---------------------------------------------------------------- 矩阵
