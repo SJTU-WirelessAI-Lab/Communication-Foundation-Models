@@ -82,7 +82,8 @@ export default {
            VALUES (?, ?, ?, ?, ?, ?, ?, ?)`
         ).bind(ts, path, masked, ipHash, country, city, ua, referer).run();
 
-        return json({ ok: true }, 200, cors);
+        const total = await env.DB.prepare('SELECT COUNT(*) AS n FROM visits').first();
+        return json({ ok: true, total: countOf(total) }, 200, cors);
       }
 
       if (url.pathname === '/api/public' && req.method === 'GET') {

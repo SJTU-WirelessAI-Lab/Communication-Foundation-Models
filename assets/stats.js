@@ -13,32 +13,41 @@
   var visitUrl = endpoint + '/api/visit';
   var payload = JSON.stringify({ path: location.pathname, ref: document.referrer });
 
-  // 每次页面加载上报一次；sendBeacon 在页面关闭时也能可靠发出
-  var sent = false;
-  try {
-    if (navigator.sendBeacon) sent = navigator.sendBeacon(visitUrl, payload);
-  } catch (e) { sent = false; }
-  if (!sent) {
+  function showTotal(value) {
+    var n = Number(value);
+    if (typeof n !== 'number' || !isFinite(n)) return;
+    state.total = Math.max(0, Math.round(n));
     try {
+      window.dispatchEvent(new CustomEvent('cfm:visits', { detail: state }));
+    } catch (e) { /* ignore */ }
+  }
+
+  // 兜底：读取公开的累计访问量（接口不返回 IP 明细）
+  function loadTotal() {
+    fetch(endpoint + '/api/public', { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) { if (d) showTotal(d.total); })
+      .catch(function () {});
+  }
+
+  // 每次页面加载上报一次；POST 返回写入后的最新累计数，避免与查询产生竞态
+  try {
+    if (typeof fetch === 'function') {
       fetch(visitUrl, {
         method: 'POST',
         headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
         body: payload,
         keepalive: true
-      }).catch(function () {});
-    } catch (e) { /* ignore */ }
-  }
-
-  // 读取公开的累计访问量（接口不返回 IP 明细）
-  fetch(endpoint + '/api/public', { cache: 'no-store' })
-    .then(function (r) { return r.ok ? r.json() : null; })
-    .then(function (d) {
-      var n = d && Number(d.total);
-      if (typeof n !== 'number' || !isFinite(n)) return;
-      state.total = Math.max(0, Math.round(n));
-      try {
-        window.dispatchEvent(new CustomEvent('cfm:visits', { detail: state }));
-      } catch (e) { /* ignore */ }
-    })
-    .catch(function () {});
+      })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (d) {
+          if (d && typeof d.total === 'number') showTotal(d.total);
+          else loadTotal();
+        })
+        .catch(loadTotal);
+      return;
+    }
+    if (navigator.sendBeacon) navigator.sendBeacon(visitUrl, payload);
+  } catch (e) { /* ignore */ }
+  loadTotal();
 })();
