@@ -383,7 +383,7 @@ def main():
     A("")
     A("---")
     A("")
-    A(f"© 2026 SJTU-WirelessAI-Lab · 数据截至 {meta['last_month']}")
+    A(f"© 2026 SJTU-WirelessAI-Lab · 维护者：莫建华（上海交通大学集成电路学院）· 数据截至 {meta['last_month']}")
 
     # ==================== 英文版 README.en.md ====================
     F = i18n["fields"]
@@ -642,7 +642,7 @@ def main():
     B("")
     B("---")
     B("")
-    B(f"© 2026 SJTU-WirelessAI-Lab · Data current as of {meta['last_month']}")
+    B(f"© 2026 SJTU-WirelessAI-Lab · Maintainer: Jianhua Mo (School of Integrated Circuits, Shanghai Jiao Tong University) · Data current as of {meta['last_month']}")
 
     OUT_MD_EN.write_text("\n".join(en) + "\n", encoding="utf-8")
 

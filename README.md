@@ -542,4 +542,4 @@ python tools/build_site.py            # data/models.json → assets/data.js + RE
 
 ---
 
-© 2026 SJTU-WirelessAI-Lab · 数据截至 2026-12
+© 2026 SJTU-WirelessAI-Lab · 维护者：莫建华（上海交通大学集成电路学院）· 数据截至 2026-12

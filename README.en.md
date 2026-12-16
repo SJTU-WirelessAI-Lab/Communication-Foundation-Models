@@ -545,4 +545,4 @@ This repository uses a **split license** for data and code:
 
 ---
 
-© 2026 SJTU-WirelessAI-Lab · Data current as of 2026-12
+© 2026 SJTU-WirelessAI-Lab · Maintainer: Jianhua Mo (School of Integrated Circuits, Shanghai Jiao Tong University) · Data current as of 2026-12

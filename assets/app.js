@@ -300,13 +300,14 @@
     'about.data.li1': '<code>python tools/build_data.py source.xlsx</code>: Excel → <code>data/models.json</code> (source workbook required)',
     'about.data.li2': '<code>python tools/build_site.py</code>: JSON → <code>assets/data.js</code> + <code>README.md</code> + <code>README.en.md</code>',
     'about.data.repo': 'Repository: <a href="https://github.com/SJTU-WirelessAI-Lab/Communication-Foundation-Models" target="_blank" rel="noopener">SJTU-WirelessAI-Lab/Communication-Foundation-Models</a>',
+    'about.data.maint': 'Maintainer: <a href="https://github.com/mojianhua01" target="_blank" rel="noopener">Jianhua Mo</a>, School of Integrated Circuits, Shanghai Jiao Tong University',
     'about.cite.h': 'Citation and acknowledgements',
     'about.cite.p1': 'Entry details are taken from the papers themselves and from publisher records; publication date, first-author organization and venue can all be traced back to the paper page. The normalised data is released as <code>data/models.json</code>.',
     'about.cite.p2': 'Corrections and additions are welcome through an Issue or Pull Request.',
     'about.cite.p3': 'Data and documentation are licensed under <a href="LICENSE" target="_blank" rel="noopener">CC BY 4.0</a> and may be freely copied, adapted and redistributed with attribution and an indication of changes; the site code is under <a href="LICENSE-CODE" target="_blank" rel="noopener">MIT</a>.',
     'about.cite.p4': '<a href="https://github.com/SJTU-WirelessAI-Lab/Communication-Foundation-Models/issues" target="_blank" rel="noopener">Open an issue &#8599;</a>',
 
-    'footer.copy': 'Wireless Foundation Models Index · maintained by SJTU-WirelessAI-Lab',
+    'footer.copy': 'Wireless Foundation Models Index · maintained by SJTU-WirelessAI-Lab · Maintainer: Jianhua Mo (School of Integrated Circuits, Shanghai Jiao Tong University)',
     'footer.data': 'Data (JSON)',
     'footer.license': 'License (CC BY 4.0)'
   };
