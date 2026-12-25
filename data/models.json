@@ -2,14 +2,14 @@
  "meta": {
   "title": "无线通信基座模型索引",
   "subtitle": "Wireless Foundation Models",
-  "total": 203,
-  "native": 114,
+  "total": 207,
+  "native": 118,
   "adapted": 89,
   "first_month": "2024-01",
   "last_month": "2026-12",
-  "org_count": 78,
-  "country_count": 17,
-  "supplement_count": 64
+  "org_count": 79,
+  "country_count": 18,
+  "supplement_count": 68
  },
  "models": [
   {
@@ -3773,7 +3773,7 @@
    "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
-   "code": "N109",
+   "code": "N110",
    "orig_code": "NEW1",
    "name": "FoCI-UniX",
    "kind": "native",
@@ -3812,7 +3812,7 @@
    "verified_note": "2026-12-08 依据 arXiv HTML 全文核对，含第一作者单位与参数量"
   },
   {
-   "code": "N110",
+   "code": "N111",
    "orig_code": "NEW2",
    "name": "WiFo-MiWorld",
    "kind": "native",
@@ -6622,7 +6622,7 @@
    "verified_note": "2026-12-09 依据arXiv全文PDF核对，含第一作者单位、SpectrumNet统计与多模态条件；全文未披露参数量"
   },
   {
-   "code": "N111",
+   "code": "N113",
    "orig_code": "NEW6",
    "name": "ChannelFM-GT",
    "kind": "native",
@@ -6660,7 +6660,7 @@
    "verified_note": "2026-12-16 依据 arXiv 全文 PDF 核对，含第一作者单位、数字孪生数据集与信道仿真参数；全文未披露参数量"
   },
   {
-   "code": "N112",
+   "code": "N114",
    "orig_code": "NEW7",
    "name": "WWM",
    "kind": "native",
@@ -6698,7 +6698,7 @@
    "verified_note": "2026-12-16 依据 arXiv 全文 PDF 核对，含第一作者单位、Sionna RT 数据划分与三维正余弦编码；原文未披露总参数量，仅给出完整路径 75.5 GFLOPs、缓存读出激活 10.7 M 参数（1.82 GFLOPs）"
   },
   {
-   "code": "N114",
+   "code": "N116",
    "orig_code": "NEW8",
    "name": "LoRM-WFM",
    "kind": "native",
@@ -6736,7 +6736,7 @@
    "verified_note": "2026-12-16 依据 arXiv 全文 PDF 核对，含第一作者单位、MAE 结构、21.43 M 参数量与三项下游任务"
   },
   {
-   "code": "N113",
+   "code": "N115",
    "orig_code": "NEW9",
    "name": "UniRM",
    "kind": "native",
@@ -6832,6 +6832,156 @@
    "supplement": true,
    "verified": "full-text",
    "verified_note": "2026-12-16 依据 arXiv 全文 PDF 核对，含第一作者单位、Qwen2.5-VL/LFM2.5-VL 骨干与 3.75B/1.6B 参数量"
+  },
+  {
+   "code": "N109",
+   "orig_code": "NEW12",
+   "name": "GenSpectraLM-3D",
+   "kind": "native",
+   "date": "2026-12-01",
+   "month": "2026-12",
+   "affiliation": "College of Electronic and Information Engineering, Nanjing University of Aeronautics and Astronautics, Nanjing, China",
+   "org": "南京航空航天大学",
+   "country": "CN",
+   "country_label": "中国",
+   "input": "稀疏测量＋环境几何",
+   "input_tags": [
+    "其他"
+   ],
+   "attn": "掩码 Transformer 预训练＋物理信息约束（PINN）少样本微调",
+   "attn_family": "全局 Transformer 注意力",
+   "pe": "—",
+   "pe_prior": "na",
+   "dataset": "仿真三维频谱地图（稀疏采样、复杂传播条件）",
+   "data_size": "—",
+   "params_raw": "—",
+   "params_M": null,
+   "params_min_M": null,
+   "params_M_text": "—",
+   "tasks": "三维频谱地图构建、少样本泛化",
+   "hetero": "na",
+   "hetero_raw": "—",
+   "title": "GenSpectraLM-3D: A Physics-Informed Foundation Model for 3-D Electromagnetic Spectrum Map Construction",
+   "authors": "Yi-Fan Wei, Xiao-Dong Liu, Hao Zhang, Yi-He Diao, Hao Wu, Lei Cao, Fu-Hui Zhou, Qi-Hui Wu",
+   "first_author": "Yi-Fan Wei",
+   "venue": "IEEE Internet of Things Journal. 2026. vol. 13. no. 23. pp. 60205-60219. DOI: 10.1109/JIOT.2026.3739806.",
+   "url": "https://doi.org/10.1109/JIOT.2026.3739806",
+   "supplement": true,
+   "verified": "abstract",
+   "verified_note": "2026-12-25 依据出版商摘要与 OpenAlex 元数据核对：第一作者单位、卷期页码、掩码 Transformer+PINN 少样本微调、84.82% 格点准确率（5 dB 内）"
+  },
+  {
+   "code": "N112",
+   "orig_code": "NEW13",
+   "name": "SenseAll",
+   "kind": "native",
+   "date": "2026-12-07",
+   "month": "2026-12",
+   "affiliation": "School of Information and Electronics, Beijing Institute of Technology, Beijing, China",
+   "org": "北京理工大学",
+   "country": "CN",
+   "country_label": "中国",
+   "input": "异构无线信号原始格式（UWB、毫米波雷达、Wi-Fi CSI、原始 I/Q）",
+   "input_tags": [
+    "CSI",
+    "IQ/频谱",
+    "其他"
+   ],
+   "attn": "Transformer 编码器＋多分支分词接口（MTI，各分支含 FAFE 频率辅助融合嵌入）",
+   "attn_family": "全局 Transformer 注意力",
+   "pe": "—",
+   "pe_prior": "na",
+   "dataset": "预训练：IURHA2023（UWB）、BMX（毫米波雷达）、MM-Fi（Wi-Fi CSI）；下游另含 HisarMod2019.1 与 WiSig（I/Q）",
+   "data_size": "预训练 3 个数据集；下游 5 个数据集（跨受试者、跨环境、跨 SNR、跨接收机）",
+   "params_raw": "—",
+   "params_M": null,
+   "params_min_M": null,
+   "params_M_text": "—",
+   "tasks": "人体活动识别、手势识别、人体姿态估计、调制分类、射频指纹识别",
+   "hetero": "yes",
+   "hetero_raw": "✓",
+   "title": "SenseAll: A Cross-Signal Foundation Model for Versatile Wireless Sensing",
+   "authors": "Han-Xiang He, Chun-Tung Chou, Wen Hu, Mahbub Hassan, Rong-Fei Fan, Han Hu, Jian Yang, Jie Xu",
+   "first_author": "Han-Xiang He",
+   "venue": "IEEE Transactions on Wireless Communications. 2026. vol. 26. pp. 76-92. DOI: 10.1109/TWC.2026.3760868.",
+   "url": "https://doi.org/10.1109/TWC.2026.3760868",
+   "supplement": true,
+   "verified": "abstract",
+   "verified_note": "2026-12-25 依据出版商摘要与官方代码仓库 README（github.com/hxhebit/SenseAll）核对：MTI/FAFE 结构、三数据集联合预训练与五个下游数据集（IURHA2023、BMX、MM-Fi、HisarMod2019.1、WiSig）"
+  },
+  {
+   "code": "N117",
+   "orig_code": "NEW14",
+   "name": "UniRadio",
+   "kind": "native",
+   "date": "2026-12-21",
+   "month": "2026-12",
+   "affiliation": "Digital Future Institute, Khalifa University, Abu Dhabi, UAE",
+   "org": "哈利法大学",
+   "country": "AE",
+   "country_label": "阿联酋",
+   "input": "原始 I/Q 采样（128–16,384 点窗口）",
+   "input_tags": [
+    "IQ/频谱"
+   ],
+   "attn": "双尺度 Transformer 编码器（局部＋全局层：S 版 6＋2 层、宽 512；M 版 12＋4 层、宽 768）",
+   "attn_family": "局部＋全局分层 Transformer 注意力",
+   "pe": "×（可学习位置嵌入）",
+   "pe_prior": "no",
+   "dataset": "预训练：TorchSig、WBMC 场景、RadarComm、Panoradio HF、LoRa、POWDER 与目标域子集（约 60% 合成）；评测：六任务族、16 个数据集（10 个 OTA）",
+   "data_size": "210 万无标注窗口（128–16,384 采样/窗）；六任务族、16 个评测数据集",
+   "params_raw": "25M（S）/114M（M）",
+   "params_M": 25.0,
+   "params_min_M": 25.0,
+   "params_M_text": "25（S）/114（M）",
+   "tasks": "调制与协议识别、发射机个体识别、雷达/干扰检测、信号参数估计、频谱占用评估",
+   "hetero": "na",
+   "hetero_raw": "—",
+   "title": "UniRadio: Learning Unified RF Foundation Models from Physical and Perceptual Knowledge",
+   "authors": "Hao Zhang, Hang Zou, Anis Bara, Brahim Mefgouda, Lina Bariah, Mérouane Debbah",
+   "first_author": "Hao Zhang",
+   "venue": "arXiv:2612.35276, 2026.",
+   "url": "https://arxiv.org/abs/2612.35276",
+   "supplement": true,
+   "verified": "full-text",
+   "verified_note": "2026-12-25 依据 arXiv 全文 PDF 核对：Digital Future Institute/Khalifa University、UniRadio-S/M 层数宽度与 25M/114M 参数、2.1M 窗口七来源与六任务族 16 数据集基准"
+  },
+  {
+   "code": "N118",
+   "orig_code": "NEW15",
+   "name": "TempoWiMAE",
+   "kind": "native",
+   "date": "2026-12-22",
+   "month": "2026-12",
+   "affiliation": "Department of Information and Communications Technologies, Universitat Pompeu Fabra, Barcelona, Spain",
+   "org": "庞培法布拉大学",
+   "country": "ES",
+   "country_label": "西班牙",
+   "input": "复数 CSI 序列（16×32×32：时间×子载波×天线）",
+   "input_tags": [
+    "CSI"
+   ],
+   "attn": "MAE（3D 卷积 tubelet 分词＋交替时间/空频因子化时空注意力）",
+   "attn_family": "全局 Transformer 注意力",
+   "pe": "×（因子化正余弦：时间＋子载波/天线）",
+   "pe_prior": "no",
+   "dataset": "预训练：WiFo 集合 D1–D16（QuaDRiGa，16×32×32）；下游：Sionna RT 信道估计/预测、3.5/28 GHz 跨频波束预测、SoM2025 视觉辅助定位",
+   "data_size": "预训练 13.5 万样本（D1–D16；匹配实验 D4/D7/D12/D16 3.6 万）；输入 16×32×32；推理 1.26–1.53 ms",
+   "params_raw": "0.373M（0.21M 编码器）",
+   "params_M": 0.373,
+   "params_min_M": 0.21,
+   "params_M_text": "0.373（0.21 编码器）",
+   "tasks": "信道估计、信道预测、跨频波束预测、视觉辅助定位",
+   "hetero": "yes",
+   "hetero_raw": "✓",
+   "title": "TempoWiMAE: Self-Supervised Spatiotemporal Representation Learning for Wireless Channels",
+   "authors": "Mina Khadem, Sina Beyraghi, Giovanni Geraci",
+   "first_author": "Mina Khadem",
+   "venue": "arXiv:2612.36836, 2026.",
+   "url": "https://arxiv.org/abs/2612.36836",
+   "supplement": true,
+   "verified": "full-text",
+   "verified_note": "2026-12-25 依据 arXiv 全文 PDF 核对：Universitat Pompeu Fabra（S. Beyraghi 兼 Telefónica）、0.373M/0.21M 编码器、WiFo D1–D16 预训练、四类下游任务与推理时延"
   }
  ],
  "abbreviations": [
@@ -7134,6 +7284,26 @@
   {
    "abbr": "MCP",
    "desc": "Model Context Protocol（模型上下文协议）"
+  },
+  {
+   "abbr": "MTI",
+   "desc": "Multi-Branch Tokenization Interface（多分支分词接口）"
+  },
+  {
+   "abbr": "FAFE",
+   "desc": "Frequency–Assistance Fusion Embedding（频率辅助融合嵌入）"
+  },
+  {
+   "abbr": "PINN",
+   "desc": "Physics-Informed Neural Network（物理信息神经网络）"
+  },
+  {
+   "abbr": "WBMC",
+   "desc": "Wideband Modulation Classification（宽带调制分类）"
+  },
+  {
+   "abbr": "REM",
+   "desc": "Radio Environment Map（无线电环境地图）"
   }
  ],
  "notes": [
@@ -7151,7 +7321,7 @@
   },
   {
    "item": "原文编号",
-   "desc": "N001–N114 对应原生无线大模型，P001–P089 对应预训练大模型适配。两组各自独立编号，按发表时间从旧到新编排，最早的一条为 001，统一三位补零；原始编号见数据文件的 orig_code 字段，便于与既有表格、报告 PDF 对照。"
+   "desc": "N001–N118 对应原生无线大模型，P001–P089 对应预训练大模型适配。两组各自独立编号，按发表时间从旧到新编排，最早的一条为 001，统一三位补零；原始编号见数据文件的 orig_code 字段，便于与既有表格、报告 PDF 对照。"
   },
   {
    "item": "含帧结构先验的 PE",

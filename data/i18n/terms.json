@@ -16,7 +16,8 @@
   "芬兰": "Finland",
   "英国": "United Kingdom",
   "阿联酋": "United Arab Emirates",
-  "韩国": "South Korea"
+  "韩国": "South Korea",
+  "西班牙": "Spain"
  },
  "tags": {
   "CSI": "CSI",
@@ -103,7 +104,11 @@
   "射频图＋建筑图＋元数据＋文本提示": "Radio map + building map + metadata + text prompt",
   "坐标辐射图＋材质点云＋收发位置": "Coordinate radiation maps + material-aware point clouds + Tx/Rx locations",
   "CSI＋UE轨迹＋3D点云": "CSI + UE trajectories + 3-D point clouds",
-  "稀疏测量＋建筑布局＋频段/高度提示": "Sparse measurements + building layouts + band/altitude prompts"
+  "稀疏测量＋建筑布局＋频段/高度提示": "Sparse measurements + building layouts + band/altitude prompts",
+  "稀疏测量＋环境几何": "Sparse measurements + environment geometry",
+  "异构无线信号原始格式（UWB、毫米波雷达、Wi-Fi CSI、原始 I/Q）": "Raw heterogeneous wireless signals (UWB, mmWave radar, Wi-Fi CSI, raw I/Q)",
+  "原始 I/Q 采样（128–16,384 点窗口）": "Raw I/Q samples (128–16,384-sample windows)",
+  "复数 CSI 序列（16×32×32：时间×子载波×天线）": "Complex CSI sequences (16×32×32: time × subcarrier × antennas)"
  },
  "attn": {
   "12层Transformer全局注意力＋稀疏MoE": "12-layer Transformer global attention + sparse MoE",
@@ -197,7 +202,11 @@
   "双端生成式 Transformer（Tx/Rx 独立解码＋跨模态融合＋匈牙利匹配）": "Dual-side generative Transformer (independent Tx/Rx decoding + cross-modal fusion + Hungarian matching)",
   "多模态 MoE Transformer 编码器＋JEPA 潜在预测（MMoE）": "Multimodal MoE Transformer encoder + JEPA latent prediction (MMoE)",
   "MAE（6层编码器＋4层解码器）＋低秩掩码（Gumbel-Sigmoid＋Log-Det）": "MAE (6-layer encoder + 4-layer decoder) + low-rank masking (Gumbel-Sigmoid + Log-Det)",
-  "UNet 编码器–解码器（残差块＋自注意力）＋提示学习": "UNet encoder–decoder (residual blocks + self-attention) + prompt learning"
+  "UNet 编码器–解码器（残差块＋自注意力）＋提示学习": "UNet encoder–decoder (residual blocks + self-attention) + prompt learning",
+  "掩码 Transformer 预训练＋物理信息约束（PINN）少样本微调": "Masked transformer pre-training + physics-informed (PINN) few-shot fine-tuning",
+  "Transformer 编码器＋多分支分词接口（MTI，各分支含 FAFE 频率辅助融合嵌入）": "Transformer encoder + multi-branch tokenization interface (MTI; each branch has a FAFE frequency-assistance fusion embedding)",
+  "双尺度 Transformer 编码器（局部＋全局层：S 版 6＋2 层、宽 512；M 版 12＋4 层、宽 768）": "Two-scale Transformer encoder (local + global layers: S has 6+2 layers, width 512; M has 12+4 layers, width 768)",
+  "MAE（3D 卷积 tubelet 分词＋交替时间/空频因子化时空注意力）": "MAE (3-D convolutional tubelet tokenization + alternating temporal / spatial-frequency factored attention)"
  },
  "attn_family": {
   "全局 Transformer 注意力": "Global Transformer attention",
@@ -205,7 +214,8 @@
   "局部 / 轴向注意力": "Local / axial attention",
   "稀疏 / MoE Transformer": "Sparse / MoE Transformer",
   "线性 / SSM（Mamba）": "Linear / SSM (Mamba)",
-  "非注意力骨干（CNN / SSM）": "Non-attention backbone (CNN / SSM)"
+  "非注意力骨干（CNN / SSM）": "Non-attention backbone (CNN / SSM)",
+  "局部＋全局分层 Transformer 注意力": "Local + global hierarchical Transformer attention"
  },
  "pe": {
   "×": "×",
@@ -247,7 +257,8 @@
   "×（RF元数据条件）": "× (conditioned on RF metadata)",
   "×（频段正余弦编码）": "× (sinusoidal frequency encoding)",
   "×（正弦元数据编码）": "× (sinusoidal metadata encoding)",
-  "×（三维正余弦编码）": "× (3-D sinusoidal encoding)"
+  "×（三维正余弦编码）": "× (3-D sinusoidal encoding)",
+  "×（因子化正余弦：时间＋子载波/天线）": "× (factored sinusoidal: time + subcarrier / antenna)"
  },
  "category": {
   "多模态模型": "Multimodal model",
@@ -428,7 +439,9 @@
   "闭源，未公开": "Proprietary, not disclosed",
   "隐藏维度64，5个注意力块": "Hidden dimension 64, 5 attention blocks",
   "115.09（总）/13.21（可训练）": "115.09 (total) / 13.21 (trainable)",
-  "主干0.57–6.80；RAFC 0.003–0.049": "Backbone 0.57–6.80; RAFC 0.003–0.049"
+  "主干0.57–6.80；RAFC 0.003–0.049": "Backbone 0.57–6.80; RAFC 0.003–0.049",
+  "25（S）/114（M）": "25 (S) / 114 (M)",
+  "0.373（0.21 编码器）": "0.373 (0.21 encoder)"
  },
  "name": {
   "FoundationModel（通信系统）": "FoundationModel (communication systems)",

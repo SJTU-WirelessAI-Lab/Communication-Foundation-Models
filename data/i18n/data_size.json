@@ -131,5 +131,8 @@
  "QuaDRiGa 19子集（D1–D16预训练、D17–D19下游）；DICHASUS 四AP室内工厂": "19 QuaDRiGa subsets (D1–D16 pretraining, D17–D19 downstream); DICHASUS indoor factory with four APs",
  "94,458张射频图；128×128（10 m）；高度1.5/30/200 m；150 MHz–22 GHz": "94,458 radio maps; 128×128 (10 m); heights 1.5/30/200 m; 150 MHz–22 GHz",
  "3,584训练＋512验证（按场景划分）；测试1,024名义场景＋512双径场景": "3,584 training + 512 dev (split by scene); test 1,024 nominal scenes + 512 two-path scenes",
- "14项任务；决策头以36,000个新生成场景拟合；实测17频点×5类": "14 tasks; decision head fitted on 36,000 freshly generated scenes; 17 tuning frequencies × 5 classes"
+ "14项任务；决策头以36,000个新生成场景拟合；实测17频点×5类": "14 tasks; decision head fitted on 36,000 freshly generated scenes; 17 tuning frequencies × 5 classes",
+ "预训练 3 个数据集；下游 5 个数据集（跨受试者、跨环境、跨 SNR、跨接收机）": "3 pre-training datasets; 5 downstream datasets (cross-subject, cross-environment, cross-SNR, cross-receiver)",
+ "210 万无标注窗口（128–16,384 采样/窗）；六任务族、16 个评测数据集": "2.1M unlabeled windows (128–16,384 samples each); six task families, 16 evaluation datasets",
+ "预训练 13.5 万样本（D1–D16；匹配实验 D4/D7/D12/D16 3.6 万）；输入 16×32×32；推理 1.26–1.53 ms": "135K pre-training samples (D1–D16; 36K for the matched D4/D7/D12/D16 set); input 16×32×32; inference 1.26–1.53 ms"
 }
