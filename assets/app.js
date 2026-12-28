@@ -503,8 +503,8 @@
           '<span class="badge-code">' + esc(m.code) + '</span>' +
         '</div>' +
       '</div>' +
-      kp +
       '<div class="kv">' + rows.join('') + '</div>' +
+      kp +
       '<div class="mods">' + mods.join('') + '</div>' +
       (more.length ? '<details class="more"><summary>' + esc(U('more.summary')) + '</summary><div class="more-body">' + more.join('') + '</div></details>' : '') +
       '<div class="card-links">' + links + '</div>' +
