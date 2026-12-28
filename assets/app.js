@@ -138,6 +138,7 @@
     'kv.tasks': ['任务', 'Tasks'],
     'kv.category': ['类别', 'Category'],
     'kv.backbone': ['基座', 'Backbone'],
+    'kp.label': ['要点', 'Key point'],
     'mod.hetero': ['异构CSI', 'Hetero. CSI'],
 
     'more.dataset': ['训练数据：', 'Training data: '],
@@ -485,6 +486,13 @@
     var country = m.country_label && m.country_label !== '未标注'
       ? ' · ' + esc(tr('country_label', m.country_label)) : '';
 
+    // 要点：随语言取对应字段（英文缺失时回落到中文），没有则不渲染
+    var kpv = LANG === 'en' ? (m.keypoint_en || m.keypoint_zh) : (m.keypoint_zh || m.keypoint_en);
+    var kp = kpv
+      ? '<div class="card-kp"><span class="kp-tag">' + esc(U('kp.label')) + '</span>' +
+        '<span class="kp-text">' + esc(kpv) + '</span></div>'
+      : '';
+
     return '<article class="card kind-' + (isN ? 'native' : 'adapted') + '">' +
       '<div class="card-top">' +
         '<div class="card-title">' + title +
@@ -495,6 +503,7 @@
           '<span class="badge-code">' + esc(m.code) + '</span>' +
         '</div>' +
       '</div>' +
+      kp +
       '<div class="kv">' + rows.join('') + '</div>' +
       '<div class="mods">' + mods.join('') + '</div>' +
       (more.length ? '<details class="more"><summary>' + esc(U('more.summary')) + '</summary><div class="more-body">' + more.join('') + '</div></details>' : '') +

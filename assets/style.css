@@ -696,3 +696,24 @@ html[lang="en"] .facet-label .scope {
 .kind-legend-item i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; }
 .kind-legend-item.kind-native i { background: var(--native); }
 .kind-legend-item.kind-adapted i { background: var(--adapted); }
+
+/* ==========================================================================
+   卡片要点（2026-12）：标题与机构下方的一句话亮点，用类别色徽标 + 浅底框强调
+   ========================================================================== */
+.card-kp {
+  display: flex; align-items: flex-start; gap: 8px;
+  padding: 8px 11px 8px 10px;
+  border-radius: 9px;
+  background: rgba(255, 255, 255, .78);
+  border: 1px solid var(--k-border);
+  font-size: 12.5px; line-height: 1.62;
+}
+.kp-tag {
+  flex: 0 0 auto; margin-top: 1px;
+  padding: 1px 7px; border-radius: 5px;
+  font-size: 11px; font-weight: 700; letter-spacing: .04em; line-height: 1.55;
+  color: #fff; background: var(--k); white-space: nowrap;
+}
+.kp-text { flex: 1 1 auto; min-width: 0; color: var(--text); font-weight: 500; }
+html[lang="en"] .card-kp { font-size: 12px; line-height: 1.55; }
+html[lang="en"] .kp-tag { letter-spacing: .02em; }
