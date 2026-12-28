@@ -203,5 +203,6 @@
  "三维频谱地图构建、少样本泛化": "3-D spectrum map construction, few-shot generalization",
  "人体活动识别、手势识别、人体姿态估计、调制分类、射频指纹识别": "human activity recognition, gesture recognition, human pose estimation, modulation classification, RF fingerprinting",
  "调制与协议识别、发射机个体识别、雷达/干扰检测、信号参数估计、频谱占用评估": "modulation and protocol recognition, transmitter identification, radar/jamming detection, signal parameter estimation, spectrum occupancy assessment",
- "信道估计、信道预测、跨频波束预测、视觉辅助定位": "channel estimation, channel prediction, cross-frequency beam prediction, vision-aided localization"
+ "信道估计、信道预测、跨频波束预测、视觉辅助定位": "channel estimation, channel prediction, cross-frequency beam prediction, vision-aided localization",
+ "LoS/NLoS分类、定时提前（TA）估计、波束选择": "LoS/NLoS classification, timing advance (TA) estimation, beam selection"
 }

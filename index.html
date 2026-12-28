@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>无线通信基座模型索引 | Wireless Foundation Models</title>
-<meta name="description" content="面向无线接入网的基座模型索引：汇编 2024–2026 年 207 篇文献，涵盖原生无线大模型与预训练大模型适配，统一给出输入表征、注意力架构、位置编码、训练数据、参数量与下游任务。">
-<link rel="stylesheet" href="assets/style.css?v=20261228b">
+<meta name="description" content="面向无线接入网的基座模型索引：汇编 2024–2026 年 208 篇文献，涵盖原生无线大模型与预训练大模型适配，统一给出输入表征、注意力架构、位置编码、训练数据、参数量与下游任务。">
+<link rel="stylesheet" href="assets/style.css?v=20261228c">
 </head>
 <body>
 
@@ -159,14 +159,14 @@
 
     <div class="findings">
       <div class="finding warn">
-        <div class="fnum" id="f-csi">74<small>/ 118</small></div>
+        <div class="fnum" id="f-csi">75<small>/ 119</small></div>
         <h4 data-i18n="f1.h">输入表征仍以 CSI 为主</h4>
-        <p data-i18n="f1.p">74 条原生模型以 CSI 为输入（63%），视觉 / 多模态 28 条、IQ / 频谱 15 条；CIR 与时序仍属少数。</p>
+        <p data-i18n="f1.p">75 条原生模型以 CSI 为输入（63%），视觉 / 多模态 28 条、IQ / 频谱 15 条；CIR 与时序仍属少数。</p>
       </div>
       <div class="finding alt">
-        <div class="fnum" id="f-het">42<small>/ 118</small></div>
+        <div class="fnum" id="f-het">43<small>/ 119</small></div>
         <h4 data-i18n="f2.h">异构 CSI 已成共识性要求</h4>
-        <p data-i18n="f2.p">42 条原生模型声明可处理不同天线数、带宽或子载波数的输入，占 36%；23 条明确不支持，53 条未标注。</p>
+        <p data-i18n="f2.p">43 条原生模型声明可处理不同天线数、带宽或子载波数的输入，占 36%；23 条明确不支持，53 条未标注。</p>
       </div>
       <div class="finding">
         <div class="fnum">38.6<small>M vs 300.0 M</small></div>
@@ -222,8 +222,8 @@
         <h3><span class="ico">&#9679;</span><span data-i18n="about.scope.h">收录范围</span></h3>
         <p data-i18n="about.scope.p">面向<strong>无线接入网（RAN）中的人工智能大模型</strong>研究，覆盖信道估计 / 预测 / 反馈、波束管理与预编码、定位与感知、频谱与干扰识别、资源分配、接收机与译码、语义与多模态融合等下游任务。</p>
         <ul>
-          <li data-i18n="about.scope.li1">时间跨度 2024-01 – 2026-12，共 207 篇：原生无线大模型 118 篇（N001–N118）、预训练大模型适配 89 篇（P001–P089）</li>
-          <li data-i18n="about.scope.li2">第一作者单位 79 家，覆盖 18 个国家 / 地区</li>
+          <li data-i18n="about.scope.li1">时间跨度 2024-01 – 2026-12，共 208 篇：原生无线大模型 119 篇（N001–N119）、预训练大模型适配 89 篇（P001–P089）</li>
+          <li data-i18n="about.scope.li2">第一作者单位 80 家，覆盖 19 个国家 / 地区</li>
           <li data-i18n="about.scope.li3">编号按发表时间<strong>从旧到新</strong>编排（N001 最早，三位补零）；原始编号见数据文件的 <code>orig_code</code> 字段，便于与既有表格交叉对照</li>
           <li data-i18n="about.scope.li4">「—」表示原表未注明或不适用，不做补全或推断</li>
         </ul>
@@ -251,6 +251,28 @@
         <p data-i18n="about.cite.p3">数据与文档以 <a href="LICENSE" target="_blank" rel="noopener">CC BY 4.0</a> 授权，可自由复制、改编与再分发，署名并注明修改即可；站点代码以 <a href="LICENSE-CODE" target="_blank" rel="noopener">MIT</a> 授权。</p>
         <p data-i18n="about.cite.p4"><a href="https://github.com/SJTU-WirelessAI-Lab/Communication-Foundation-Models/issues" target="_blank" rel="noopener">提交 Issue &#8599;</a></p>
       </div>
+
+      <div class="panel panel-wide" id="related">
+        <h3><span class="ico">&#9679;</span><span data-i18n="about.rel.h">相关综述与基准（不纳入主表）</span></h3>
+        <p data-i18n="about.rel.p">以下工作与本索引主题直接相关，但属于综述或基准而非新模型，故仅列于此，不计入 208 篇模型条目，也不参与编号与统计。</p>
+        <ol class="rel-list">
+          <li>
+            <a class="rel-title" href="https://arxiv.org/abs/2606.06239" target="_blank" rel="noopener">Foundation Models for Wireless Communications: From PHY Intelligence to Network Autonomy</a>
+            <div class="rel-meta">Le Liang, Jiajia Guo, Jun Zhang, et al. · arXiv:2606.06239 · 2026-06</div>
+            <p data-i18n="about.rel.p1">综述：按「外挂预训练模型适配、无线原生基座、智能体基座」三条递进路径，梳理基座模型如何重塑物理层处理与无线资源管理，并讨论通感一体化（ISAC）、新型 MIMO 架构与语义通信等 6G 前沿（23 页）。</p>
+          </li>
+          <li>
+            <a class="rel-title" href="https://arxiv.org/abs/2607.14975" target="_blank" rel="noopener">CFM-Bench: A Unified Multi-Domain, Multi-Task Benchmark for Channel Foundation Models</a>
+            <div class="rel-meta">Yuan Gao, Wenjun Yu, Jun Jiang, et al. · arXiv:2607.14975 · 2026-07（v2 2026-08）</div>
+            <p data-i18n="about.rel.p2">基准：面向信道基座模型（CFM）的统一跨域多任务基准，含 6 个域、157,900 个官方单帧样本与 6 组任务（CSI 反馈、频域 / 时域信道外推、传播状态分类、当前 / 未来波束预测、单帧与时序定位），按完整轨迹与测量会话划分以避免时空泄漏。</p>
+          </li>
+          <li>
+            <a class="rel-title" data-i18n="about.rel.t3" href="https://jeit.ac.cn/cn/article/doi/10.11999/JEIT260754" target="_blank" rel="noopener">迈向6G具身智能的无线物理层多任务基座模型:前沿进展与机遇挑战</a>
+            <div class="rel-meta" data-i18n="about.rel.m3">田芸箫, 史清宇, 乔力, 等（北京理工大学前沿技术研究院）· 电子与信息学报 · doi:10.11999/JEIT260754</div>
+            <p data-i18n="about.rel.p3">中文综述：从具身智能对信道更新、波束管理、无线定位与协同传输的需求出发，按预训练权重来源区分「无线原生」与「迁移预训练大语言模型」两条技术路径，比较输入表示、预训练目标、适配机制以及公开仿真 / 实测数据资源。</p>
+          </li>
+        </ol>
+      </div>
     </div>
   </div>
 </section>
@@ -271,8 +293,8 @@
   /* 访问统计接口地址：部署 stats-worker 后填入，例如 https://cfm-stats.<你的子域>.workers.dev */
   window.CFM_STATS_ENDPOINT = 'https://cfm-stats.sjtu-wirelessai.workers.dev';
 </script>
-<script src="assets/stats.js?v=20261228b"></script>
-<script src="assets/data.js?v=20261228b"></script>
-<script src="assets/app.js?v=20261228b"></script>
+<script src="assets/stats.js?v=20261228c"></script>
+<script src="assets/data.js?v=20261228c"></script>
+<script src="assets/app.js?v=20261228c"></script>
 </body>
 </html>

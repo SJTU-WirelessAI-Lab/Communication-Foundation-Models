@@ -178,5 +178,6 @@
  "仿真三维频谱地图（稀疏采样、复杂传播条件）": "Simulated 3-D spectrum maps (sparse sampling, complex propagation conditions)",
  "预训练：IURHA2023（UWB）、BMX（毫米波雷达）、MM-Fi（Wi-Fi CSI）；下游另含 HisarMod2019.1 与 WiSig（I/Q）": "Pre-training: IURHA2023 (UWB), BMX (mmWave radar), MM-Fi (Wi-Fi CSI); downstream also HisarMod2019.1 and WiSig (I/Q)",
  "预训练：TorchSig、WBMC 场景、RadarComm、Panoradio HF、LoRa、POWDER 与目标域子集（约 60% 合成）；评测：六任务族、16 个数据集（10 个 OTA）": "Pre-training: TorchSig, WBMC scenes, RadarComm, Panoradio HF, LoRa, POWDER and a target-domain subset (about 60% synthetic); evaluation: six task families, 16 datasets (10 over-the-air)",
- "预训练：WiFo 集合 D1–D16（QuaDRiGa，16×32×32）；下游：Sionna RT 信道估计/预测、3.5/28 GHz 跨频波束预测、SoM2025 视觉辅助定位": "Pre-training: WiFo collection D1–D16 (QuaDRiGa, 16×32×32); downstream: Sionna RT channel estimation/prediction, 3.5/28 GHz cross-frequency beam prediction, SoM2025 vision-aided localization"
+ "预训练：WiFo 集合 D1–D16（QuaDRiGa，16×32×32）；下游：Sionna RT 信道估计/预测、3.5/28 GHz 跨频波束预测、SoM2025 视觉辅助定位": "Pre-training: WiFo collection D1–D16 (QuaDRiGa, 16×32×32); downstream: Sionna RT channel estimation/prediction, 3.5/28 GHz cross-frequency beam prediction, SoM2025 vision-aided localization",
+ "DeepMIMO（预训练8场景；下游 city_19_oklahoma_3p5_lwm）": "DeepMIMO (8 pre-training scenarios; downstream city_19_oklahoma_3p5_lwm)"
 }

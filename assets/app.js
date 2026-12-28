@@ -217,7 +217,7 @@
   // ---------------------------------------------------------------- 静态文案（英文；中文以页面原文为准）
   var EN = {
     'meta.title': 'Wireless Foundation Models | An Index for Radio Access Networks',
-    'meta.desc': 'An index of wireless foundation models for radio access networks: 207 papers from 2024 to 2026 covering native wireless foundation models and adapted pre-trained large models, tabulating input representation, attention architecture, positional encoding, training data, parameter count and downstream tasks.',
+    'meta.desc': 'An index of wireless foundation models for radio access networks: 208 papers from 2024 to 2026 covering native wireless foundation models and adapted pre-trained large models, tabulating input representation, attention architecture, positional encoding, training data, parameter count and downstream tasks.',
 
     'brand.name': 'Wireless Foundation Models',
     'brand.sub': 'for Radio Access Networks',
@@ -270,9 +270,9 @@
     'sec.stats.h': 'Scale and growth',
     'sec.stats.p': 'Based on publicly verifiable parameter counts (81 native, 39 adapted) and publication months; every entry is counted at the parameter count disclosed in its paper, consistent with the README.',
     'f1.h': 'CSI still dominates the input representation',
-    'f1.p': '74 native models take CSI as input (63%), 28 use vision / multimodal data and 15 use IQ / spectrum; CIR and time series remain marginal.',
+    'f1.p': '75 native models take CSI as input (63%), 28 use vision / multimodal data and 15 use IQ / spectrum; CIR and time series remain marginal.',
     'f2.h': 'Heterogeneous CSI has become an expected capability',
-    'f2.p': '42 native models declare that they handle inputs with different antenna counts, bandwidths or subcarrier counts (36%); 23 state that they do not, and 53 leave it unstated.',
+    'f2.p': '43 native models declare that they handle inputs with different antenna counts, bandwidths or subcarrier counts (36%); 23 state that they do not, and 53 leave it unstated.',
     'f3.h': 'The two routes differ by a factor of 7.8 in scale',
     'f3.p': 'The median native model has 38.6 M parameters; the median adapted model has 300.0 M, inheriting 100 M to 1 B class language / vision backbones.',
     'fig1.alt': 'Cumulative distribution of parameter counts for native wireless foundation models and adapted pre-trained models',
@@ -288,8 +288,8 @@
     'sec.about.p': 'Scope, counting conventions and how the index is maintained.',
     'about.scope.h': 'Scope',
     'about.scope.p': 'Covers research on <strong>large AI models for wireless access networks (RAN)</strong>, spanning channel estimation / prediction / feedback, beam management and precoding, positioning and sensing, spectrum and interference recognition, resource allocation, receivers and decoding, and semantic or multimodal fusion.',
-    'about.scope.li1': 'January 2024 – December 2026, 207 papers: 118 native wireless foundation models (N001–N118) and 89 adapted pre-trained models (P001–P089)',
-    'about.scope.li2': '79 first-author organizations across 18 countries / regions',
+    'about.scope.li1': 'January 2024 – December 2026, 208 papers: 119 native wireless foundation models (N001–N119) and 89 adapted pre-trained models (P001–P089)',
+    'about.scope.li2': '80 first-author organizations across 19 countries / regions',
     'about.scope.li3': 'IDs run <strong>from earliest to latest</strong> by publication date (N001 is the earliest, zero-padded to three digits); the original numbering is kept in the <code>orig_code</code> field for cross-checking against existing tables',
     'about.scope.li4': '“—” means not stated in the source or not applicable; nothing is inferred or filled in',
     'about.fields.h': 'Field conventions',
@@ -307,6 +307,14 @@
     'about.cite.p2': 'Corrections and additions are welcome through an Issue or Pull Request.',
     'about.cite.p3': 'Data and documentation are licensed under <a href="LICENSE" target="_blank" rel="noopener">CC BY 4.0</a> and may be freely copied, adapted and redistributed with attribution and an indication of changes; the site code is under <a href="LICENSE-CODE" target="_blank" rel="noopener">MIT</a>.',
     'about.cite.p4': '<a href="https://github.com/SJTU-WirelessAI-Lab/Communication-Foundation-Models/issues" target="_blank" rel="noopener">Open an issue &#8599;</a>',
+
+    'about.rel.h': 'Related surveys and benchmarks (not in the main table)',
+    'about.rel.p': 'The following works are closely related to the scope of this index but are surveys or benchmarks rather than new models, so they are listed here only and are not counted among the 208 indexed models or in the numbering and statistics.',
+    'about.rel.p1': 'Survey: organises how foundation models are reshaping physical-layer processing and radio resource management along three progressive paradigms — adapting off-the-shelf pre-trained models, wireless-native foundation models, and agentic foundation models — and discusses 6G frontiers including ISAC, new MIMO architectures and semantic communications (23 pages).',
+    'about.rel.p2': 'Benchmark: a unified multi-domain, multi-task benchmark for channel foundation models (CFMs) with 157,900 official single-frame examples from six domains and six task groups (CSI feedback, frequency/time channel extrapolation, propagation-state classification, current/future beam prediction, single-frame and temporal localization), isolating complete trajectories to prevent spatio-temporal leakage.',
+    'about.rel.t3': 'Wireless Physical-Layer Multi-Task Foundation Models Toward 6G Embodied Intelligence: Advances, Opportunities, and Challenges',
+    'about.rel.m3': 'Yunxiao Tian, Qingyu Shi, Li Qiao, et al. (Beijing Institute of Technology) · Journal of Electronics & Information Technology · doi:10.11999/JEIT260754',
+    'about.rel.p3': 'Survey (in Chinese): starts from the wireless requirements of embodied intelligence — channel update, beam management, localization and coordinated transmission — and distinguishes two technical paths by the source of pre-trained weights: wireless-native models pre-trained on wireless data and methods transferring pre-trained LLM weights, comparing input representations, pre-training objectives, adaptation mechanisms and public simulation / measurement datasets.',
 
     'legend.native': 'Native wireless foundation models',
     'legend.adapted': 'Adapted pre-trained large models',

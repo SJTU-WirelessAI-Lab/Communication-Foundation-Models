@@ -17,7 +17,8 @@
   "英国": "United Kingdom",
   "阿联酋": "United Arab Emirates",
   "韩国": "South Korea",
-  "西班牙": "Spain"
+  "西班牙": "Spain",
+  "印度": "India"
  },
  "tags": {
   "CSI": "CSI",
@@ -108,7 +109,8 @@
   "稀疏测量＋环境几何": "Sparse measurements + environment geometry",
   "异构无线信号原始格式（UWB、毫米波雷达、Wi-Fi CSI、原始 I/Q）": "Raw heterogeneous wireless signals (UWB, mmWave radar, Wi-Fi CSI, raw I/Q)",
   "原始 I/Q 采样（128–16,384 点窗口）": "Raw I/Q samples (128–16,384-sample windows)",
-  "复数 CSI 序列（16×32×32：时间×子载波×天线）": "Complex CSI sequences (16×32×32: time × subcarrier × antennas)"
+  "复数 CSI 序列（16×32×32：时间×子载波×天线）": "Complex CSI sequences (16×32×32: time × subcarrier × antennas)",
+  "频域CFR（实/虚部patch）＋信道配置CFG token": "Frequency-domain CFR (real/imaginary patch tokens) + channel configuration CFG tokens"
  },
  "attn": {
   "12层Transformer全局注意力＋稀疏MoE": "12-layer Transformer global attention + sparse MoE",
@@ -206,7 +208,8 @@
   "掩码 Transformer 预训练＋物理信息约束（PINN）少样本微调": "Masked transformer pre-training + physics-informed (PINN) few-shot fine-tuning",
   "Transformer 编码器＋多分支分词接口（MTI，各分支含 FAFE 频率辅助融合嵌入）": "Transformer encoder + multi-branch tokenization interface (MTI; each branch has a FAFE frequency-assistance fusion embedding)",
   "双尺度 Transformer 编码器（局部＋全局层：S 版 6＋2 层、宽 512；M 版 12＋4 层、宽 768）": "Two-scale Transformer encoder (local + global layers: S has 6+2 layers, width 512; M has 12+4 layers, width 768)",
-  "MAE（3D 卷积 tubelet 分词＋交替时间/空频因子化时空注意力）": "MAE (3-D convolutional tubelet tokenization + alternating temporal / spatial-frequency factored attention)"
+  "MAE（3D 卷积 tubelet 分词＋交替时间/空频因子化时空注意力）": "MAE (3-D convolutional tubelet tokenization + alternating temporal / spatial-frequency factored attention)",
+  "12层Transformer全局注意力（MCM掩码重建＋CFG token）": "12-layer Transformer global attention (MCM masked reconstruction + CFG tokens)"
  },
  "attn_family": {
   "全局 Transformer 注意力": "Global Transformer attention",

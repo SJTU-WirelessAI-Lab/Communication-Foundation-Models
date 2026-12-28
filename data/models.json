@@ -2,14 +2,14 @@
  "meta": {
   "title": "无线通信基座模型索引",
   "subtitle": "Wireless Foundation Models",
-  "total": 207,
-  "native": 118,
+  "total": 208,
+  "native": 119,
   "adapted": 89,
   "first_month": "2024-01",
   "last_month": "2026-12",
-  "org_count": 79,
-  "country_count": 18,
-  "supplement_count": 68
+  "org_count": 80,
+  "country_count": 19,
+  "supplement_count": 69
  },
  "models": [
   {
@@ -3714,6 +3714,45 @@
   },
   {
    "code": "N101",
+   "orig_code": "NEW16",
+   "name": "CFG-enriched RFM",
+   "keypoint_zh": "把信道配置（CFG）编码为token，与频域CFR（H）一同送入射频基座模型预训练：在CLS与H token之间插入6个CFG token做掩码信道建模，使冻结嵌入自带配置先验；在DeepMIMO约12.6万样本、30种CFG上预训练后，少样本与未见配置下优于或持平不含CFG的基线，未见配置LoS/NLoS分类F1最高0.958。",
+   "keypoint_en": "Encodes channel configuration (CFG) as tokens alongside frequency-domain CFR tokens in radio foundation model pre-training: six CFG tokens are inserted between the CLS and channel tokens for masked channel modeling, giving frozen embeddings a configuration prior; pre-trained on ~126K DeepMIMO samples over 30 CFG variants, it matches or outperforms CFG-free baselines in few-shot and unseen configurations (unseen LoS/NLoS F1 up to 0.958).",
+   "kind": "native",
+   "date": "2026-10-23",
+   "month": "2026-10",
+   "affiliation": "Ericsson R&D, India",
+   "org": "爱立信印度研发中心",
+   "country": "IN",
+   "country_label": "印度",
+   "input": "频域CFR（实/虚部patch）＋信道配置CFG token",
+   "input_tags": [
+    "CSI"
+   ],
+   "attn": "12层Transformer全局注意力（MCM掩码重建＋CFG token）",
+   "attn_family": "全局 Transformer 注意力",
+   "pe": "—",
+   "pe_prior": "na",
+   "dataset": "DeepMIMO（预训练8场景；下游 city_19_oklahoma_3p5_lwm）",
+   "data_size": "预训练约126K（30种CFG）；下游约32K（seen）/约40K（unseen）",
+   "params_raw": "—（嵌入维度64，12层12头）",
+   "params_M": null,
+   "params_min_M": null,
+   "params_M_text": "—",
+   "tasks": "LoS/NLoS分类、定时提前（TA）估计、波束选择",
+   "hetero": "yes",
+   "hetero_raw": "✓",
+   "title": "Beyond Channel Data: Configuration-Enriched Radio Foundation Models",
+   "authors": "Shrihari Vasudevan, H. G. Ranjani, Raaghul Ranganathan, Satwik Sahu, Thirumaran Ekambaram",
+   "first_author": "Shrihari Vasudevan",
+   "venue": "arXiv:2610.32542, 2026.",
+   "url": "https://arxiv.org/abs/2610.32542",
+   "supplement": true,
+   "verified": "full-text",
+   "verified_note": "2026-12-28 依据 arXiv 全文 PDF 核对：Ericsson R&D India（S. Sahu 兼 BITS Pilani）、12层12头/嵌入64/patch 16、DeepMIMO 8场景约126K样本30种CFG、下游见/unseen配置与三项任务"
+  },
+  {
+   "code": "N102",
    "orig_code": "N95",
    "name": "WiPo",
    "keypoint_zh": "提出无线协作感知基座WiPo，以模块化、模态无关的特征传输框架让多智能体交换环境语义特征，兼顾存储效率与泛化能力，支撑网络化协作感知。",
@@ -3755,7 +3794,7 @@
    "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
-   "code": "N102",
+   "code": "N103",
    "orig_code": "NEW3",
    "name": "Channels4World",
    "keypoint_zh": "发布以场景为中心的数据集Channels4World，包含10万个户外射频场景及程序化生成方法，每场景含32个基站位置、16384个UE位置与对齐的多径/交互记录（3.5与7 GHz），用于基座模型预训练与跨环境泛化评测。",
@@ -3795,7 +3834,7 @@
    "verified_note": "2026-12-08 依据 arXiv 摘要核对；数据集类工作"
   },
   {
-   "code": "N103",
+   "code": "N104",
    "orig_code": "N20",
    "name": "AirFM-DDA",
    "keypoint_zh": "提出时延-多普勒-角度域基座AirFM-DDA（62.6–140.5 M），直接建模分离的多径分量并以窗口注意力替代全局注意力，支撑信道估计/预测、波束预测与LoS分类，训练与推理成本降低近一个数量级。",
@@ -3831,7 +3870,7 @@
    "url": "https://doi.org/10.1109/tnse.2026.3751509"
   },
   {
-   "code": "N104",
+   "code": "N105",
    "orig_code": "N12",
    "name": "ConsisFormer",
    "keypoint_zh": "提出计算高效Transformer基座ConsisFormer（9.6 M），通过一致性驱动的结构设计将基座计算复杂度降低83%以上，在信道预测、LoS/NLoS分类、波束预测与定位上性能损失可忽略。",
@@ -3867,7 +3906,7 @@
    "url": "https://doi.org/10.1109/jstsp.2026.3753091"
   },
   {
-   "code": "N105",
+   "code": "N106",
    "orig_code": "N18",
    "name": "AWF",
    "keypoint_zh": "提出对抗注水学习求解器AWF，以Perceiver式交叉/自注意力与图神经网络求解多运营商LEO频谱共享中的对抗功率分配，在解质量可比时较Mirror-Prox快一个数量级。",
@@ -3903,7 +3942,7 @@
    "url": "https://doi.org/10.1109/jstsp.2026.3753083"
   },
   {
-   "code": "N106",
+   "code": "N107",
    "orig_code": "N104",
    "name": "WiFo-R",
    "keypoint_zh": "提出容量可选无线基座WiFo-R（26.4 M），以信道查询交叉注意力编码器聚合空间、时间与频率信息，在固定量化精度下生成可变长度渐进式表示，更好权衡信道估计、预测、CSI反馈与LoS识别的精度与复杂度。",
@@ -3944,7 +3983,7 @@
    "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
-   "code": "N107",
+   "code": "N108",
    "orig_code": "N83",
    "name": "WiFo-D",
    "keypoint_zh": "提出离散表示基座WiFo-D（16.0 M），以多码本矢量量化与基于调制的解码器学习多粒度离散CSI表示，实现超低开销CSI反馈、少样本泛化与噪声鲁棒，并支撑波束预测、定位与LoS/NLoS识别。",
@@ -3985,7 +4024,7 @@
    "verified_note": "2026-11-27 依据本地全文 PDF 核对，含第一作者单位"
   },
   {
-   "code": "N110",
+   "code": "N111",
    "orig_code": "NEW1",
    "name": "FoCI-UniX",
    "keypoint_zh": "提出FoCI-UniX（B 40.7 M/S 7.7 M），在统一时延-角度网格上以射频元数据条件化共享Transformer与交叉注意力解码器，从源频段CSI和稀疏含噪目标导频重建目标频段CSI；一套权重跨异构频段对，并支撑多码率反馈与目标频段波束预测（洛杉矶测试Top-1 91.3%）。",
@@ -4026,7 +4065,7 @@
    "verified_note": "2026-12-08 依据 arXiv HTML 全文核对，含第一作者单位与参数量"
   },
   {
-   "code": "N111",
+   "code": "N112",
    "orig_code": "NEW2",
    "name": "WiFo-MiWorld",
    "keypoint_zh": "提出多模态感知-通信世界模型WiFo-MiWorld（总115.09 M/可训练13.21 M），以共享预测状态空间结合时空掩码重建、跨模态对齐与低秩适配动力学骨干，统一支撑RGB生成、信道预测与自车轨迹规划。",
@@ -6976,7 +7015,7 @@
    "verified_note": "2026-12-09 依据IEEE Xplore全文PDF核对，含第一作者单位、DeepMIMO频段与500.4M参数量"
   },
   {
-   "code": "N108",
+   "code": "N109",
    "orig_code": "NEW5",
    "name": "DiffRM",
    "keypoint_zh": "提出多模态生成式基座DiffRM，以扩散U-Net交叉注意力与CLIP文本编码器融合射频图、建筑图、元数据与文本提示，实现多频段射频图预测与缺失值补全，在多频段无线电地图构建上表现优越。",
@@ -7016,7 +7055,7 @@
    "verified_note": "2026-12-09 依据arXiv全文PDF核对，含第一作者单位、SpectrumNet统计与多模态条件；全文未披露参数量"
   },
   {
-   "code": "N113",
+   "code": "N114",
    "orig_code": "NEW6",
    "name": "ChannelFM-GT",
    "keypoint_zh": "提出数字孪生使能的生成式Transformer信道基座ChannelFM-GT，以双端生成式解码器（Tx/Rx独立解码+跨模态融合+匈牙利匹配）从坐标辐射图、材质点云与收发位置预测多径参数、重建宽带信道，并泛化到未见场景。",
@@ -7056,7 +7095,7 @@
    "verified_note": "2026-12-16 依据 arXiv 全文 PDF 核对，含第一作者单位、数字孪生数据集与信道仿真参数；全文未披露参数量"
   },
   {
-   "code": "N114",
+   "code": "N115",
    "orig_code": "NEW7",
    "name": "WWM",
    "keypoint_zh": "提出面向AI原生空口的无线世界模型WWM，以多模态MoE Transformer编码器与JEPA潜在预测联合编码CSI、UE轨迹与3D点云，统一支撑CSI预测/反馈、波束预测、定位与无线环境重建。",
@@ -7096,7 +7135,7 @@
    "verified_note": "2026-12-16 依据 arXiv 全文 PDF 核对，含第一作者单位、Sionna RT 数据划分与三维正余弦编码；原文未披露总参数量，仅给出完整路径 75.5 GFLOPs、缓存读出激活 10.7 M 参数（1.82 GFLOPs）"
   },
   {
-   "code": "N116",
+   "code": "N117",
    "orig_code": "NEW8",
    "name": "LoRM-WFM",
    "keypoint_zh": "提出低秩掩码策略的无线基座LoRM-WFM（21.43 M），以6层编码器+4层解码器的MAE配合Gumbel-Sigmoid与Log-Det低秩掩码，使预训练聚焦稳定主导的低秩信道子空间；在D1–D16信道重建上NMSE较常规AI系统降低8.12 dB、较现有基座降低7.51 dB，并支撑信道预测与定位。",
@@ -7136,7 +7175,7 @@
    "verified_note": "2026-12-16 依据 arXiv 全文 PDF 核对，含第一作者单位、MAE 结构、21.43 M 参数量与三项下游任务"
   },
   {
-   "code": "N115",
+   "code": "N116",
    "orig_code": "NEW9",
    "name": "UniRM",
    "keypoint_zh": "提出通用大规模3D射频图模型UniRM（690 M），采用带残差块与自注意力的UNet编码器-解码器及提示学习，从稀疏测量、建筑布局和频段/高度提示生成多频段3D射频图，支持跨环境零样本泛化且无需重训；代码已开源。",
@@ -7240,7 +7279,7 @@
    "verified_note": "2026-12-16 依据 arXiv 全文 PDF 核对，含第一作者单位、Qwen2.5-VL/LFM2.5-VL 骨干与 3.75B/1.6B 参数量"
   },
   {
-   "code": "N109",
+   "code": "N110",
    "orig_code": "NEW12",
    "name": "GenSpectraLM-3D",
    "keypoint_zh": "提出GenSpectraLM-3D，将掩码Transformer预训练与物理信息神经网络约束结合，从稀疏测量与环境几何构建三维电磁频谱地图，在稀疏观测与动态环境下具强少样本泛化能力。",
@@ -7279,7 +7318,7 @@
    "verified_note": "2026-12-25 依据出版商摘要与 OpenAlex 元数据核对：第一作者单位、卷期页码、掩码 Transformer+PINN 少样本微调、84.82% 格点准确率（5 dB 内）"
   },
   {
-   "code": "N112",
+   "code": "N113",
    "orig_code": "NEW13",
    "name": "SenseAll",
    "keypoint_zh": "提出跨信号类型无线感知基座SenseAll，以Transformer编码器与多分支分词接口（各分支含频率辅助融合嵌入FAFE）直接统一处理UWB、毫米波雷达、WiFi CSI与原始IQ，支撑人体活动/手势/姿态识别、调制分类与射频指纹；性能增益最高33.98%，姿态任务微调效率较图任务模型提升90.5%。",
@@ -7320,7 +7359,7 @@
    "verified_note": "2026-12-25 依据出版商摘要与官方代码仓库 README（github.com/hxhebit/SenseAll）核对：MTI/FAFE 结构、三数据集联合预训练与五个下游数据集（IURHA2023、BMX、MM-Fi、HisarMod2019.1、WiSig）"
   },
   {
-   "code": "N117",
+   "code": "N118",
    "orig_code": "NEW14",
    "name": "UniRadio",
    "keypoint_zh": "提出统一射频基座UniRadio，以双尺度Transformer编码器（局部+全局层，S版25 M/M版114 M）直接处理原始IQ，并联合物理知识与感知知识监督学习可迁移表示；覆盖调制与协议识别、发射机个体识别、雷达/干扰检测、参数估计与频谱占用评估，使114 M模型达到25 M模型的迁移性能。",
@@ -7359,7 +7398,7 @@
    "verified_note": "2026-12-25 依据 arXiv 全文 PDF 核对：Digital Future Institute/Khalifa University、UniRadio-S/M 层数宽度与 25M/114M 参数、2.1M 窗口七来源与六任务族 16 数据集基准"
   },
   {
-   "code": "N118",
+   "code": "N119",
    "orig_code": "NEW15",
    "name": "TempoWiMAE",
    "keypoint_zh": "提出TempoWiMAE（0.373 M，编码器0.21 M），以3D卷积tubelet分词与交替时间/空频因子化时空注意力做自监督时空表示学习，经信道动态感知预训练；支撑信道估计/预测、跨频波束预测与视觉辅助定位，无需微调编码器即可泛化到未见传播环境、天线配置与采样间隔。",
@@ -7735,7 +7774,7 @@
   },
   {
    "item": "原文编号",
-   "desc": "N001–N118 对应原生无线大模型，P001–P089 对应预训练大模型适配。两组各自独立编号，按发表时间从旧到新编排，最早的一条为 001，统一三位补零；原始编号见数据文件的 orig_code 字段，便于与既有表格、报告 PDF 对照。"
+   "desc": "N001–N119 对应原生无线大模型，P001–P089 对应预训练大模型适配。两组各自独立编号，按发表时间从旧到新编排，最早的一条为 001，统一三位补零；原始编号见数据文件的 orig_code 字段，便于与既有表格、报告 PDF 对照。"
   },
   {
    "item": "含帧结构先验的 PE",

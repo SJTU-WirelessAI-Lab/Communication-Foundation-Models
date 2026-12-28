@@ -717,3 +717,16 @@ html[lang="en"] .facet-label .scope {
 .kp-text { flex: 1 1 auto; min-width: 0; color: var(--text); font-weight: 500; }
 html[lang="en"] .card-kp { font-size: 12px; line-height: 1.55; }
 html[lang="en"] .kp-tag { letter-spacing: .02em; }
+
+/* ==========================================================================
+   About 相关综述与基准（2026-12）：不进主表，列表单列
+   ========================================================================== */
+.about-grid > .panel-wide { grid-column: 1 / -1; }
+.rel-list { margin: 2px 0 0; padding-left: 22px; font-size: 13.5px; color: var(--text-2); }
+.panel .rel-list { margin: 2px 0 0; padding-left: 22px; }
+.rel-list li { margin-bottom: 14px; }
+.rel-list li:last-child { margin-bottom: 0; }
+.rel-title { font-weight: 650; color: var(--text); text-decoration: none; border-bottom: 1px solid var(--border-strong); padding-bottom: 1px; }
+.rel-title:hover { color: var(--accent); border-color: var(--accent); }
+.rel-meta { margin: 3px 0 4px; font-size: 12px; color: var(--text-3); }
+.panel .rel-list p { margin: 0; font-size: 13px; line-height: 1.65; color: var(--text-2); }
